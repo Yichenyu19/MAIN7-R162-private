@@ -1,0 +1,27 @@
+\section{Matchings and critical kernels}\label{sec:method}
+
+A matching \(J\) consists of edges of the original graph. If it meets
+every vertex of degree seven, \(H=G-J\) has maximum degree at most
+six. A six-edge-colouring of \(H\) extends to \(G\) by assigning the
+seventh colour to \(J\). Otherwise take an edge-minimal non-six-edge-
+colourable subgraph and discard its isolated vertices. Vizing's
+theorem shows that this is a true \(6\)-critical graph.
+
+\begin{lemma}[Full vertices in a critical subgraph]\label{lem:kernel-full-support}
+Let \(F\subseteq K\) be \(r\)-critical with \(\Delta(K)\le r\), and let \(S\)
+be its full vertices. Every vertex of \(F\) has at least two neighbours
+in \(S\). An edge \(uv\) of \(F\) with \(d_F(u)<r\) forces \(v\)
+to have at least \(r-d_F(u)+1\) neighbours in \(S\).
+Each member of \(S\) retains its entire \(K\)-star.
+If \(S\subseteq P\) and \(\Delta(K[P])\le2\), then \(S\) is a union
+of cycle components of \(K[P]\) and all non-full vertices of \(F\)
+have degree \(r-1\).
+\end{lemma}
+
+\begin{proof}
+The neighbour bounds are \cite[Lemma 2.1]{CLMZ}, and
+\(d_F(v)=r\ge d_K(v)\) forces star retention for \(v\in S\).
+The minimum degree of \(F[S]\) is at least two. A vertex
+of degree at most \(r-2\) would force one of its full neighbours
+to have at least three neighbours in \(S\).
+\end{proof}

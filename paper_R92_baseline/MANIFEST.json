@@ -1,0 +1,163 @@
+{
+  "version": "R92",
+  "baseline": "R91",
+  "source_count": 25,
+  "sources": [
+    {
+      "name": "arm_capacity.tex",
+      "bytes": 14506,
+      "sha256": "f545b3aa223f3681f0a3a70505d26e377bfdbb0542445d53bb80f1403d05ebc9"
+    },
+    {
+      "name": "balanced_restoration.tex",
+      "bytes": 2216,
+      "sha256": "df4ff288016e35b19aa2552568d4f924dc38fbb2ae3678359c7b708d6eb9770d"
+    },
+    {
+      "name": "bibliography.tex",
+      "bytes": 525,
+      "sha256": "f8f521e1505f1ac3decbe210a1b6453247bfcad76204bd602516e70d65644d7d"
+    },
+    {
+      "name": "common_neighbours.tex",
+      "bytes": 3319,
+      "sha256": "47d5847025112310d1288e5cc63c1aed7ea2525f63e556fe60731504b3058bd7"
+    },
+    {
+      "name": "cubic_tails.tex",
+      "bytes": 5978,
+      "sha256": "e3b4e631c77e1d24b5fdfe049973f58a43868ce4f3ed921097a87718a01663e3"
+    },
+    {
+      "name": "cut.tex",
+      "bytes": 1335,
+      "sha256": "554799e1628a7ed99dfe987fb8341326496f71024d627218b1afc35286b15554"
+    },
+    {
+      "name": "full_high_matching.tex",
+      "bytes": 6512,
+      "sha256": "3d3c76ce727be04f955632ecb41a884d6b5c65381e02e93f208e3698789d8965"
+    },
+    {
+      "name": "main.tex",
+      "bytes": 8492,
+      "sha256": "d65c087adfdb6a661761f9baa0acb0dd2a98c7a774f25221ffa32be4b2da6fbb"
+    },
+    {
+      "name": "min5_dichotomy.tex",
+      "bytes": 9880,
+      "sha256": "42e3d7ad0cae7ffd513421df1d17115f69ace9f85cf2dec3b07a5e4d5d02686d"
+    },
+    {
+      "name": "minimum_degree_five.tex",
+      "bytes": 528,
+      "sha256": "34bececfcdbbb2bd550b8dbcdfe643252bae18c6c7d565e7d3abb40328ab8471"
+    },
+    {
+      "name": "no_degree_five.tex",
+      "bytes": 6166,
+      "sha256": "10a5aa6d67e489b03955eb6f23c819723e507dfd7b8260bf12318e09d1a10a72"
+    },
+    {
+      "name": "no_five_pure_cubic_parity.tex",
+      "bytes": 963,
+      "sha256": "d65dc84635a18c15f0759e9c0c4d07ce982721da4bce864257ebe00a7e5e9c46"
+    },
+    {
+      "name": "ordinary_capacity.tex",
+      "bytes": 13776,
+      "sha256": "ab03237f1fe37c3aa16e0e907577d04acff66881529c6292a5ac72bc4fb6a526"
+    },
+    {
+      "name": "private_six.tex",
+      "bytes": 5934,
+      "sha256": "8d9a61cbbe946bb8daf3fd44fa93d10c6f649d03c5db412dc45605d3d1277ed7"
+    },
+    {
+      "name": "receivers.tex",
+      "bytes": 20019,
+      "sha256": "430fcd01ab991dd3dcd838788e67a143152bcccb3cbf44f904ead5cadee087e5"
+    },
+    {
+      "name": "recovery_free.tex",
+      "bytes": 2814,
+      "sha256": "1c13e6498c996f4cc3a9ba1e8b9ad1cad4ad5afbee0171532465e678253b98ae"
+    },
+    {
+      "name": "saturated_and_quartic.tex",
+      "bytes": 9271,
+      "sha256": "e3af69c6b9bf96e40c39e8105c9a4c24b99ff7a8f8e24e93cfdd2e1ff9303337"
+    },
+    {
+      "name": "shared_six.tex",
+      "bytes": 7016,
+      "sha256": "ab938183e44a41c397657170cf5358c30b9e7024d42811330a56924443166611"
+    },
+    {
+      "name": "six_payment_gate.tex",
+      "bytes": 4315,
+      "sha256": "81d7bdc7ebe0680c25db0d0b58d13ef75b8754d473e4ab75f4fc3265ab85ae25"
+    },
+    {
+      "name": "special_centres.tex",
+      "bytes": 5763,
+      "sha256": "34326106c7b9ed908a25ce6091bad8862b593518e0fe172748879c2225027723"
+    },
+    {
+      "name": "tight_pair.tex",
+      "bytes": 1099,
+      "sha256": "b011871bd11abe62ea727eeae911848400f85efb9bfc5c6952c47282c49ae02b"
+    },
+    {
+      "name": "two_vertices.tex",
+      "bytes": 11225,
+      "sha256": "9cd1a98ab363c3e0755cced7f7f422f7b36a7708c4a089872a0a9160f851d49d"
+    },
+    {
+      "name": "wide_small_three_halves.tex",
+      "bytes": 350,
+      "sha256": "9e40d561dd1e99ef912fd7f9372643c0b3048e50ef1cfdc31e9fc1896baee7c5"
+    },
+    {
+      "name": "wide_small_two.tex",
+      "bytes": 173,
+      "sha256": "657454be841e489a8aef0dcaffb2a9af305f59a5aeca2404e7ef3d45a4907de3"
+    },
+    {
+      "name": "widecore.tex",
+      "bytes": 18392,
+      "sha256": "49755edccb6a67868cf52d5b5a06468c4eb68c78fb6e97b04620f0aa74fc0e44"
+    }
+  ],
+  "pdf": {
+    "name": "main.pdf",
+    "pages": 50,
+    "bytes": 455426,
+    "sha256": "81934c64934509e20d5f4cf8829abea325b124900aaf21087f7ef5a622743d47"
+  },
+  "log": {
+    "sha256": "87d98fc7d9139b37b18db2169043512a7a2c988764a9ff1c0b05a11f6189d5fd"
+  },
+  "build": {
+    "passes": [
+      {
+        "exit_code": 0,
+        "warning": "first pass references and 22.53pt hbox; subsequent source wording fix"
+      },
+      {
+        "exit_code": 0,
+        "warning": null
+      }
+    ],
+    "static_scan": {
+      "active_sources": 25,
+      "theorems": 47,
+      "labels": 79,
+      "references": 153,
+      "missing_files": 0,
+      "missing_labels": 0,
+      "duplicate_labels": 0
+    },
+    "status": "REVISE_AND_RECHECK: author revisions completed, independent recheck open"
+  }
+}

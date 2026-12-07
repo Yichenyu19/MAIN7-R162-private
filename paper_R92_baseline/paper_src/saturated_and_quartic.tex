@@ -1,0 +1,187 @@
+\section{The degree-four support bound}\label{sec:quartic-support}
+
+\begin{proposition}\label{prop:quartic}
+Let \(D\ge6\) and \(G\) be \(D\)-critical. A four-vertex
+\(x\) has at most two full-degree neighbours with a further
+neighbour of degree at most \(D-3\).
+\end{proposition}
+\begin{proof}
+Specify three offending arms at supports \(a,b,c\), with
+ends \(A,B,C\) allowed to coincide. By adjacency the fourth
+neighbour \(k\) of \(x\) has degree at least \(D-2\). If its
+degree is \(D-2\), a tight path \(k,x,a,A\) forces \(A\)
+full. If its degree is \(D-1\), near-tight adjacency
+requires two of the other supports to have no such low
+arm. Thus \(k\) is full. In a colouring of \(G-xk\),
+write \(M=\miss(x)\), \(\miss(k)=\{\beta\}\), and
+\(\{r,t\}\) for the complements. Name the stems of
+\(a,b,c\) as \(\beta,r,t\). If the arm \(aA\) had a colour
+in \(M\), the non-full internal vertex \(x\) of the
+Kierstead path \(k,x,a,A\) forces elementarity, which
+would require at least \(D-3+1+3>D\) missing colours.
+Thus we can name \(aA=r\).
+
+In this root position \(bB=t\). Delete the \(t\)-matching
+and take a rooted \((D-1)\)-critical subgraph \(J\).
+Its retained \(x\)-star has degree at least two and
+contains \(xa\), since otherwise \(\beta\) is missing at
+both roots in the restricted colouring. If \(d_J(x)=2\),
+then \(k,a\) both have degree \(D-1\), and \(a\) retains
+\(aA\). Tight adjacency on \(k,x,a,A\) forces
+\(d_J(A)\ge D-2\), impossible. Thus \(x\) has degree
+three in \(J\). By \cite[Lemma 2.2]{CLMZ} it needs two
+full neighbours having no other neighbour of degree at
+most \(D-3\). A full \(a\) still has \(aA\), so \(b\)
+is one of the required vertices and \(bB=t\).
+
+For a second implication, start with the true root
+\(xb\), with \(b\) missing \(r\), \(x\) still missing \(M\),
+stems \(xk=\beta,xa=r,xc=t\), and \(bB=t\).
+Delete the \(\beta\)-matching. A degree-two root \(x\)
+would force all other neighbours of the full \(b\) in
+the kernel to be full, including its retained neighbour
+\(B\). Thus \(x\) has degree three. Under Lemma 2.2
+both \(a,c\) must be good, since \(bB\) is retained.
+This forces \(aA=cC=\beta\).
+
+Return to the first root, \(xk\). Make \(A\) miss
+\(\beta\), if necessary by a protected \((m,\beta)\)
+exchange with a missing \(m\in M\) at \(A\).
+This preserves all stems and the arms \(r,t\).
+Erase \(xa=\beta\) and fill \(xk=\beta\), then recolour
+\(aA\) from \(r\) to \(\beta\), and finally erase \(xb=r\)
+and fill \(xa=r\). These are legal since each replacement
+uses a missing colour at both relevant endpoints. The
+second root implication now forces \(cC=\beta\). If
+\(C=A\), this already contradicts properness. Otherwise
+reverse the three operations, which do not recolour
+\(cC\). In the restored \(xk\)-rooted colouring, change
+\(cC\) to \(m\) by a protected \((m,\beta)\) exchange
+from \(C\) missing \(m\in M\). If \(A\) no longer lacks
+\(\beta\), it presents \(r,\beta\) and misses at least
+two \(M\)-colours. Use one different from \(m\) to
+restore its \(\beta\)-vacancy by a protected exchange.
+The same three operations then force \(cC=\beta\) despite
+its unchanged colour \(m\). This is a contradiction.
+\end{proof}
+
+\section{Saturated supports}\label{sec:saturated}
+
+In a simple \(D\)-critical graph, let \(D\ge\max(p+2,2p-3)\),
+\(p\ge3\). Call a full vertex \(q\) saturated at \(p\) if it
+has exactly \(p-1\) neighbours of degree at most \(p\).
+The adjacency lemma forces all those neighbours to have
+degree \(p\), and all other neighbours to be full.
+\begin{proposition}[Saturated palette and migration]\label{prop:saturated-migration}
+For a saturated support \(q\) at \(p\), every low neighbour
+\(x\) of \(q\) has only full neighbours. In every true
+\(xq\)-rooted table the high stems at \(q\) use precisely
+the colours missing at \(x\), and for each edge \(xs\)
+other than \(xq\) the root can be migrated to \(xs\)
+with \(xq\) coloured by a colour missing at \(s\).
+\end{proposition}
+\begin{proof}
+For a \(p\)-neighbour \(x\) use a true root \(xq\), with
+\(M=\miss(x)\), \(|M|=D-p+1\), and \(\miss(q)=\{\beta\}\).
+Write \(T=[D]\setminus(M\cup\{\beta\})\).
+In a maximal multifan at \(q\) with initial leaf \(x\),
+if there are \(h\) further low leaves and \(j\) high leaves,
+elementarity and maximality give
+\(h+j=|M|+(D-p)h\). Indeed each of the distinct missing
+colours at the leaves occurs on a \(q\)-edge, and the
+edges whose colours are so obtained must have their
+endpoints in the maximal fan. Since \(j\le |M|\) and
+\(D-p\ge2\), \(h=0\) and \(j=|M|\). Thus the high
+edges at \(q\) use \(M\) and other low edges use \(T\).
+For each \(m\in M,c\in T\cup\{\beta\}\) the complete
+\((m,c)\)-component from \(x\) contains \(q\).
+For \(c=\beta\) this is the usual root link; for \(c\in T\),
+\(q\) is an internal vertex. An exchange from
+\(x\) on a separated component would change \(M\)
+while preserving the high-edge palette at \(q\).
+
+For a chosen edge \(xs\) of colour \(t\), we can migrate
+the root to \(xs\) so that \(xq=t\) and \(s\) misses \(t\).
+If \(t=\beta\) this is immediate. Otherwise \(t\in T\);
+aim first to make \(q\) miss \(t\) while keeping all
+colours at \(x\). If its \((\beta,t)\)-path avoids \(x\),
+exchange it. Otherwise the \(t\)-leaf \(w_t\) presents
+\(\beta\). If it misses \(m\in M\), its separated
+\((m,\beta)\)-exchange creates a \(\beta\)-vacancy and
+the subsequent \((\beta,t)\)-exchange at \(q\) is the
+single edge \(qw_t\). If \(w_t\) presents all \(M\) and
+also \(\beta,t\), then \(D=2p-3\), and it misses
+\(T\setminus\{t\}\). If another low leaf \(w_c\) misses
+\(m\in M\), the root \((m,c)\)-path ends at \(w_c\)
+after passing through \(q\). So the separated exchange
+from \(w_t\) gives it a missing \(M\)-colour. If all
+low leaves present \(M\) and some misses \(\beta\), use
+a separated \((m,\beta)\)-exchange there to create a
+missing \(M\)-colour. If all present \(M,\beta\), the
+same equality forces the \(c\)-leaf to miss every
+\(T\)-colour other than \(c\). With \(p\ge5\), for any
+\(c\in T\setminus\{t\}\) there are at least two leaves
+missing \(c\), one separated from the root \((m,c)\)
+component. Exchanging from it creates the missing
+\(M\)-colour. To finish explicitly, after any such exchange
+read the current table anew. If the \((\beta,t)\)-path now
+avoids \(x\), perform that exchange. If \(w_t\) has a missing
+\(M\)-colour, the separated root-link exchange described above
+creates its \(\beta\)-vacancy. Otherwise \(w_t\) still presents
+\(M,\beta,t\) and misses every colour of \(T\setminus\{t\}\);
+the low leaf at which the preceding exchange created an
+\(M\)-vacancy is a different leaf \(w_c\). Its current
+\((m,c)\)-root path runs through \(q\) to \(w_c\), so a separated
+exchange at \(w_t\) creates the required \(M\)-vacancy.
+The \(\beta\)-vacancy and the subsequent single-edge exchange
+then make \(q\) miss \(t\), without changing colours at \(x\).
+Erase \(xs\) and give \(xq\) colour \(t\).
+
+Every low neighbour \(x\) of \(q\) is adjacent only to
+full vertices. Suppose \(xs\) is an edge with \(s\) non-full.
+In a true \(xs\)-rooted colouring the complementary
+set to the root deficits has size
+\(r=p+d(s)-D-2\le p-3\).
+If \(xq\) has a colour missing at \(s\), choose a low
+edge at \(q\), other than \(qx,qs\), with colour in the
+covered palette. There are \(p-2\) such edges when \(s\)
+is not a low neighbour of \(q\); otherwise \(d(s)=p\)
+and \(r\le p-4\), still sufficient. The real Kierstead
+path \(s,x,q,w\) to its endpoint yields
+\(D-r+D-p\le D\) by elementarity. Equality is necessary
+in \(D-p\le r\le p-3\). Then \(D=2p-3\), \(d(s)=D-1>p\),
+and \(w\) misses all complementary colours. Any second
+low leaf added at \(q\) gives a broom violating elementarity
+\cite[Lemma 5.5]{CLMZ}. Thus \(xq\) cannot have a colour
+missing at \(s\), contrary to the root migration.
+\end{proof}
+In particular for \(D=7,p=5\) every \(Q_4\) has four
+full-high five-neighbours and no six-neighbour.
+
+\begin{proposition}[Two saturated supports]\label{prop:saturated-pair}
+Under the same degree assumptions there is no pair of
+independent degree-\(p\) vertices \(x,y\) with at least
+\(p-1\) common neighbours, all neighbours full, and
+with two common supports \(q_0,q_1\) saturated at \(p\).
+\end{proposition}
+\begin{proof}
+Start at \(xq_0\) and migrate to \(xq_1\) by
+Proposition~\ref{prop:saturated-migration}.
+Call the new missing colour at \(q_1\) \(\beta\), the
+colour now used at \(xq_0\). Immediately reverse the
+movement of that colour, obtaining \(G-xq_0\) with
+\(xq_1=\beta\). The edges from \(q_0,q_1\) to \(y\)
+then use distinct colours in \(T\), by the saturated
+palette rule at the two successive roots.
+After deleting \(x,y\), give \(xq_0\) the proposed colour
+\(\beta\) and keep all other assignments. The \(x\)-side
+uses \(T\) once and \(\beta\) twice, while \(y\)'s colours
+are distinct. By equal degree and the common-neighbour hypothesis, there is at most
+one private row on each side. If \(\beta\) occurs three times, then
+\(\{\beta\}\cup T\) occurs at least \(p+3\) times (including the two
+distinct \(T\)-colours at \(y\)). At most \(p-3\) uses are in \(M\);
+since \(|M|=D-p+1\ge p-2\), some colour of \(M\) is unselected.
+Lemma~\ref{lem:two-star-orientation} therefore restores both stars
+in either frequency case, a contradiction.
+\end{proof}
+

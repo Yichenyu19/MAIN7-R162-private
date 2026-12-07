@@ -1,0 +1,70 @@
+\section{A common-neighbour reduction}\label{sec:common}
+
+\begin{lemma}[Protected path reversal]\label{lem:protected-path}
+In a proper \(D\)-colouring of \(G-xs\), where \(xs\) is
+critical, put \(M=\miss(x)\), \(N=\miss(s)\), \(C=M\cup N\)
+and \(R=[D]\setminus C\). Suppose \(|M|,|N|\ge2\).
+Let \(y\) be distinct from and nonadjacent to \(x\), with \(y\ne s\),
+and suppose some colour of \(C\) is missing at \(y\).
+For any chosen distinct common neighbours other than \(s\),
+draw an arc from the colour of the edge at \(x\) to that at \(y\).
+If a path of arcs starts in \(N\), has distinct internal
+vertices in \(R\), and ends in \(C\) (possibly its start),
+then \(G\) is \(D\)-edge-colourable.
+In particular, more than \(|R|\) such common neighbours
+are impossible in this table.
+\end{lemma}
+\begin{proof}
+For \(m\in M,n\in N\) the full two-colour path
+joins \(x,s\). A swap at an exterior endpoint \(y\)
+therefore moves a colour used at \(y\) to an unused
+colour on the opposite side of \(M,N\), preserving
+both root deficits, the colours at \(x\), and every
+\(R\)-edge.
+
+Lemma~\ref{lem:palette-routing} on \(K_{M,N}\) moves a
+selected edge token to any \(m\in M\), then a vacancy to
+any \(a\in N\), keeping that token.
+
+For the indicated path, move the terminal edge at \(y\)
+to \(m\in M\), and make its start \(a\in N\) absent at \(y\).
+The internal heads in \(R\) and all tails at \(x\) are unchanged.
+Interchange the two colours on each of the distinct physical
+common neighbours of the path. This replaces \(a\) by
+\(m\) at \(x\) and \(m\) by \(a\) at \(y\); give \(xs\)
+colour \(a\). Every assignment is proper.
+
+For existence, the arc graph has indegree and outdegree at
+most one and tails in \(N\cup R\). Follow each outgoing arc
+from \(N\) until it reaches \(C\) or stops in \(R\).
+A cycle wholly inside \(R\) cannot be entered; different
+unsuccessful paths have distinct terminal vertices in \(R\)
+without outgoing arcs. If \(b\) arcs have tails in \(R\),
+at most \(|R|-b\) starts can fail. More than \(|R|\) arcs
+therefore guarantee a successful path.
+\end{proof}
+
+\begin{proposition}\label{prop:three-high}
+In a \(7\)-critical graph let \(x\) be a five-degree vertex with
+a six-neighbour \(s\). Suppose \(x\) and a nonadjacent vertex \(y\)
+have three common seven-neighbours. If \(y\) has degree four,
+this configuration is impossible. If \(y\) has degree five and
+has a non-full neighbour distinct from \(s\), it is also impossible.
+The same conclusion for a five-vertex \(y\) holds without the
+non-full-neighbour condition when \(G\) is in the ordinary region
+of excess two (no degree-two vertex, special centre, or four--five edge).
+\end{proposition}
+\begin{proof}
+In every true \(xs\)-root table the root missing sets have
+sizes three and two, so \(|C|=5\), \(|R|=2\).
+The three common neighbours and Lemma~\ref{lem:protected-path}
+force \(y\) to present every colour in \(C\).
+This is impossible if \(d(y)=4\). If \(d(y)=5\), the
+triple \(\{x,s,y\}\) is elementary with full missing union
+in every true table. In the ordinary region this contradicts
+Lemma~\ref{lem:three-owner-palette-boundary}. Otherwise the
+specified non-full neighbour is exterior to the triple,
+contradicting Lemma~\ref{lem:palette-lock} at \(y\).
+\end{proof}
+
+The shared-six case is handled in Section~\ref{sec:common-two-six}.

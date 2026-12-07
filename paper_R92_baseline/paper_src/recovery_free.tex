@@ -1,0 +1,63 @@
+\section{A two-projection capacity and the double-six configurations}
+\label{sec:recover-r7}
+
+\begin{lemma}\label{lem:two-projection-capacity}
+Let \(G\) be simple \(D\)-critical, \(D\ge6\), and let
+\(xs\) be an edge with \(d(x)=5,d(s)=D-1\).
+Among \(N(s)\setminus\{x\}\), let \(h_0\) count full
+vertices with no neighbour of degree at most \(D-3\)
+outside \(\{x,s\}\), \(h_2\) count full vertices with
+at least two such neighbours, and \(h_-\) count vertices
+of degree at most \(D-2\). Then
+\[
+                         h_0\ge D-6+h_2+h_-.
+\]
+For \(D=7\), if \(\ell(s)\) counts all neighbours of \(s\)
+of degree at most five, this says \(h_0\ge\ell(s)+h_2\).
+At equality every counted \(h_0\)-vertex is good in both
+single-colour projections of every genuine root table.
+\end{lemma}
+\begin{proof}
+In a genuine \(D\)-colouring of \(G-xs\), the two root
+missing sets are disjoint, of sizes \(D-4\) and two.
+For either of the two common present colours \(c\), delete
+its matching, keeping the root edge. A genuine
+\((D-1)\)-critical kernel contains \(xs\), whose degrees
+are bounded by \(4,D-2\). Their sum is at least \(D+1\).
+In the tight case, \cite[Lemma 2.4]{CLMZ} makes every
+nonroot neighbour of \(s\) full and without another
+neighbour of degree at most \(D-3\) outside the root.
+Indeed its degree is at least three by VAL, so the
+required distinct four-vertex path exists. In the
+near-tight case \cite[Lemma 2.11]{CLMZ} supplies \(D-4\)
+such neighbours. Hence each projection needs at least
+\(D-4\) good neighbours.
+An original vertex of degree at most \(D-2\) can never
+be full in either kernel. A vertex of degree \(D-1\) can
+be full in at most one projection. A full neighbour with
+one outside low leg can be good only when that leg is
+deleted, and with two such legs cannot be good at all:
+a full kernel vertex retains its entire host star.
+The \(D-2\) nonroot neighbours therefore supply at most
+\(D-2+h_0-h_2-h_-\) good incidences over both projections.
+The result follows. At equality every individual upper
+bound is attained, proving the final assertion.
+\end{proof}
+
+\section{Shared quartic supports}\label{sec:recover-108}
+We use the following consequence of
+\cite[Lemma 2.6]{CLMZ}. If two quartics have all their
+neighbours in \(Q\), share \(p\) rows, and \(T\) is a
+common row with exactly two low neighbours, then
+\begin{align}
+ |Q|+p+d_W(T)&\ge11,\label{eq:quartic-union}\\
+ |Q|+p&\ge10.\label{eq:shared-quartic-capacity}
+\end{align}
+Indeed \(T\) has \(5-d_W(T)\) full neighbours, at most
+one in each quartic neighbourhood and at most
+\(|Q|-(8-p)\) outside their union. VAL gives
+\(d_W(T)\le1\). If \(|Q|+p=10\), equality forces
+one six-neighbour, both of the two outside rows,
+and one exclusive neighbour from each quartic
+neighbourhood; in particular no other common row
+is adjacent to \(T\).

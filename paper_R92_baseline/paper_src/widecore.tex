@@ -1,0 +1,445 @@
+\section{The remaining degree-four and degree-five configurations}
+\label{sec:widecore}
+
+Assume \(S=2\), at least one five-vertex, at least one vertex
+of degree below five, and no \(4\)-\(5\) edge or special vertex.
+Put \(A=V_5\), \(a=|A|\), \(z=|Z|\), and \(\sigma=\mu(A)\).
+
+\paragraph{Local charge contracts.}
+Here a five-vertex without a five-neighbour has only six- and
+seven-neighbours. For such an owner without a private seven-support,
+write \(s,j,h_3,h_4\) for its numbers of six-neighbours and neighbours
+of types \(Q_2,Q_3,Q_4\), respectively. Then
+\[
+s+j+h_3+h_4=5,\qquad
+\mu=-1+j/2+h_3/3+h_4/4.
+\]
+If \(s>0\), no \(Q_4\) is incident with the owner by
+Section~\ref{sec:saturated}. If \(s=3\), its two high neighbours
+are private by \cite[Lemma 2.12(1)]{CLMZ}, which is excluded here.
+If \(s=2\), Proposition~\ref{prop:double-six-q2} gives
+\(j=3\). Without \(Q_4\), charge \(1/3\) is attained only
+by \(B_0=V_6+4Q_3\); a double-six owner without
+a private support has type \(C=2V_6+3Q_2\) and charge \(1/2\).
+An owner with a private support costs at least one:
+this follows directly from the charge formula for
+zero or one six-neighbour, the all-double-six bound
+for two, and privacy for three. An all-high owner
+without \(Q_4\) costs at least \(2/3\).
+
+By Lemma~\ref{lem:marked-quartic-budget}, a quartic with a
+six-neighbour would use at least two units of charge
+together with the clean vertices. The positive five-charge
+precludes this. Thus every quartic has four full neighbours.
+
+Suppose that a quartic \(p\) meets a \(Q_3\)-vertex \(v\).
+Its three other neighbours are private by Lemma 2.5(2)
+of \cite{CLMZ}, giving charge \(4/3\) at \(p\).
+The two other low neighbours of \(v\) must be five-vertices:
+a cubic support is private, and another quartic meeting a
+\(Q_3\) would also cost \(4/3\).
+There are exactly two five-owners \(x,y\), since every
+five-vertex costs at least \(1/4\).
+No \(Q_4\) is possible, so each costs at least \(1/3\);
+equality forces \(\sigma=2/3\), \(z=0\), and \(x,y\)
+independent. Each owner must therefore be \(B_0\), requiring four
+triple supports. But \(v\) is the only possible triple
+support: the two owners alone do not suffice, cubic
+supports are private, and another quartic with a triple
+support would exceed the budget. This contradiction
+excludes the case.
+Thus quartics meet only private or double supports.
+
+Write \(k=n_4,g=n_3\). Let \(N\) be the number
+of private four-supports, \(P\) the number of private five-supports,
+\(b\) the number of mixed \(Q_2\)'s, \(p\) the number of pure
+five-five \(Q_2\)'s, \(t\) the number of double-four \(Q_2\)'s,
+and \(q\) the number of \(Q_3\)'s. With
+\(\sigma=\sum_{v\in V_5}\mu(v)\), we have
+\[
+ \sigma=2-z-N/2,\qquad 2t=4k-N-b,\qquad t\le k.
+\]
+The last bound follows from the degree-four support theorem
+and the loopless support multigraph. In particular \(N+b\) is
+even and cannot be two: it would force \(k=t=1\) and a loop.
+If \(\sigma=1/2\) then \(a\le2\). With two five-vertices
+there are no \(Q_3,Q_4\) and each has charge at least \(1/2\).
+With one vertex having \(s\) six-neighbours and \(r\) private
+supports the charge is \((3-s+r)/2\), so \(r=s-2\).
+For \(s=2\) this is three strong arms, forbidden by
+Lemma~\ref{lem:four-strong-arm-budget}; \(s=3\) demands
+two private supports by \cite[Lemma 2.12(1)]{CLMZ}.
+This exclusion precedes, and does not use, the receiver
+deductions below.
+Thus \(\sigma\in\{1,3/2,2\}\). The receiver arguments of
+Section~\ref{sec:receivers} give \(g=0\) if \(P=0\), and
+also if \(N=z=0,\ P=1\).
+For subsequent use put \(M=W_m=N(A)\cap W\), \(h=|M|\),
+\(J=e(A,W)\), \(e=e(G[A])\), \(w=|W|\), \(I=e(W,Q)\),
+and \(L=4\sigma+2e+5z-a-b\). Let \(T\) be the set of
+double-four supports, and \(Q^*\) the full vertices with no
+neighbour of degree at most four. Then VAL and the fact
+that every quartic has only full neighbours give
+\[
+ I=6w-J-2e(G[W]),\qquad I\ge2w+h,\qquad
+ d_W(s)\le2\quad(s\in M).
+\]
+The individual upper bounds on six-incidences, for clean,
+private-five, pure double, pure triple, saturated,
+mixed, double-four, private-four and private-cubic full
+vertices respectively, are \(5,3,2,1,0,1,1,2,1\), by VAL.
+In particular
+\[
+ I\le 5z+3P+2p+q+b+t+2N+3g.
+\]
+
+
+\begin{lemma}[Marked slack]\label{lem:marked-slack}
+Assume the ordinary region of excess two after the quartic and
+triple-support reductions above. Use the counts \(a,b,N,P,p,q,t,z,g\)
+just defined, with \(A=V_5\). Let \(M=N(A)\cap W\), \(h=|M|\), \(J=e(A,W)\),
+and \(L=4\sigma+2e+5z-a-b\), where \(e=e(G[A])\).
+Let \(T\) be the set of double-four supports. At \(s\in M\)
+put
+\[
+ \lambda_s=|N(s)\cap Q^*|-d_A(s)-|N(s)\cap T|,
+\]
+where \(Q^*\) denotes the full vertices without a neighbour
+of degree at most four. Then
+\[
+ \lambda_s\ge0,\qquad
+ e(M,T)+\sum_{s\in M}\lambda_s\le L,\qquad
+ 3h\le J+2L+b+2N+g .
+\]
+If \(s\) has distinct five-neighbours \(x,y\), then
+\[
+ |N(s)\cap N(x)\cap Q^*|,\quad
+ |N(s)\cap N(y)\cap Q^*|\le\lambda_s .
+\]
+\end{lemma}
+\begin{proof}
+The sharp two-projection inequality of Lemma~\ref{lem:two-projection-capacity} gives
+\(\lambda_s\ge0\). Sum its defining identity over \(M\):
+\[
+ e(M,Q^*)=J+e(M,T)+\sum_s\lambda_s.
+\]
+The pure capacity in Lemma~\ref{lem:marked-slot} is
+\(C=5z+3P+2p+q=J+L\), proving the second inequality.
+Each marked six-vertex has at least three full neighbours
+by VAL. In addition to the pure vertices, the full vertices
+are the mixed supports, the double-four supports, the
+private four-supports and the private cubic supports.
+The first three types allow one, one and two six-legs
+per row. All marked six-vertices have a non-full neighbour,
+so Lemma~\ref{lem:one-locked-stem} bounds their incidences
+with cubic supports by \(g\). Therefore
+\[
+ 3h\le J+2e(M,T)+\sum_s\lambda_s+b+2N+g
+     \le J+2L+b+2N+g .
+\]
+The two common-pure bounds follow from
+Lemma~\ref{lem:cross-owner-loss} with \(K=\varnothing\)
+and \(\epsilon=1\), rooted at each owner in turn.
+Lemma~\ref{lem:three-owner-palette-boundary} excludes the
+alternative elementary triple.
+\end{proof}
+
+
+\paragraph{Ordinary seven-degree consequence.}
+For a marked six-vertex \(s\) and an owner \(x\in N(s)\cap A\),
+let \(K_x(s)\) count the marked six-neighbours of \(s\)
+having some owner other than \(x\). For another five-owner
+\(y\ne x\), let \(m_y(s)=|N(s)\cap N(y)\cap Q^*|\).
+Lemma~\ref{lem:cross-owner-loss}, with a fixed witness
+at each physical neighbour, and the ordinary palette
+boundary give
+\[
+ K_x(s)\le\lambda_s,\qquad
+ m_y(s)+K_x(s)+\mathbf1_{sy\in E(G)}\le\lambda_s+1.
+\]
+These bounds hold jointly, even if the witnesses differ.
+If every mark has a unique owner, write \(M_x\) for the
+marks of owner \(x\), and \(E_\times\) for the edges
+joining distinct such sets. Summing the actual losses gives
+\[
+ e(M,T)+2|E_\times|\le L.                         \tag{*}
+\]
+Without unique ownership, one may still bound the sum
+of the \(K_x(s)\)'s for one selected owner at each \(s\)
+by \(L-e(M,T)\).
+
+At a shared mark \(s\), put \(K_s=\max_x K_x(s)\), the
+maximum over its two owners, and let \(P_s,Z_s\) count
+its private five-support and clean neighbours. Counting
+actual five-legs at its pure full neighbours gives
+\[
+ 2d_{Q^*}(s)-P_s-2Z_s
+ \le \sum_{v\in A}m_v(s)
+ \le a\lambda_s+(a-2)(1-K_s)-K_x(s)-K_y(s),
+\]
+where \(x,y\) are the two owners. For either owner use
+the other as root in the strengthened cross-owner bound;
+for outside owners use a root attaining \(K_s\). Consequently
+\begin{equation}\label{eq:shared-mark-budget}
+ P_s+2Z_s\ge6-a-(a-2)(\lambda_s-K_s)+2d_T(s)
+                 +K_x(s)+K_y(s).
+\end{equation}
+This counts physical incidences, not a sum of colour-table losses.
+
+If there are at least three five-owners and two of them
+\(x,y\) are adjacent, their good-neighbour triples from
+\cite[Lemma 2.11]{CLMZ} must coincide. Indeed each of the
+two triples consists of full vertices whose only low
+neighbours belong to \(\{x,y\}\), so each contributes one
+unit to the pair. A union of size at least four would
+give the pair charge at least two, leaving no positive
+charge for a third owner. Hence the three supports are
+common, and the pair has one additional neighbour slot
+at each endpoint. Also no five-owner has two five-neighbours:
+VAL forces its other three neighbours full, and the good
+triples for the two edges force all three supports private,
+giving charge two. Thus the graph on the five-owners is
+a matching and isolated vertices whenever \(a\ge3\).
+
+
+\begin{lemma}[Exclusion of two strong arms at a double-six owner]
+\label{lem:ordinary-no-double-strong}
+In the ordinary region of excess two, after the quartic
+and triple-support reductions above, no five-owner with
+two six-neighbours has two high supports with strong arms.
+\end{lemma}
+\begin{proof}
+Otherwise write \(x\) for this owner, \(s,h\) for its
+six-neighbours, \(u,v\) for its distinct quartic arm ends,
+and \(m,n,p\) for its three full neighbours, with \(m,n\)
+the two strong supports. By Proposition~\ref{prop:two-strong}
+every exterior endpoint at distance at most two from \(x\)
+is full, and every exterior endpoint of a three-edge path
+from \(x\) has degree at least six.
+Thus \(m,n\) are mixed with the respective quartics
+(they cannot have another strong arm by the distinct-end
+conclusion for any chosen pair), and \(p\) is private to \(x\).
+In particular \(\mu(x)=1\).
+The vertices \(s,h\) have no other non-full neighbour
+except possibly each other, since quartics have only
+full neighbours. Each has at least four full neighbours.
+Every full neighbour of \(s,h\) has all its low neighbours
+among \(x,u,v\), by the three-edge obstruction.
+
+Write \(F_0,F_2\) for the numbers of incidences from
+\(\{s,h\}\) to \(Q^*\) and to double-four supports,
+respectively. The former can only meet \(p\) or a clean
+vertex; the latter are bounded by the two-projection
+inequality at \(xs,xh\). Hence
+\[
+  F_0\le 2+2z,\qquad F_2\le F_0-2\le 2z.
+\]
+All other full incidences at \(s,h\) meet \(m,n\)
+(each has at most one six-leg by VAL), or a private
+quartic support (at most two six-legs).
+Consequently
+\[
+ 8\le e(\{s,h\},Q)\le4+4z+2N
+    \le 4+4(2-\mu(x))=8.
+\]
+Here the last inequality uses the original budget
+\(\sigma+z+N/2=2\), with \(\sigma\ge\mu(x)=1\).
+Equality gives \(\sigma=1\), so \(x\) is the only
+five-owner, and \(z+N/2=1\).
+Each of \(u,v\) has one mixed support and at most two
+double-four supports by Proposition~\ref{prop:quartic};
+it therefore needs a private support. Thus \(N=2,z=0\),
+with one private support at each of \(u,v\). Any other
+quartic would have four double-four supports, impossible.
+The receiver theorem of Section~\ref{sec:receivers}
+requires each private cubic support to neighbour a clean
+vertex or the sole private five-support \(p\).
+There are no clean vertices, and an edge from \(p\) to
+a cubic support would give a three-edge path from \(x\)
+to an exterior cubic. Thus there are no cubics.
+Now \(|Q|=7\), and the two quartics share two supports,
+contrary to \eqref{eq:shared-quartic-capacity}.
+\end{proof}
+
+\begin{lemma}[Ordinary four-arm exclusion]\label{lem:ordinary-no-four-strong}
+After the quartic and triple-support reductions, a
+five-owner with one six-neighbour cannot have four
+strong supports.
+\end{lemma}
+\begin{proof}
+Such an owner \(x\) has four mixed supports, of charge
+\(\mu(x)=1\), with distinct quartic ends by
+Proposition~\ref{prop:distinct-quartics}. Thus \(k\ge4\).
+If \(a=1\), then \(b=4,N\le2\). Otherwise
+\(\sigma>1\), so \(z=0\); since \(x\) is isolated
+in \(G[A]\), \(2e\le a-1\). Marked slack gives
+\[
+ N+b\le4-2\sigma+4\sigma+2e-a\le7.
+\]
+In either case \(2k\le N+b<8\), a contradiction.
+\end{proof}
+
+\subsection{Several five-vertices}
+A marked isolated owner has at most \(a-1\) triple
+supports, by Proposition~\ref{prop:three-high}: each triple
+uses two common-support incidences and each other owner
+supplies at most two. Thus \(B_0\) requires \(a\ge5\).
+Without \(Q_4\), every isolated owner among at most four
+owners costs at least \(1/2\).
+
+\paragraph{Adjacent owners.}
+For an adjacent pair \(X\), the union \(P_X\) of its good
+full-neighbour triples has at least three vertices, each paying
+its whole unit to \(X\) and having no low neighbour outside \(X\).
+Different pairs have disjoint dedicated sets. Two pairs therefore
+exhaust the budget, with no other five-owner, clean vertex,
+private four-support, or mixed support. All six dedicated
+supports are common within their pairs, so \(P=0\).
+The receiver bound gives \(g=0\), and \(4k=2t\le2k\)
+gives \(k=0\), returning to Section~\ref{sec:minimum-five}.
+
+Suppose there is exactly one adjacent pair \(X\) and write
+\(B=A\setminus X\). All members of \(B\) are isolated among
+five-vertices. The dedicated set is disjoint from \(\Gamma(B)\);
+using the weights of Lemma~\ref{lem:coverage-surplus}, the
+total five-charge satisfies
+\[
+ \sigma\ge |P_X|-2+F(B)\quad(B\ne\varnothing).
+\]
+If \(|B|\ge2\), the right side is at least \(5/2\).
+If \(|B|=1\), equality at two is necessary: the pair has
+three common dedicated supports and the isolated owner has
+three six-neighbours and two private supports. There is no
+additional support meeting \(A\), since every such support
+would make the inequality strict. Thus \(b=N=z=0\), \(k=0\),
+and Section~\ref{sec:adjacent-five-tail} applies.
+
+For a pair alone, its dedicated set is pure. Each mixed support
+therefore contributes another half-unit, so
+\(\sigma\ge1+b/2\). Hence \(N+b\le2\) and \(k=0\), by the
+loopless double-four support bound.
+If the dedicated union has size four, it exhausts the budget:
+\(N=z=b=0\). If \(g=0\), the minimum-five case applies.
+Otherwise \(P\ge2\), forcing exactly three full neighbours
+at each endpoint, two common and two private; now
+Section~\ref{sec:adjacent-five-tail} applies.
+If the union has size three, it is common to both endpoints.
+There is at most one private five-support, since two would
+make the charge at least three. With one, its payment exhausts
+the budget, giving \(N=z=0\); with none the receiver bound
+already excludes cubics. In either case \(g=0\) by the
+strengthened receiver bound, and we return to the minimum-five
+case.
+
+\paragraph{Independent owners.}
+By Lemma~\ref{lem:coverage-surplus}, \(\sigma=F(A)\ge3/2\),
+so \(z=0\) and \(N\le1\).
+For two owners, each costs at least one: a half-charge
+owner is double-six and needs two pure shared supports
+by Lemma~\ref{lem:ordinary-no-double-strong}, contrary to
+Corollary~\ref{cor:double-six-pair}.
+We first dispose of \(P\ge2\). For three or more owners
+only one can have private supports, since each private
+owner costs at least one. This owner has at least two
+private supports. If all-high or single-six it costs at
+least \(7/4\) or \(5/3\), leaving less than the half unit
+needed by the others. If double-six, its charge is at
+least \(3/2\), with equality requiring two quarter-charge
+owners, impossible without a \(Q_4\). If three-six, it
+costs one and the remaining block has no shared support
+with it. Lemma~\ref{lem:coverage-surplus} assigns that block,
+which contains at least two owners, at least \(3/2\). Thus there are two owners, each of charge one.
+With no triple supports, their private counts satisfy
+\(P_i=s_i-1\), where \(s_i\) is their number of six-neighbours.
+If neither is three-six, both are double-six, giving
+\(b\le2\) and \(N=0\), hence \(k=0\). Their two shared
+supports then violate the same common-support bound.
+Otherwise one is three-six, and the other's supports
+are disjoint from its two private supports. The other has
+charge one and is a closed singleton; equality in
+Lemma~\ref{lem:coverage-surplus} makes it three-six as well. Then \(N=b=k=0\), and
+Section~\ref{sec:double-three-six} applies.
+
+Hence \(P\le1\), and the strengthened receiver bound
+with \(N\le1,z=0\) excludes cubics. If \(k=0\) we
+return to minimum degree five. Otherwise \(N+b\ge4\),
+so marked slack gives
+\[
+ a+N+b\le8-N,\qquad a\le4,\qquad L\le4-a-N.
+\]
+At a shared mark the shared-mark budget gives
+\[
+ P_s\ge6-a-(a-2)(4-a-N)\ge2>P.
+\]
+Consequently \(h=J\), and marked slack yields
+\[
+ 2J\le2L+b+2N\le12-2a-N.
+\]
+If \(a=4\), then \(N=L=0,\ b=4\). A \(Q_4\) forces
+all four owners all-high, \(J=0\), and
+\(3P+2p+q=J+L=0\); the four other supports are all
+common saturated supports, forbidden. Otherwise all
+owners have charge \(1/2\), so all are marked and
+\(J\ge4\), against \(J\le2\).
+
+If \(a=3\), Lemma~\ref{lem:three-owner-rigidity} excludes
+triples, since all-high triple-only owners give
+\(\sigma=2,b=N=0\). Without triples, two half-charge
+double-six owners are required, giving \(J\ge4\),
+contrary to \(J\le3\).
+
+For \(a=2\), both charges are one as above, hence
+\(N=z=0,\ J=P+2,\ b+2p+2P=8\).
+The shared-mark budget gives \(h=J\in\{2,3\}\).
+At a mark \(s\) of owner \(x\), for the other owner
+\(y\), the cross-owner bound gives
+\[
+ 1+d_T(s)+\lambda_s=d_{Q^*}(s)
+ \le P_x+z+\lambda_s+1-K_x(s).
+\]
+So \(d_T(s)+K_x(s)\le P_x+z\).
+One owner has no private support, forbidding all
+cross-owner six-edges; at least \(J-1\) such edges
+are absent. By marked slack \(t\le k\le3\), and
+\[
+ 2w+J\le I\le 6+J+t\le9+J,\qquad
+ I\ge w(7-w)+J-2.
+\]
+Thus \(J\le w\le4\); \(w=3,4\) are impossible.
+For \(w=2\), \(P=0\) and neither mark meets \(T\),
+giving \(10\le I\le8\). This excludes the remaining independent owners.
+
+
+\subsection{One five-vertex}
+Here \(a=1\); write \(s\) for its number of six-neighbours.
+If \(\sigma=1\), equality for the singleton in
+Lemma~\ref{lem:coverage-surplus} gives \(s=3,P=2,b=0\), hence \(k=N=0,z=1\), the single-five
+case of Section~\ref{sec:single-five}.
+
+Otherwise \(z=0\), \(N=4-2\sigma\), and the charge formula gives
+\[
+ P=s+2\sigma-3,\quad b=8-2\sigma-2s,\quad
+ N+b=12-4\sigma-2s.
+\]
+Since \(N+b\ne2\) and \(P\le5-s\), the only cases with
+\(s>0\) are \((\sigma,s)=(2,2),(3/2,1)\).
+The former has \(k=b=0,P=3\) and belongs to
+Section~\ref{sec:single-five}. In the latter \(P=N=1,b=3\)
+and \(1\le k\le2\), since \(b=3>0\).
+If \(k=1\), the five- and four-vertex share three full
+supports, excluded by Proposition~\ref{prop:three-high}.
+If \(k=2\), the strengthened receiver bound
+(\(P=N=1,z=0\)) gives \(g=0\). Now \(|Q|=7,t=2\),
+contrary to \eqref{eq:shared-quartic-capacity}.
+
+It remains that \(s=0\). Now
+\[
+ P\in\{0,1\},\quad N=1-P,\quad b=5-P,\quad
+ k\le3-P,\quad t=2k-3+P.
+\]
+Here \(b\ge4>0\), so \(k\ge1\).
+The sole receiver excludes cubics. We have
+\(|Q|=2k+3\), \(I\le3P+b+t+2N\), and
+\(I\ge\max(2w,w(7-w))\).
+\input{wide_small_two}
+\input{wide_small_three_halves}

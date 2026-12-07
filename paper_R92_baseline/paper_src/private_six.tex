@@ -1,0 +1,130 @@
+\section{Private-root saturation}\label{sec:private-two-common}
+
+\begin{proposition}[Private-root capacity]\label{prop:private-two-common}
+Let \(xs\) be an edge of a simple \(D\)-critical graph,
+with both roots non-full, and let \(k=d(x)+d(s)-D-2\ge1\).
+Suppose \(y\) is distinct from and nonadjacent to both roots,
+\(d(y)\le D-k\), and \(x\) has another non-full neighbour
+\(h\) not adjacent to \(y\). Then \(x,y\) have fewer than
+\(k\) common neighbours.
+\end{proposition}
+\begin{proof}
+Suppose otherwise. In a true root table use \(M,N,C,R\)
+as in Lemma~\ref{lem:protected-path}; \(|R|=k\).
+Write \(p=|C\cap\miss(y)|\). Whenever \(p>0\), there
+are exactly \(k\) common arcs and no path from \(N\)
+through \(R\) back to \(C\), by that lemma.
+
+First consider a true table with \(p>0\); the prefix
+argument in the next paragraphs is restricted to such tables.
+Follow the arcs from every label in \(N\), allowing
+zero steps. These prefixes are disjoint. If \(b\)
+arc tails belong to \(R\), precisely \(k-b\) nonempty
+prefixes terminate at the \(k-b\) labels of \(R\)
+without outgoing arcs. Thus every private stem label
+is reached. Fix the prefix from \(a\in N\) to
+\(w=\varphi(xh)\).
+
+If \(h\) misses \(m\in M\) and \(y\) has a \(C\)-vacancy
+different from \(m\), move that vacancy to \(a\) on
+\(K(M\setminus\{m\},N)\) by protected exchanges.
+Reverse the prefix, give \(xh\) colour \(m\), and
+fill \(xs=a\). A missing \(n\in N\) at \(h\) can
+first be changed into an \(M\)-vacancy by a protected
+exchange. When \(y\) has just one \(C\)-vacancy
+\(\delta\ne n\), choose the \(M\)-colour different
+from \(\delta\), preserving that vacancy.
+Consequently \(h\) cannot miss \(C\) if \(p\ge2\),
+or \(C\setminus\{\delta\}\) if \(p=1\).
+
+Nor can \(h\) miss a colour \(t\in R\) unused at \(y\).
+Such a label has no incoming arc and is not reached
+by the prefixes. It must be a common tail, and its
+path must reach \(C\): it cannot enter a cycle or a
+prefix in \(R\), or terminate at a private stem.
+As in Lemma~\ref{lem:protected-path}, move its
+last head into \(M\) and free \(a\) at \(y\), using
+the one available vacancy and preserving that head.
+The two paths are now disjoint. Reverse both, give
+\(xh\) colour \(t\), and fill \(xs=a\).
+At \(x\) the assignments replace \(a\) by the final
+\(M\)-colour before filling the root. At \(y\) the
+new colours are \(t\), and \(a\) if its prefix is
+nonempty, both previously unused.
+
+Suppose \(p\ge2\), so \(h\) misses \(e\in R\) used at
+\(y\). Free \(a,m\) at \(y\), \(m\in M\), and delete both
+stars, keeping their assignments. The private row \(h\)
+and the rows \(Q_e,Y_e\) assigned \(e\) at \(x,y\) are
+three distinct missing-\(e\) vertices; \(s\) presents both
+\(e,m\). If the complete \((e,m)\)-component at \(h\)
+avoids \(Q_e\), switch it, updating \(Y_e\) to \(m\) if
+affected. Use \(m\) at \(h\), or truncate the prefix at
+a common row whose head becomes \(m\). Shift the prefix
+and fill the root. Otherwise \(h,Q_e\) are linked.
+Switch at \(Y_e\) or reselect \(m\) there, freeing \(e\)
+at \(y\) without disturbing this lock. Reassemble except
+\(xs\): \(h\) misses the unused \(e\), and \(p\ge1\).
+The unused-complement terminal applies. Thus \(p\le1\)
+in every true root table.
+
+Put \(q=|R\setminus\miss(y)|\), so \(p=|C|-d(y)+q\).
+In a table with \(p=1\), all missing colours at \(h\)
+are in \(\{\delta\}\cup(R\cap\varphi(y))\), and its
+stem label lies in \(N\) or in \(R\cap\varphi(y)\)
+by prefix reachability. If its stem has a label
+\(a\in N\), it cannot miss \(\delta\): moving the
+vacancy at \(y\) to \(a\) by protected exchanges
+would preserve its number of missing \(C\)-colours,
+forcing it to miss its own stem colour. Hence
+\(q=0,p=1\) is impossible. If \(d(y)<|C|\), every
+table has \(p\ge1\), a contradiction. We therefore
+have \(d(y)=|C|\). If \(p=0\) in every table, the
+elementary set \(\{x,s,y\}\) covers the palette in
+every table, contradicting Lemma~\ref{lem:palette-lock}
+at the exterior non-full neighbour \(h\).
+Take a table with \(p=q=1\), writing \(r\) for the
+unique used colour of \(R\) at \(y\).
+
+We now obtain a table with \(y\) using precisely
+\(C\), \(xh=a\in N\), and \(h\) missing \(r\in R\).
+If \(xh\) already uses \(N\), the preceding vacancy
+argument shows that \(h\) misses just \(r\).
+The multifan \((x;s,h)\) links \(x,h\) in \((r,m)\)
+for every \(m\in M\). Move \(\delta\) into \(M\);
+the separated \((r,\delta)\)-exchange at \(y\)
+gives the desired table.
+Otherwise \(xh=r\), its prefix is \(a\to r\),
+and \(h\) misses just \(\delta\). Move \(\delta\)
+to \(a\), so \(h\) misses \(a\). Reverse the single
+common row \(a\to r\) and change \(xh\) to \(a\).
+Now \(h\) misses \(r\), \(y\) uses \(C\), and
+the root deficits have not changed. Again the
+multifan links \(x,h\) in every \((r,m)\), \(m\in M\).
+
+In this table no common tail can lie in \(N\).
+Indeed, for such a tail choose \(m\in M\) distinct
+from its head; the complete \((r,m)\)-exchange at
+\(y\) avoids the locked \(x,h\) component and preserves
+the root deficits. It creates one \(C\)-vacancy
+but leaves the specified common arc from \(N\)
+to \(C\), impossible. Hence all \(k\) labels of \(R\)
+are common tails. In particular let \(u\) be the
+common row with \(xu=r\). Its head cannot be in
+\(M\), since otherwise \(x,u,y\) is the complete
+\((r,\varphi(uy))\)-path from \(x\), against the
+multifan lock to \(h\).
+
+Finally introduce \(r\) at \(y\) by a separated
+\((r,m_0)\)-exchange with any \(m_0\in M\).
+The root fan is unchanged. By protected token moves
+at \(y\), put the head of the \(r\)-stem in \(M\),
+say \(m\), and the vacancy at a different
+\(\delta'\in M\), keeping that head fixed.
+The complete \((r,\delta')\)-exchange at \(y\)
+again avoids the locked \(x,h\) component.
+It returns \(y\) to palette \(C\) while preserving
+\(xu=r,\ uy=m\). Now \(x,u,y\) is the entire
+\((r,m)\)-path from \(x\), contradicting its required
+endpoint \(h\). This completes the proof.
+\end{proof}

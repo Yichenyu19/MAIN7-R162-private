@@ -1,0 +1,5852 @@
+[
+  {
+    "path": "Main7/EdgeColoring.lean",
+    "sha256": "B53E26C96C97AD2F31BEFD7A81E2CCCCEFD21686FF41E78F7C8337284965E4DD",
+    "bytes": 775
+  },
+  {
+    "path": "Main7/Kempe.lean",
+    "sha256": "EDC451C854669697CEDEFB85528C74C45F90F066EC27335CBD668EA1F03A0248",
+    "bytes": 5702
+  },
+  {
+    "path": "Main7/EdgeRecovery.lean",
+    "sha256": "23F3E73D9BB6362E17CA36CADF1C455583240D656ABB427247C032DFE73D5F70",
+    "bytes": 7350
+  },
+  {
+    "path": "Main7/Kernel.lean",
+    "sha256": "25EF24C58F0CFF9E2EC91846F833D3F6E1BF1D03E340D43F9867E716E04DF2A0",
+    "bytes": 5707
+  },
+  {
+    "path": "Main7/FanShift.lean",
+    "sha256": "15E38D480AE93C6CBC77CFE081A4EA4D23663237FC8CA070E4E298149FDA5D69",
+    "bytes": 8081
+  },
+  {
+    "path": "Main7/KempeCapacity.lean",
+    "sha256": "3E5BFA342E6737C020C82DEF9C168D9E3D781D463EA809BABC838F65A41CA199",
+    "bytes": 3870
+  },
+  {
+    "path": "Main7/MatchingDescent.lean",
+    "sha256": "87399BF3C60428D6C587BF355E29899704CDAF9FA04E35527B97DEE899F42FB8",
+    "bytes": 4815
+  },
+  {
+    "path": "Main7/RootedColourShave.lean",
+    "sha256": "BA348FF8902BEF95EE8E39307569F52BE6765D2FD7BDB735566997900F15308A",
+    "bytes": 4306
+  },
+  {
+    "path": "Main7/Basic.lean",
+    "sha256": "6C99C00B4E266129E0987C47AC31D73772FE50581B8FF59060ACD1C0695ECFD5",
+    "bytes": 2538
+  },
+  {
+    "path": "Main7/IntegerCut.lean",
+    "sha256": "0785A8EF1D2FD8584AF9ED9741A1A3C762255F7551A9D91F0F82C62250A89A68",
+    "bytes": 4184
+  },
+  {
+    "path": "Main7/RootedRetention.lean",
+    "sha256": "6ECBE3449C825EACB50F9F3270E4B00CD00F802CD34361C96DCC1D94F7B2359B",
+    "bytes": 7020
+  },
+  {
+    "path": "Main7/PhysicalSlots.lean",
+    "sha256": "DF5385FF6956426471746B01D44431FDEC3B3B770E15770C8B3BB3EC34CC23E0",
+    "bytes": 7949
+  },
+  {
+    "path": "Main7/Critical.lean",
+    "sha256": "6A648638E11B7541CFE502B61D5EF3B1A05ABEF2D1B4A9763A525F2CBDD1D23B",
+    "bytes": 684
+  },
+  {
+    "path": "Main7/FanAdjacency.lean",
+    "sha256": "3D59D05BF1F62E8057BF55F2E355851BBAF3DA6E128312F878EB59E818D0449F",
+    "bytes": 24324
+  },
+  {
+    "path": "Main7A2/AuditBetaRoot.lean",
+    "sha256": "8B9779913621C871F8911CD5C05533598C0D43F0D67410CF66243238DD320485",
+    "bytes": 5374
+  },
+  {
+    "path": "Main7A2/AuditBetaTightPath.lean",
+    "sha256": "B2B84F34ACCC22DE9C50CA9ABC39413EAE3EFDA05FEEC784B7AAB4D4B1862A34",
+    "bytes": 4068
+  },
+  {
+    "path": "Main7A2/AuditTightProjection.lean",
+    "sha256": "59240D5541AC347C2025F7BD84F133E4C32C1DB0978DB2C74164A08794544748",
+    "bytes": 7475
+  },
+  {
+    "path": "Main7A2/AuditRemoteLowArm.lean",
+    "sha256": "E77702F0B3D9CEA9A56FE9476854FE222ABCC61E4190CF3FEB1E537585FF0CA6",
+    "bytes": 5710
+  },
+  {
+    "path": "Main7A2/AuditRemoteLowLink.lean",
+    "sha256": "AFEFC4396BCAFCCA8DD2FFED367E60081B0B552504067FCB374C153DBF215AA5",
+    "bytes": 3113
+  },
+  {
+    "path": "Main7A2/AuditSixStemLink.lean",
+    "sha256": "1F26D3CF64AC6F9EE433823B5AC0350DC85840664122BB39424EC9E36DA00C74",
+    "bytes": 3726
+  },
+  {
+    "path": "Main7A2/AuditReceiverSlots.lean",
+    "sha256": "C741D46FADF89FBD49639A1FF91B172E114690B79B352DC2B097C6F2AE76BD75",
+    "bytes": 9167
+  },
+  {
+    "path": "Main7A2/AuditReceiverSwap.lean",
+    "sha256": "0C952666504F0B920BE11454A79DCB1DA2187D437574B12FA01D9236228397C9",
+    "bytes": 9437
+  },
+  {
+    "path": "Main7A2/AuditReceiverCapacity.lean",
+    "sha256": "DE91E2A7298BA62AE803523CD6CE625E7DB2C45BC70321D081BA1FED91AB0824",
+    "bytes": 5661
+  },
+  {
+    "path": "Main7A2/AuditPureCubicParity.lean",
+    "sha256": "1044B1568A5B7233532C640BC15F384D67CF7E19591A72399F8454F2AB7594C0",
+    "bytes": 9701
+  },
+  {
+    "path": "Main7A2/AuditPureCubicClosure.lean",
+    "sha256": "CC10B6AC74E3A191087250A67CB855CEA8AA6C5AAE5F695275B4DCCA32AA42FD",
+    "bytes": 5473
+  },
+  {
+    "path": "Main7A2/AuditPureCubicCounting.lean",
+    "sha256": "68F1375C6611DCB1EF094D9BB0C78C9603551FA410E214436F2F950CCC19E26E",
+    "bytes": 15806
+  },
+  {
+    "path": "Main7A2/AuditPureCubicReceivers.lean",
+    "sha256": "837597A9B6D15079F4D093B07C576F5422ABD4AEEE5124A4FEFABA03FBB95A3D",
+    "bytes": 8123
+  },
+  {
+    "path": "Main7A2/AuditSpecialTightSix.lean",
+    "sha256": "09C538FD1D08D6DFEDB81BEAFCC9E40A918A2A6FC18BFCAA9CE146E22512AC1E",
+    "bytes": 7827
+  },
+  {
+    "path": "Main7A2/AuditSpecialPureGateway.lean",
+    "sha256": "D8E27D67BB0D74E08695A9636B616A7132B43FB5C1597822709DE33F7D5AF33B",
+    "bytes": 5650
+  },
+  {
+    "path": "Main7A2/AuditSpecialDoubleCubic.lean",
+    "sha256": "61320BCD3EC397E651E57399B2EDCC458E0CCEA396735408FD62B813E83EBA8C",
+    "bytes": 7041
+  },
+  {
+    "path": "Main7/RigidPair.lean",
+    "sha256": "B6D8704C0D27FF9A18710B5EA73E421E27C4AD52AAD44F3541A9B0DDD2F49150",
+    "bytes": 11161
+  },
+  {
+    "path": "Main7A2/Discharging.lean",
+    "sha256": "1C22190659345E066DAB900561632686AE47FEED9CB1D7AE9F93D2498DE1E472",
+    "bytes": 2484
+  },
+  {
+    "path": "Main7A2/TwoVertices.lean",
+    "sha256": "3C9B6D1C45D55501EAC44F99D9B26070F4859BE25D3D83D1D6E5BC84C24E98F6",
+    "bytes": 5931
+  },
+  {
+    "path": "Main7A2/DonorLedger.lean",
+    "sha256": "DC8DB48FDC179EDA7FA285E4768E91A0478B1EBBCFF242006A7ED825C31D84F0",
+    "bytes": 3772
+  },
+  {
+    "path": "Main7A2/TripleSelection.lean",
+    "sha256": "C6E13BE8025F128C4CEB76C440AA3C32247DCD6203FAAB82A059CE2E616763E4",
+    "bytes": 10522
+  },
+  {
+    "path": "Main7A2/DonorCapacity.lean",
+    "sha256": "5620BF3EEAE293181E302E5B339360F52CB5F69A3822421FACE5C9DC659CEC24",
+    "bytes": 5057
+  },
+  {
+    "path": "Main7A2/RootedDonorBound.lean",
+    "sha256": "DEF18A0A89A8BFF7206AE5BC1AD1D3E293C549626FCBE3241AE5087E435AF206",
+    "bytes": 2251
+  },
+  {
+    "path": "Main7A2/PhysicalDonor.lean",
+    "sha256": "5699FD1F61AA0811D42A99A1A5EA9EC2ECF6F59AAB6982E93C35BCA19142A560",
+    "bytes": 10544
+  },
+  {
+    "path": "Main7A2/AllParentHits.lean",
+    "sha256": "8CBEF231EB7CCBF5E74E59614C4B78EC7CDD217B93F9E54E5A7F16B4ACE54E90",
+    "bytes": 3984
+  },
+  {
+    "path": "Main7A2/PhysicalDonorLedger.lean",
+    "sha256": "7052588E4FA50A15FA5FD37A1CE7E968B955B399C54C3273374D159B40CC676A",
+    "bytes": 7398
+  },
+  {
+    "path": "Main7A2/TwoTerminalSaturation.lean",
+    "sha256": "FF9ABD1BF4B106CA567FC8CB19ECE31A9FB51AD499D750F08DFBC0D42E164632",
+    "bytes": 2083
+  },
+  {
+    "path": "Main7A2/TerminalRestoration.lean",
+    "sha256": "96F0AD2CFF8770DF730526C371BB0C85FED7623DF49EF18A7A4EBCF7EE05CD63",
+    "bytes": 3926
+  },
+  {
+    "path": "Main7A2/TwinParentAssignment.lean",
+    "sha256": "CC0AEBB247E49A6673F9EA99EE8F500ACBBB81D8E82A1775A85DCDEE9B8F7473",
+    "bytes": 3160
+  },
+  {
+    "path": "Main7A2/TerminalColourBalance.lean",
+    "sha256": "3018DDFFED6556F8738D667C78270F73A81DC5DE432D2BFB38C7D994C30E2080",
+    "bytes": 4302
+  },
+  {
+    "path": "Main7A2/TwoPairMissingAssignment.lean",
+    "sha256": "66BCDFE9703E6D959BA5874D45F6AC03ECA7C5D00E9C17BA9EDB72F297F61727",
+    "bytes": 2929
+  },
+  {
+    "path": "Main7A2/AdjacentTriangle.lean",
+    "sha256": "CF8947E78CA6A70874B43F2B30519B208FFD9216D40A403CB6E1B77D02678AE3",
+    "bytes": 4296
+  },
+  {
+    "path": "Main7A2/AdjacentPairLock.lean",
+    "sha256": "03AAE2E905D70F6B0FE7D5411ED80F80BB4B077B4F779D4362D24F5C3C2EC961",
+    "bytes": 5231
+  },
+  {
+    "path": "Main7A2/AdjacentPairInitial.lean",
+    "sha256": "4BBB3B16CD7C827458AB37EF910DFAF0B98A98D67CBB6DF6461296B555EBB76C",
+    "bytes": 3150
+  },
+  {
+    "path": "Main7A2/AdjacentProtectedSwap.lean",
+    "sha256": "C9F5019A1E5A7A6D1DBBAEB5D63B3308B2C37C45EEFE44681B9B27C19E3AA9B8",
+    "bytes": 4732
+  },
+  {
+    "path": "Main7A2/AdjacentPathOrbit.lean",
+    "sha256": "663FA6B5622CEA0F6913ED173861D494BF8C6C4C782AD3C8E6D3EF715C6B6771",
+    "bytes": 7848
+  },
+  {
+    "path": "Main7A2/AdjacentPathPhysical.lean",
+    "sha256": "A29E012A0EE9DC1563B4D84AA69CCA4CFD4233F9FBD2C27FCD5EEEFED1F210ED",
+    "bytes": 7385
+  },
+  {
+    "path": "Main7A2/AdjacentParentPayment.lean",
+    "sha256": "B7B9B35F910D5BC710CFEF2812428AA15FCDEB46BDEDD465F1C364545505306A",
+    "bytes": 8473
+  },
+  {
+    "path": "Main7A2/PhysicalChargeLedger.lean",
+    "sha256": "7C22D16221A9E625C8397E28883BF3DB4BBB168DC4E2B91DA5455D46BD8C4E32",
+    "bytes": 3911
+  },
+  {
+    "path": "Main7A2/TerminalCore.lean",
+    "sha256": "CFCD96AB7E772D98A856C917E5A132F9835F4743D340B2080DF7C3E1A1D5A6E8",
+    "bytes": 4442
+  },
+  {
+    "path": "Main7A2/TerminalCoreMissing.lean",
+    "sha256": "AC9EB10E8F89EFE5D01C3EF9DBEEF9A3BF71DC0DA18EA1763780D4348B018250",
+    "bytes": 2329
+  },
+  {
+    "path": "Main7A2/TwoTerminalInitial.lean",
+    "sha256": "636F381466799628C6C93FB46A51561FF4090AC2638A52DFAD92F650FDAD5DD1",
+    "bytes": 3655
+  },
+  {
+    "path": "Main7A2/TwoTerminalClosure.lean",
+    "sha256": "D60E928959D4587D9CCE89DB2582AE5018D44C7E274AD4B6B09B33E61724A27B",
+    "bytes": 5254
+  },
+  {
+    "path": "Main7/FanReroot.lean",
+    "sha256": "8378F081940FE1F2BB13186DD3A93F9E8130CE9F5AED12EB6AD3FFDA0D72062F",
+    "bytes": 9542
+  },
+  {
+    "path": "Main7A2/RigidRootMove.lean",
+    "sha256": "50D240D0D6F9DE7E3C0A56E76C5A266683A510E5021887865BE024108DD54300",
+    "bytes": 4105
+  },
+  {
+    "path": "Main7A2/RigidLegSeparation.lean",
+    "sha256": "02F7B47D91FCCBBDB8AC2D6C29C61958053187C657F10E268D285EAF15892FEF",
+    "bytes": 3900
+  },
+  {
+    "path": "Main7A2/RigidDonorLocal.lean",
+    "sha256": "5C824855B3FFA61E516B75B448A80651DD47A8D4DCD3403354C25DC115B4A715",
+    "bytes": 4189
+  },
+  {
+    "path": "Main7A2/RootedDonorTransport.lean",
+    "sha256": "67A9BF4188BA557BE7B46DBB2769B1F518558B59BEDE60EA3698014F9CEB1F41",
+    "bytes": 3477
+  },
+  {
+    "path": "Main7A2/PhysicalRigidDonor.lean",
+    "sha256": "6B6AC810E53D98C500392F025E4497C1CDE607FC1B710A0A5EEC48C701A923A6",
+    "bytes": 5214
+  },
+  {
+    "path": "Main7A2/FiveDonorPattern.lean",
+    "sha256": "324AE5648BC0ABCC291818D6693F729DB8CE30CBB4A2393649FE05D992FAA7FB",
+    "bytes": 5003
+  },
+  {
+    "path": "Main7A2/FiveDonorSeparation.lean",
+    "sha256": "1514AD8759D4467DC3FD48960C7BC402CA7C571A65472B2283343037E9413D5F",
+    "bytes": 4330
+  },
+  {
+    "path": "Main7A2/FiveDonorCounting.lean",
+    "sha256": "06990259B6BC827A6BF48F9AA1B1F804A50EE6D6ABB218BA04FDDCF8B8BE3E90",
+    "bytes": 5345
+  },
+  {
+    "path": "Main7A2/FiveOppositePatterns.lean",
+    "sha256": "124556C867E51C1916EC1AC9976E0D2C9CA3F6E19C63595D9B18BB05396908F2",
+    "bytes": 3592
+  },
+  {
+    "path": "Main7A2/FiveTerminalShape.lean",
+    "sha256": "A9098D0581C6C2C9FA66D9A75D758CE26376CCD296DEDD925BC49F26814EDD04",
+    "bytes": 5248
+  },
+  {
+    "path": "Main7A2/FiveTerminalTwins.lean",
+    "sha256": "20FA61BA5133BEFDA12205348790AAC736B253B23B1EA0EE37C843D9C21F9A5E",
+    "bytes": 3860
+  },
+  {
+    "path": "Main7A2/TerminalRootLabels.lean",
+    "sha256": "5771B93DB969D115A3273D4AFE5C72E8E49ACBD7C6DBF15E8A326A50CC4746FF",
+    "bytes": 5737
+  },
+  {
+    "path": "Main7A2/ProtectedTripleBalance.lean",
+    "sha256": "5CD25F974384E215B89B2989B001E5A85B5AE6ECBB6C8134FECC77719CEBC13B",
+    "bytes": 4282
+  },
+  {
+    "path": "Main7A2/FiveParentPermutation.lean",
+    "sha256": "47AC470B4ED44AF8C7CC8BD71D95A450B57D970B94D73114B983DAE9F2C20EA7",
+    "bytes": 5089
+  },
+  {
+    "path": "Main7A2/FiveParentBalanceAssignment.lean",
+    "sha256": "E2589600917ECA03BA2ABE739D660A4EA28526C9325644027C6A0EF6916ADF4E",
+    "bytes": 3416
+  },
+  {
+    "path": "Main7A2/FiveRestorationHelpers.lean",
+    "sha256": "D84538DE220F837B0324DDF95253A036861ECA76B8CB3F94DB61D1687A977EFD",
+    "bytes": 3299
+  },
+  {
+    "path": "Main7A2/FiveTerminalRestoration.lean",
+    "sha256": "B9008FA70C5BBE13A1DB63C2CB72E384CC09F7202B4E79498B86D74FE09E5B6E",
+    "bytes": 7512
+  },
+  {
+    "path": "Main7A2/DegreeTwoClosure.lean",
+    "sha256": "3BC2085782B1700191BED76B16CD06BD68597A0214474180C96D85E6DEE089CF",
+    "bytes": 2534
+  },
+  {
+    "path": "Main7A2/BetaRootPhysical.lean",
+    "sha256": "D2400A4409CA2C451C601D83B3559FE0572A758E46FD6536A494461BB0B37B86",
+    "bytes": 4359
+  },
+  {
+    "path": "Main7A2/BetaDonorPhysical.lean",
+    "sha256": "E2CF2945EFD87CFC5D8BCC3BCD01C85E1D0540939C16BD757B423EA36A67F952",
+    "bytes": 3603
+  },
+  {
+    "path": "Main7A2/CLMZCharge.lean",
+    "sha256": "28C3000422E49914D88995455E8E3E8D03190FF277EDD84EFBF1B7DDCCADFF58",
+    "bytes": 6958
+  },
+  {
+    "path": "Main7A2/CLMZLowCharge.lean",
+    "sha256": "821D8CF6AD6B720DE8BCC4E0E1A8C2ED68C55A8141E5CD28FFC0722C5B1A13F2",
+    "bytes": 3862
+  },
+  {
+    "path": "Main7A2/CLMZCleanCharge.lean",
+    "sha256": "62E415F44A760FCC17ED0E8C82205D3B6092B4C55E7A5C73EDC79CE8A92310BC",
+    "bytes": 5976
+  },
+  {
+    "path": "Main7A2/AuditSpecialCleanFive.lean",
+    "sha256": "ADE06D1F6CEC0DB363EFF6D61AD6F962929B7AC518E5BD201EDED2432481E3D0",
+    "bytes": 5501
+  },
+  {
+    "path": "Main7A2/AuditSpecialPureCharge.lean",
+    "sha256": "1B7F5850DCC1751C65F4AD504EBF4CFDC183AC81EF4360A4AD888886A06C803B",
+    "bytes": 8019
+  },
+  {
+    "path": "Main7A2/AuditSpecialChargeEquality.lean",
+    "sha256": "468AAB0E897AA49A04283ABFF2FA5634798D7929445A9D2527D1B6054935611E",
+    "bytes": 7348
+  },
+  {
+    "path": "Main7A2/AuditSpecialPureClosure.lean",
+    "sha256": "9C821FC20D18DC67B2794B0E0700AC76F6878E99F1E1506DB6D05FE6DC9E4D15",
+    "bytes": 4744
+  },
+  {
+    "path": "Main7A2/AuditSpecialFullPalette.lean",
+    "sha256": "18F03F49635474BE99F6D12D6508D53EDC0D42852ACD8D9A5171CAAD3ED4D7CD",
+    "bytes": 6246
+  },
+  {
+    "path": "Main7A2/AuditSpecialFullLink.lean",
+    "sha256": "11C2F93BB51BA133DEEA20311EB2E0FC0558F9904E029411053BBCDF8EA3BE60",
+    "bytes": 5912
+  },
+  {
+    "path": "Main7A2/AuditSpecialMultiArm.lean",
+    "sha256": "940AA815CE9AF590D477AB87D6A868826431B0E06770D3A66A56D0BFBA33D7F8",
+    "bytes": 4757
+  },
+  {
+    "path": "Main7A2/AuditSpecialQuarticDonors.lean",
+    "sha256": "98C6BB7E21D01E373C75BF8932A4F0092137E16E212918C9B51D42B12C5E89B4",
+    "bytes": 2776
+  },
+  {
+    "path": "Main7A2/CLMZOrdinaryCharge.lean",
+    "sha256": "97B91208B39996F1A2113945ABD59F739A78482286049E73218DC78EEA12F7B4",
+    "bytes": 6878
+  },
+  {
+    "path": "Main7A2/CLMZFiveNetCharge.lean",
+    "sha256": "4052B5B03E57D8BD8F82BF045CB30F079FEA18B058E34A4ED51366EA16D2FA34",
+    "bytes": 7404
+  },
+  {
+    "path": "Main7A2/TightRootPalette.lean",
+    "sha256": "057994794819801A615CBC7AAF1B101DF000755E693DA9A19297485CDEB64D19",
+    "bytes": 6235
+  },
+  {
+    "path": "Main7A2/TightRootFullPath.lean",
+    "sha256": "53E5BED5C46E465AFBD00D8F9DF60A19442BC964B51E69F07B3F210847E795F0",
+    "bytes": 7336
+  },
+  {
+    "path": "Main7A2/AuditSpecialLongGateway.lean",
+    "sha256": "EB4D25D85E3D34A20CD25AC5E231E95DB32B604CB81F6347B40CDB25113F8919",
+    "bytes": 2332
+  },
+  {
+    "path": "Main7A2/AuditSpecialSingleEdgeSwitch.lean",
+    "sha256": "6AFAFFC32ABA4C234C5A8AC65112627D2764C8BB9485836EFADCA3F1271C775A",
+    "bytes": 8190
+  },
+  {
+    "path": "Main7A2/AuditRemotePresentFive.lean",
+    "sha256": "89629FE89C3AF51560481225602B3BE946B8CC28502C0A6ED8262142F834CBF1",
+    "bytes": 2389
+  },
+  {
+    "path": "Main7A2/AuditSpecialFiveSwitch.lean",
+    "sha256": "0E8FD408158202764627141B71A0A7A1A8F91897217A9CF931CB35CC039FF4C8",
+    "bytes": 4713
+  },
+  {
+    "path": "Main7A2/AuditSpecialFiveExclusion.lean",
+    "sha256": "784CD968BD87CF52E2984C745040200A0AA264DD5FF467A525340CB61F978529",
+    "bytes": 10394
+  },
+  {
+    "path": "Main7A2/AuditSpecialSmallCharge.lean",
+    "sha256": "B9B0A605012CD59A46C6E5F5AD38050A91E5889FCD00E5BD2839099C79418DBA",
+    "bytes": 7531
+  },
+  {
+    "path": "Main7A2/AuditSpecialBRealDonors.lean",
+    "sha256": "D1A66EFF3AD1155E4AD0AFE49454428CD84C27D3449671EBC5F140747849EAB7",
+    "bytes": 6924
+  },
+  {
+    "path": "Main7A2/AuditSpecialFiveSignature.lean",
+    "sha256": "B4856B6C9D272BDB560F603A8D4CBAFCE6C4FB19AE465997C55E54C543DF0088",
+    "bytes": 7011
+  },
+  {
+    "path": "Main7A2/AuditSpecialFiveActivePair.lean",
+    "sha256": "5066D116C753132FA73A72BDEC9ECD3DA76A0BC30FBC4386D7BBAFE384482B43",
+    "bytes": 8023
+  },
+  {
+    "path": "Main7A2/AuditSpecialFiveRemoteUnique.lean",
+    "sha256": "0E2174D7623BE6FA69398C477C79A37903347861CF8F6C669BC5CCDA44B2A61D",
+    "bytes": 8440
+  },
+  {
+    "path": "Main7A2/AuditSpecialFivePhysicalBound.lean",
+    "sha256": "EFD2B1AEF0569E9DD84076FABBBDA9A5486C3BBBFA5897CF01090A927C9672C5",
+    "bytes": 7753
+  },
+  {
+    "path": "Main7A2/AuditC5ReceiverCompensation.lean",
+    "sha256": "4BF49CB5C613B166F787B3145F9B691D9C5AB946A018318E064090764F780904",
+    "bytes": 7446
+  },
+  {
+    "path": "Main7A2/AuditC5JointReceiverBudget.lean",
+    "sha256": "F50657ABEC7C97E7489F16DD57E12E271BBB8F40AA982CAA0E4C0550BB49EF68",
+    "bytes": 7522
+  },
+  {
+    "path": "Main7A2/AuditC5AggregateCharge.lean",
+    "sha256": "C870F4296192F5DE4CDBDEF424A7630116CAF1CBD58E86C9985457215DD0FB31",
+    "bytes": 6973
+  },
+  {
+    "path": "Main7A2/AuditC5TwoThreeGate.lean",
+    "sha256": "641418B453F5E143DED6B57623E0E51FA7DB83A7DE8199F589CF19ECA1FA9301",
+    "bytes": 2680
+  },
+  {
+    "path": "Main7A2/AuditC5PhysicalGateway.lean",
+    "sha256": "BFCEEFC1FFB5AEF4DD1C777FFBADCBF405DB70E2AD91C7F8D9E1C7004C6CE29C",
+    "bytes": 1696
+  },
+  {
+    "path": "Main7A2/Tight45Charge.lean",
+    "sha256": "E580117E90F440B0DD0F31A27EE450FD896AE2DA142D2C338B3B28E290E0CD25",
+    "bytes": 9317
+  },
+  {
+    "path": "Main7A2/AuditFiveAdjustedPayment.lean",
+    "sha256": "5D5B3B6FADD69D54D4467C3B9C6A2BF71DF77BAC7229ECF64B25916ABEBD6054",
+    "bytes": 8912
+  },
+  {
+    "path": "Main7A2/AuditFiveOwnerPayment.lean",
+    "sha256": "CCB14EFC807EFFED9292642D2BA9A4CEC9EEB7CA92906A64C30A5C1E02DD1F6D",
+    "bytes": 5886
+  },
+  {
+    "path": "Main7A2/AuditFiveCapacityPhysical.lean",
+    "sha256": "6C70DBC3F4E9DBC158A8AEECF9721E909FA6F874D45DB3C90E7A4A2B57DC8ADB",
+    "bytes": 4442
+  },
+  {
+    "path": "Main7A2/AuditFiveExactCapacity.lean",
+    "sha256": "50B6CFC5984E580C03C310DD4BB2DD87DCF352ED8BCF4FB687AC8D17E26F742F",
+    "bytes": 5923
+  },
+  {
+    "path": "Main7A2/AuditFiveWeightedGateway.lean",
+    "sha256": "D01907CEEB4BE3E9A7B5110FE8F487BC6417E3EA9CF76E54F9FE6DE61285B8B3",
+    "bytes": 5005
+  },
+  {
+    "path": "Main7A2/AuditC5Multiplicity.lean",
+    "sha256": "181159FEE929644AFB51C64AAD3F7E2D6F81D220990F11D5231CE9C479AB6520",
+    "bytes": 5842
+  },
+  {
+    "path": "Main7A2/AuditC5WeightedSlack.lean",
+    "sha256": "75A5C72A18AAFEE098AED40025959EED3F15A746C0181607525E998C5CB81D23",
+    "bytes": 6584
+  },
+  {
+    "path": "Main7A2/AuditC5TwoCleanStructure.lean",
+    "sha256": "63D12B19B18E03FF247B2025846B64A79DDA3BBD53C32EFC3535CDAA36A5E747",
+    "bytes": 7919
+  },
+  {
+    "path": "Main7A2/TightRootSwap.lean",
+    "sha256": "CABCC6326D2E6ABB09907C944E60E2269F861E991A527FE984702A877A5E9047",
+    "bytes": 3480
+  },
+  {
+    "path": "Main7A2/TightLongPathBase.lean",
+    "sha256": "1BA8BBF580E4F4D733E4E8F68F8C0C1D2D39B2C364758D2DE014B844D6BB7DCC",
+    "bytes": 4006
+  },
+  {
+    "path": "Main7A2/TightThirdSwap.lean",
+    "sha256": "87218E20C9E67196C58D560EFD8F26E9478B972AEEF8B35489A5D27D799A4854",
+    "bytes": 3337
+  },
+  {
+    "path": "Main7A2/TightLongNormalize.lean",
+    "sha256": "F52C770D62570D1A4EFC7BC1852B1B5D874C6DAD2CFEB66159221003A1AC9D35",
+    "bytes": 4285
+  },
+  {
+    "path": "Main7A2/TightLongBothMissing.lean",
+    "sha256": "9FF04B3F60642EBED5F11E57810D2ABA8FD6988E03A5DEA76BFDD1925146A81B",
+    "bytes": 4223
+  },
+  {
+    "path": "Main7A2/TightLongClosure.lean",
+    "sha256": "4CBCF14FCC6DE09CA5704C30517A313B23AEECFDC677A413EFEA150E69752BE5",
+    "bytes": 4929
+  },
+  {
+    "path": "Main7A2/TightLongPhysical.lean",
+    "sha256": "A1053CADB980E579ACB6FA1CF21F2DAE2339A5E8C7CD9B9ED7F8A991A5C3146C",
+    "bytes": 3852
+  },
+  {
+    "path": "Main7A2/AuditFiveFiveTriangle.lean",
+    "sha256": "48920C0A2861376BDDAC680BFE7491942A83DFF11ED40092B7AEB35735280B9A",
+    "bytes": 8826
+  },
+  {
+    "path": "Main7A2/AuditFiveFiveCapacity.lean",
+    "sha256": "03D5D63C99005B483BED946A9FCAC045D9F57EA5A29DE301EEE521B36C59CE13",
+    "bytes": 7835
+  },
+  {
+    "path": "Main7A2/AuditFiveFiveLinks.lean",
+    "sha256": "62DF099DE2300397C2B6E7CF699195EF8A29ABAE31BA10FF0EACA5AEFD393F6E",
+    "bytes": 8389
+  },
+  {
+    "path": "Main7A2/AuditFiveFiveSixExclusion.lean",
+    "sha256": "DDF34E1EDF1DBB7EAD596906F1ABFE65608FB7E69B2CBEC6B9AE06ADA7FFAD5F",
+    "bytes": 8618
+  },
+  {
+    "path": "Main7A2/AuditFiveFivePaymentClosure.lean",
+    "sha256": "DCF8B1479A5772A4E34659B9D34925CB5BD48DF3D719FE50333B8B2EBD7D5B59",
+    "bytes": 5894
+  },
+  {
+    "path": "Main7A2/AuditRetainedPaletteKernel.lean",
+    "sha256": "06F33BB27C8B80B74EA7FCBBFF2D055B3D56938D055D5AE5E9281C825023C415",
+    "bytes": 3710
+  },
+  {
+    "path": "Main7A2/AuditCommonPaletteTight.lean",
+    "sha256": "070BC6889E09BD16B7A8688E1E715125F54503AE8ECEEF4DD08664B43D8B8BBD",
+    "bytes": 4657
+  },
+  {
+    "path": "Main7A2/AuditFiveSixDoubleProjection.lean",
+    "sha256": "A27461D99B1A831F58664E59949F6F9486146E9B1010E588A533F30444243BA0",
+    "bytes": 5870
+  },
+  {
+    "path": "Main7A2/AuditFiveSixSingleCapacity.lean",
+    "sha256": "0916696565FF9C92577AE6818AEBA09E6E1263B137C9CA78A2CA82AFAFFA7E52",
+    "bytes": 3273
+  },
+  {
+    "path": "Main7A2/AuditGeneralPalette.lean",
+    "sha256": "D138A57A4A9A2E512CFED3452290F3CFCF1E76CF1B5BA397C68435065FB8ACD1",
+    "bytes": 8039
+  },
+  {
+    "path": "Main7A2/AuditGeneralNearTight.lean",
+    "sha256": "F41BD73899D999F2256C3F9B5B72DDE7A1BC778EC78E78A38A6C28A1EB56E350",
+    "bytes": 5032
+  },
+  {
+    "path": "Main7A2/AuditFiveSixSingleDichotomy.lean",
+    "sha256": "88E1D92F49AEED487664AB29352B3236EC522CC54F24E6004BE24E9F71A6E61F",
+    "bytes": 5121
+  },
+  {
+    "path": "Main7A2/AuditFiveSixRetainedSix.lean",
+    "sha256": "868E7CD4DF3489AAB93810D20A77AE020FD8D3CB09D8E3C6D6C593C2D7DFE250",
+    "bytes": 6143
+  },
+  {
+    "path": "Main7A2/AuditFiveSixDistinctMissing.lean",
+    "sha256": "9D8D7B79C49FBAD50B708DE5C6F1EBC09C8B5D08DDD9787AD1508982370AA3D6",
+    "bytes": 5503
+  },
+  {
+    "path": "Main7A2/AuditFiveSixProtectedFan.lean",
+    "sha256": "061675AB88F5930B3116408B24728AA016DE1792173A96B1555A98B84A19DC29",
+    "bytes": 8541
+  },
+  {
+    "path": "Main7A2/AuditFiveSixProtectedClosure.lean",
+    "sha256": "8AA1715CD68DF6D60218728DED8EF80F5202D053E11C4497D969D36C5D7EA733",
+    "bytes": 6919
+  },
+  {
+    "path": "Main7A2/AuditFiveSixProtectedPayment.lean",
+    "sha256": "D73A92111F6CFA574A7E88DE7B276DA22EACCF73D4479587D2009913CB2C356A",
+    "bytes": 1601
+  },
+  {
+    "path": "Main7A2/AuditFanMigration.lean",
+    "sha256": "97BBE820A315EB5E93E12F09EFE0FDA7822B7FAAA62A086AB2A288CD3B582175",
+    "bytes": 1877
+  },
+  {
+    "path": "Main7A2/AuditFiveSixMigrate.lean",
+    "sha256": "2DFE931C23A18F6E8F23E9EBE6BFBA04C5D0192BC161EA31E05FDF40E10487CD",
+    "bytes": 3252
+  },
+  {
+    "path": "Main7A2/AuditFiveSixCommonSwap.lean",
+    "sha256": "A38C206DD58AD28A5B16BC4C6F677AC00BE64D9845E6A044AF5FCBBC631E9114",
+    "bytes": 4547
+  },
+  {
+    "path": "Main7A2/TightPureBExclusive.lean",
+    "sha256": "3D371BD2ED6374998ECE68A8EC9D5B74387CC3954BA3187A125FDE5C33C31426",
+    "bytes": 2257
+  },
+  {
+    "path": "Main7A2/TightPureCContract.lean",
+    "sha256": "3885AD3939D998C8055A35F93865374BB0B4FF749B07AA91700781598039F755",
+    "bytes": 2297
+  },
+  {
+    "path": "Main7A2/NearOrbitPhysicalSlots.lean",
+    "sha256": "CA055A61F31253DE8B2791D20AF0E4A413D2B420C0ED3CD8B6E0550424B818D6",
+    "bytes": 6248
+  },
+  {
+    "path": "Main7A2/NearOrbitModel.lean",
+    "sha256": "C67447FDC7CCAB69529EEBAF819C6F6D7772C6830BA6FAC084739A649CDC5C70",
+    "bytes": 4530
+  },
+  {
+    "path": "Main7A2/NearOrbitFrame.lean",
+    "sha256": "1DF1F3BB8B1A75458A039DA125B7F96CB7B2768322B5F48C836B22C99402E834",
+    "bytes": 7997
+  },
+  {
+    "path": "Main7A2/NearOrbitAdmissible.lean",
+    "sha256": "BA81C943C905D3CDA02C1C44386396E014570045F46BBA1D95B7354ACDFDA3A6",
+    "bytes": 6298
+  },
+  {
+    "path": "Main7A2/NearOrbitLift.lean",
+    "sha256": "D3884F261C8F4742B4AF1DF73D2E8FD9332D051DACE3B254F60EAC84B414E58B",
+    "bytes": 5416
+  },
+  {
+    "path": "Main7A2/NearOrbitGateway.lean",
+    "sha256": "627F9394BA17563B33A4C64B0B16AB3126C81B211D6D7D0375AE2A50CEFA5EBE",
+    "bytes": 6303
+  },
+  {
+    "path": "Main7A2/NearOrbitRename.lean",
+    "sha256": "7387C758BF39EEB09F14A281E398ADE894F07738DA808BB19CC47BC55948CD7A",
+    "bytes": 5667
+  },
+  {
+    "path": "Main7A2/NearOrbitNormalize.lean",
+    "sha256": "9D54A169DD3599149A5CBEF3FDBF721620AEE0D90C7A087A169AD41656067A22",
+    "bytes": 4955
+  },
+  {
+    "path": "Main7A2/NearOrbitDecidable.lean",
+    "sha256": "EDFBEFF719A7CC1F4E2B6216FFDF27C13E1313EC2657F4BC700175F6B9498B69",
+    "bytes": 2280
+  },
+  {
+    "path": "Main7A2/NearOrbitRepresentative.lean",
+    "sha256": "8B92EB3859B3C57A166479FCFA69D87C371415318D057385F632A1A1E8989FBA",
+    "bytes": 4580
+  },
+  {
+    "path": "Main7A2/NearOrbitCertChecker.lean",
+    "sha256": "F4E4F0FFD7124834A51820BAAB9600AF3852ED01A936A44F97D08CEF34363540",
+    "bytes": 5122
+  },
+  {
+    "path": "Main7A2/R20QuickCert.lean",
+    "sha256": "E5F591C8C70CE92C72919FE49E1F3B7416EE5C9B4710AC24AEB4ECF147F8EE3D",
+    "bytes": 4498
+  },
+  {
+    "path": "Main7A2/R20QuickStrong.lean",
+    "sha256": "1C86A74B895559E43F610231313A75FAC3C3C3447A28ABF8F8656102AA2B8BD0",
+    "bytes": 3200
+  },
+  {
+    "path": "Main7A2/NearOrbitCertData32.lean",
+    "sha256": "4B537491F69F1D49A54601D14EA6623D04C0CED936F608AF757B46366740CBEF",
+    "bytes": 18753
+  },
+  {
+    "path": "Main7A2/R21BQuickData32.lean",
+    "sha256": "61993D22E2F907491FC1FCF50AD064E65B130428E301358C2A74936870B1556E",
+    "bytes": 2577
+  },
+  {
+    "path": "Main7A2/R21BStrong32Chunk0.lean",
+    "sha256": "AB8D214AC0B84CE34AF5A998B9FB3E5EDB4544D7279FE3BE49F6F94A4D4BF263",
+    "bytes": 1136
+  },
+  {
+    "path": "Main7A2/R21BStrong32Chunk1.lean",
+    "sha256": "2BA15E1CA315571FE8716D19D99122929A39CE7723CD459E8F548ECD231066A7",
+    "bytes": 1146
+  },
+  {
+    "path": "Main7A2/R21BStrong32Chunk2.lean",
+    "sha256": "DCD4301CF1F8590607372910AEE6E0EA6B02D3BE0BE257C2B1E64926CA9F24E3",
+    "bytes": 1156
+  },
+  {
+    "path": "Main7A2/R21BStrong32Chunk3.lean",
+    "sha256": "E40455E4BE30228869852F3F212B14703CB50A5EDBB02C6C980757FB57D54B83",
+    "bytes": 1156
+  },
+  {
+    "path": "Main7A2/R21BStrong32Chunk4.lean",
+    "sha256": "C611C0D813D343134DCC59A76A3E0C7E169A54727700F99DFAE1AD8667698211",
+    "bytes": 531
+  },
+  {
+    "path": "Main7A2/NearOrbitPaletteCover.lean",
+    "sha256": "8C6A88DB94327F49914E2BD5BDACBC833E275F4E13EF0063B2F1C46882366A02",
+    "bytes": 7950
+  },
+  {
+    "path": "Main7A2/R21BPalette32.lean",
+    "sha256": "EC898E6A37CFFC70C0D4BB00FB8420FC7C6EB89029E1D43842BE8CF65535D812",
+    "bytes": 4576
+  },
+  {
+    "path": "Main7A2/R21BPalette32Pair0.lean",
+    "sha256": "9D3913617287558E8D309BC4F479DE7C5AFBA2791B7501F5194EA9D701F1D06B",
+    "bytes": 890
+  },
+  {
+    "path": "Main7A2/R21BPalette32Pair1.lean",
+    "sha256": "3D416BD0892D587517AE56323F94D08BD275E912A056A2939F29745472C2E7E2",
+    "bytes": 896
+  },
+  {
+    "path": "Main7A2/R21BPalette32Pair2.lean",
+    "sha256": "18DC8AF408D995D1A8DC36CCA3D8A5DA48C357F3B1552B819569BEBDFA6742ED",
+    "bytes": 898
+  },
+  {
+    "path": "Main7A2/R21BPalette32Pair3.lean",
+    "sha256": "C3DBAE52572364FAFD2DAF2A98F263081E34C51B75149455EE1769B84C80CAD3",
+    "bytes": 898
+  },
+  {
+    "path": "Main7A2/R21BPalette32Pair4.lean",
+    "sha256": "5D65D199EFB8A5EFEA7C865B7F6A4059E00FDA9A1392E9C9C49E9D475A72FA1D",
+    "bytes": 898
+  },
+  {
+    "path": "Main7A2/R21BPalette32Pair5.lean",
+    "sha256": "FAEDF7BCE87C4DECA6CA6517F0BDD14E96CFB369F75DC09F2DDD58021E0A1A61",
+    "bytes": 247
+  },
+  {
+    "path": "Main7A2/R21BPalette32PairCover.lean",
+    "sha256": "A58FC2226A205751B79BBEC9B833F0A18C2722F1AB074EDFDE703767B0893F88",
+    "bytes": 2054
+  },
+  {
+    "path": "Main7A2/R21BOrbit32Closed.lean",
+    "sha256": "1887BFE08ACA0CCCA212D4B909379CAA8D7804E506CCE450D74958C1ACEACED4",
+    "bytes": 2913
+  },
+  {
+    "path": "Main7A2/NearOrbitCertData42.lean",
+    "sha256": "889D2A93A03C57BD9E31C7D0DC029611EFAF70E5126D7DD58EF5A3003718CD45",
+    "bytes": 21471
+  },
+  {
+    "path": "Main7A2/R21CQuickData42.lean",
+    "sha256": "67E9E53A007276B0A24B68ED0189ED26F698A0F384B338891494A66A8A30C901",
+    "bytes": 3009
+  },
+  {
+    "path": "Main7A2/R21CStrong42Chunk0.lean",
+    "sha256": "D1ABE3A4CF45AC32DCBF69C2D7D12DCF80064B517F10F444E85307EB9F3F9872",
+    "bytes": 1136
+  },
+  {
+    "path": "Main7A2/R21CStrong42Chunk1.lean",
+    "sha256": "73875136693DA9B6C1FC609C4977C44D32A50B0A99D5B778EA840B6CCD92C05B",
+    "bytes": 1146
+  },
+  {
+    "path": "Main7A2/R21CStrong42Chunk2.lean",
+    "sha256": "AF01FD915C7DCF2C22B82556FC94E96E1A87641CF68633D18D81D383D9439EDF",
+    "bytes": 1156
+  },
+  {
+    "path": "Main7A2/R21CStrong42Chunk3.lean",
+    "sha256": "369FB536CC3270E16EA9FD7944AD8D107DA4F669C8B107376596F4B48BEB8549",
+    "bytes": 1156
+  },
+  {
+    "path": "Main7A2/R21CStrong42Chunk4.lean",
+    "sha256": "363C6BEB3FBE9FAC98B2C3DB415569031FDA69CB6D2B9445FC6C2163AAC9A169",
+    "bytes": 1156
+  },
+  {
+    "path": "Main7A2/R21CStrong42Chunk5.lean",
+    "sha256": "DE7DC1CD275545DCD16F67E4F395F251A3D491D202D892C1751D17D1D6D2B22D",
+    "bytes": 406
+  },
+  {
+    "path": "Main7A2/R21CPalette42.lean",
+    "sha256": "71013ABC8A43396EBFFD67655ADC5C5633A271DF82102D2D799641AD3E61BE7E",
+    "bytes": 5283
+  },
+  {
+    "path": "Main7A2/R21CPalette42Pair0.lean",
+    "sha256": "1C8934D77315704876F0A1A9CB474E0132403888E0CD97DA87F25858DB1E6873",
+    "bytes": 874
+  },
+  {
+    "path": "Main7A2/R21CPalette42Pair1.lean",
+    "sha256": "C562A621C14F08FB958E11CD2D389AE809C5779BD38E454C968E29C3BB28DACE",
+    "bytes": 880
+  },
+  {
+    "path": "Main7A2/R21CPalette42Pair2.lean",
+    "sha256": "53E8AB4082BCD7D64D0F7D964308B836618C664D4BFE689E21FCCB4E6CC0BF04",
+    "bytes": 882
+  },
+  {
+    "path": "Main7A2/R21CPalette42Pair3.lean",
+    "sha256": "E217C0E3A7BC00D39BABF900D9F4378E6BBF4CDD710CFBC1C4AE8894D69FC0FD",
+    "bytes": 882
+  },
+  {
+    "path": "Main7A2/R21CPalette42Pair4.lean",
+    "sha256": "6B4F4AEDAE741E47AD8F5DF7CD9A6D6C11B63E026ADEE224C0E58827687C98D9",
+    "bytes": 882
+  },
+  {
+    "path": "Main7A2/R21CPalette42Pair5.lean",
+    "sha256": "653DC5F4622F6BA951B21A38D1A9C1A605F85A2BD02205284E94D1C09D03A492",
+    "bytes": 700
+  },
+  {
+    "path": "Main7A2/R21CPalette42PairCover.lean",
+    "sha256": "326F99DF60C5101A181B0F023395737221E87349A616FACD39E515467D0BA9FD",
+    "bytes": 2234
+  },
+  {
+    "path": "Main7A2/R21COrbit42Closed.lean",
+    "sha256": "AE662E732DF06E1ABFCD7435F84A23E8C2038EFBB5C413206706CA3BDFC6AAEE",
+    "bytes": 3360
+  },
+  {
+    "path": "Main7A2/NearOrbitCertData52.lean",
+    "sha256": "DCD0FCC115F2FB2DEDE28880F7C6E852A34565134F06ECB5A57AD538C4D6025D",
+    "bytes": 17680
+  },
+  {
+    "path": "Main7A2/R22CQuickData52.lean",
+    "sha256": "D68F1E2E4BF6E13900C7C85BE72E1354B11AC446D2A8F87F9DEFBAEC3A196422",
+    "bytes": 2575
+  },
+  {
+    "path": "Main7A2/R22CStrong52Chunk0.lean",
+    "sha256": "434574E857C7BD1BC8F43DD8C88089D61A7DCF19F84E82F6D6F7B289BCCB2F76",
+    "bytes": 1136
+  },
+  {
+    "path": "Main7A2/R22CStrong52Chunk1.lean",
+    "sha256": "D0F51B27F4ED1B7CABF6A7437911B47D100BE132838C97343932BA9043AFFD95",
+    "bytes": 1146
+  },
+  {
+    "path": "Main7A2/R22CStrong52Chunk2.lean",
+    "sha256": "212461BC17B7DB5679A155B8C2F94FD284F8EE2DBDF3D3FA13B61729F71EE09A",
+    "bytes": 1156
+  },
+  {
+    "path": "Main7A2/R22CStrong52Chunk3.lean",
+    "sha256": "DD3834BEC976ECE887635A1426E7DF5CDEC863B272119469F59160FE7845E9AA",
+    "bytes": 1156
+  },
+  {
+    "path": "Main7A2/R22CStrong52Chunk4.lean",
+    "sha256": "6F92F3C7487646612270BE4855BBE2C411F120AC75F690A0BC9A647EC771E355",
+    "bytes": 531
+  },
+  {
+    "path": "Main7A2/R22CPalette52.lean",
+    "sha256": "08BEE37674A827930D75B5751BB2CD76284DD5EF05C3EE28AA84362FB0432783",
+    "bytes": 4276
+  },
+  {
+    "path": "Main7A2/R22CPalette52Pair0.lean",
+    "sha256": "C2A31BF9BE91CA6BAA70FC34B35B6E6BF5F1F559B76FBB761D08B11AA3189DAE",
+    "bytes": 858
+  },
+  {
+    "path": "Main7A2/R22CPalette52Pair1.lean",
+    "sha256": "F462CB78100D21F8326089658E6FE55E4B94B78D026FBB180B6691AADF774CDD",
+    "bytes": 864
+  },
+  {
+    "path": "Main7A2/R22CPalette52Pair2.lean",
+    "sha256": "4F6C82DE136BD710E8B76F7AE672AC4444E5B2A70611801F5E3F2F044B38C647",
+    "bytes": 866
+  },
+  {
+    "path": "Main7A2/R22CPalette52Pair3.lean",
+    "sha256": "FB941D72156DCA8D0239111712FFCD6B61C437351CA325DEA1E627A30E13618D",
+    "bytes": 866
+  },
+  {
+    "path": "Main7A2/R22CPalette52Pair4.lean",
+    "sha256": "C8BB4DE3569BD0F3AB62792BFD0AB34E8374C41FC1BE3A59D5E158DC10F6B47A",
+    "bytes": 866
+  },
+  {
+    "path": "Main7A2/R22CPalette52Pair5.lean",
+    "sha256": "A72335CCA5A76F2433CEC822506ED1B679F0BE4DB52EF53B8E4FF76CB6314C6F",
+    "bytes": 243
+  },
+  {
+    "path": "Main7A2/R22CPalette52PairCover.lean",
+    "sha256": "244C6B0C5B5970D659CBFFF01CA41A87761238109436C529DFCE99E70D1DC16C",
+    "bytes": 2054
+  },
+  {
+    "path": "Main7A2/R22COrbit52Closed.lean",
+    "sha256": "424604719D6E4B3F3277E17AD321FC8586DFF046BB6CC9EB47481320CDCECFFB",
+    "bytes": 2913
+  },
+  {
+    "path": "Main7A2/R22CDonorSeparation.lean",
+    "sha256": "E3C2B2896E2C2DE37822D8DC591100739D4C92CA17B898117173B2B419D923EE",
+    "bytes": 1040
+  },
+  {
+    "path": "Main7A2/NearOrbitCertData33.lean",
+    "sha256": "1A0417512132256DA68D0963C7BAFB904BAC45F67B20CDB135716B80909F750E",
+    "bytes": 36587
+  },
+  {
+    "path": "Main7A2/R20QuickData33.lean",
+    "sha256": "E6DC53EDD44536B671EEF23390738EE3DA4DCB5DECC379E35CD01979998BEDAE",
+    "bytes": 5007
+  },
+  {
+    "path": "Main7A2/R20Strong33Chunk0.lean",
+    "sha256": "F620060874F535E2C87E4A7C62F999416DF5F55F46B738C9A729779D8FA6B62B",
+    "bytes": 1125
+  },
+  {
+    "path": "Main7A2/R20Strong33Chunk1.lean",
+    "sha256": "50C8B27A65A081FDF2222EFB38BBF2A26D6F527E327BEB3429E434C9630B06E1",
+    "bytes": 1135
+  },
+  {
+    "path": "Main7A2/R20Strong33Chunk2.lean",
+    "sha256": "E028C9DC252188602A22997FF69B0841DCAE86A74093D189F1E670B7F3EBC8CA",
+    "bytes": 1145
+  },
+  {
+    "path": "Main7A2/R20Strong33Chunk3.lean",
+    "sha256": "AB317569709E6FC67185CA6A5A13BC209C15FAFDBF328A84160301812610B55F",
+    "bytes": 1145
+  },
+  {
+    "path": "Main7A2/R20Strong33Chunk4.lean",
+    "sha256": "BA92E8BF2AE1B6599E5527B764B08EE3DF44F874B33ED5664CA1CE19B5B3ADAF",
+    "bytes": 1145
+  },
+  {
+    "path": "Main7A2/R20Strong33Chunk5.lean",
+    "sha256": "A2501F5902E4306BC795D4FD0DB3A3AA4C27163B363BAAE9598C0982BC578CA6",
+    "bytes": 1145
+  },
+  {
+    "path": "Main7A2/R20Strong33Chunk6.lean",
+    "sha256": "CE76EBA664DFB85D57B85ED88401FA89ECFDAAA51C292A5E210AC8EE3D4774DF",
+    "bytes": 1145
+  },
+  {
+    "path": "Main7A2/R20Strong33_448.lean",
+    "sha256": "48FBAD599A1F2E40729E15A83325540A09D97D8C8F0634191FF0E1641B3DDC4D",
+    "bytes": 305
+  },
+  {
+    "path": "Main7A2/R20Strong33_456.lean",
+    "sha256": "137913A8CC3A6DB919EB15AB8CD29E76180D95CC23084BBFF781131D6B96F753",
+    "bytes": 305
+  },
+  {
+    "path": "Main7A2/R20Strong33_464.lean",
+    "sha256": "436A7A0E1F644DCC9E1EC4681E2E9DA97116DD6B44648B592A5E1BFC164642C1",
+    "bytes": 305
+  },
+  {
+    "path": "Main7A2/R20Strong33_472.lean",
+    "sha256": "86C58CF653CD7A8A480FECBAF28FEFCEC8222C130733ADAF0714533AEC389776",
+    "bytes": 305
+  },
+  {
+    "path": "Main7A2/R20Strong33_480.lean",
+    "sha256": "35687B40B057A3DB6EF2F14C79C7BAB05864B044251B213C342F1D00959FA834",
+    "bytes": 305
+  },
+  {
+    "path": "Main7A2/R20Strong33_488.lean",
+    "sha256": "F07271D2F93D885E2D3EA8F831E922C5412F06587A0F7382D6AA86C27D8E6AD7",
+    "bytes": 305
+  },
+  {
+    "path": "Main7A2/R20Strong33_496.lean",
+    "sha256": "0977346D43A7CDCDC906668C6769FFAA81F7A9CEA297A18A88AB502A65F77D22",
+    "bytes": 305
+  },
+  {
+    "path": "Main7A2/R20Strong33_504.lean",
+    "sha256": "FCFAA10AB856724C19FB7A1F988E99DDECF6E74100E8EB2F75B7A22AF5AC0F9F",
+    "bytes": 305
+  },
+  {
+    "path": "Main7A2/R20Strong33Chunk7.lean",
+    "sha256": "4C61649E88ACB9C1F81E1A2617F5A09849EC37A1D7FA8B16486888C21957745C",
+    "bytes": 248
+  },
+  {
+    "path": "Main7A2/R20Strong33_512.lean",
+    "sha256": "25657C2C9583925B17CE18E3AFCEF9158776B895FD4566ED0707F05031B9F5A3",
+    "bytes": 305
+  },
+  {
+    "path": "Main7A2/R20Strong33_520.lean",
+    "sha256": "12ACC81CAFABE1C2CD816EBF9B6ED9F2810D293BD6524432484955B29DACCBF0",
+    "bytes": 305
+  },
+  {
+    "path": "Main7A2/R20Strong33_528.lean",
+    "sha256": "AD9DD1EA826E994C07EB2778AA51743499AAA5F73376F3528561E7E33A7BF6BA",
+    "bytes": 305
+  },
+  {
+    "path": "Main7A2/R20Strong33_536.lean",
+    "sha256": "254923459B56325C3E013AFC4D3BD5D9453F441F1F53D8A2BB9E5395347EEE60",
+    "bytes": 305
+  },
+  {
+    "path": "Main7A2/R20Strong33_544.lean",
+    "sha256": "DD20B3F912503A39B21A3D7381BA60C011AB7C067C72E35C1D1197FB2A0E7BDF",
+    "bytes": 305
+  },
+  {
+    "path": "Main7A2/R20Strong33_552.lean",
+    "sha256": "7CBEF10057A636AE460E4DCBEE12E9AADA1E4EDD4CB5AC9E1FD17478C606BF23",
+    "bytes": 305
+  },
+  {
+    "path": "Main7A2/R20Strong33_560.lean",
+    "sha256": "4A5108F4407D4E1764DEAFA666BBB01530152842CB43EC12535706D3855493B8",
+    "bytes": 305
+  },
+  {
+    "path": "Main7A2/R20Strong33Chunk8.lean",
+    "sha256": "76B84D77C0BA16BDBC3D6F3CFDCA231A862FAEEDF476D7E00DCF95B064B36EC1",
+    "bytes": 217
+  },
+  {
+    "path": "Main7A2/NearOrbitPalette33.lean",
+    "sha256": "DD05A0143E8E83DFC1A62E0804836A89380A04628AE7A5C4CD2484E89DAF7B4B",
+    "bytes": 4567
+  },
+  {
+    "path": "Main7A2/R20Palette33Pair0.lean",
+    "sha256": "C5D371059BA4EA7362535EE7C68113F38685FB30BFB74BDF70C5514361BD710D",
+    "bytes": 871
+  },
+  {
+    "path": "Main7A2/R20Palette33Pair1.lean",
+    "sha256": "25B2F42A90F405EFB0B624FED81D1354069F067E97F7212169F78009D3FD7A4C",
+    "bytes": 877
+  },
+  {
+    "path": "Main7A2/R20Palette33Pair2.lean",
+    "sha256": "F431DF4B45A81FA08AF521F833ED07B84D03E45B35927533E9E9E6CBE06CA372",
+    "bytes": 879
+  },
+  {
+    "path": "Main7A2/R20Palette33Pair3.lean",
+    "sha256": "BDFC354A176299B172CE33A077BB103CFE338136894E94E94594F3B634F78B4A",
+    "bytes": 879
+  },
+  {
+    "path": "Main7A2/R20Palette33Pair4.lean",
+    "sha256": "25738E5F16840A41773E1C64BD5BE8AA95DC6826072BDECA4C040FA9E94D517D",
+    "bytes": 879
+  },
+  {
+    "path": "Main7A2/R20Palette33Pair5.lean",
+    "sha256": "8F62210BC65FA8797389DDC107E85C2A341B53968686E6C4E94FBE4F412064F2",
+    "bytes": 879
+  },
+  {
+    "path": "Main7A2/R20Palette33Pair6.lean",
+    "sha256": "E1CED9CB3131BE77505BBE011D7BDF35EAEC169377F94E40F459BE60EDC9ECDD",
+    "bytes": 879
+  },
+  {
+    "path": "Main7A2/R20Palette33PairCover.lean",
+    "sha256": "31E1474033CC08838A59A0C3727A8F57CD6B3526CD1F7D1075B6A36F61737D53",
+    "bytes": 2502
+  },
+  {
+    "path": "Main7A2/NearOrbitSameRows.lean",
+    "sha256": "41F0D1FF45A00E3ACB04DA7D7C33CA0F0DC8B2FC73BEAC3E485CA74890FF5DB7",
+    "bytes": 5250
+  },
+  {
+    "path": "Main7A2/NearOrbitSameChecker.lean",
+    "sha256": "F2D44695ACEF608E8BC2752833CF24A3A956C728F85B48CC97757A4BCEAC35D8",
+    "bytes": 1621
+  },
+  {
+    "path": "Main7A2/NearOrbitSameChunk0.lean",
+    "sha256": "CD978A666BF8C7C86091C85373983A636420057A4993E1C579A6F9F20723FAE2",
+    "bytes": 511
+  },
+  {
+    "path": "Main7A2/NearOrbitSameChunk1.lean",
+    "sha256": "A04D7744283D1DC69DE79A049BADC3C9E6859FA23AC47920BED91A8393D17E0B",
+    "bytes": 601
+  },
+  {
+    "path": "Main7A2/NearOrbitSameChunk2.lean",
+    "sha256": "F83815A4272897938A8A5494CDA31228CC9B4200BA77E34C009FCA097BB3F9F8",
+    "bytes": 605
+  },
+  {
+    "path": "Main7A2/NearOrbitSameChunk3.lean",
+    "sha256": "A9231211C68B7B1AAD3EC48FE6908FF3FEC343C479A384593B8577C1160DB629",
+    "bytes": 611
+  },
+  {
+    "path": "Main7A2/NearOrbitSameCoverage.lean",
+    "sha256": "F8F40CD1F1418D6AB00C440AE2A3BE539A1F55556F742DC44D22B572C5FA72E6",
+    "bytes": 1853
+  },
+  {
+    "path": "Main7A2/NearOrbitSameClosed.lean",
+    "sha256": "2605F6580B8E617DD6EC6382B423C2A2A70799CEAF7017AF088E232F5B0B9DB5",
+    "bytes": 2409
+  },
+  {
+    "path": "Main7A2/NearOrbitSamePhysical.lean",
+    "sha256": "68518B45164ED1A8CC942F0FBBB6F7A95F6DE70C4E0405B8A732B3052EA7A786",
+    "bytes": 2592
+  },
+  {
+    "path": "Main7A2/R20PureKernelClosed.lean",
+    "sha256": "0A3A76ECABF3EE02141F4A7D5FFDD181FC5EF290DCD9CD20F0982150D77E4E25",
+    "bytes": 5163
+  },
+  {
+    "path": "Main7A2/NonTightLongPhysicalGate.lean",
+    "sha256": "3F6D4045806733E7AC8D9C69DD13F276C69CF8974938B3164E3FE3C6A2CF6771",
+    "bytes": 4421
+  },
+  {
+    "path": "Main7A2/R23CLongGate.lean",
+    "sha256": "DEEA7F14DB1CD39B88F34CC2F89A403897A5DC9E07FAAA41C40D896063002C13",
+    "bytes": 1929
+  },
+  {
+    "path": "Main7A2/NearOrbitCertData43.lean",
+    "sha256": "F5D531FB5ABED190B0E264D2F29FB6F4D1124CDF5FA78FF5D331D63BD10C2AA8",
+    "bytes": 43710
+  },
+  {
+    "path": "Main7A2/R22CQuickData43.lean",
+    "sha256": "8B2F6AF4C3D40725EC984A21E9400229334C3A15B5885904BAB66D81FE20AE72",
+    "bytes": 5766
+  },
+  {
+    "path": "Main7A2/R22CStrong43Chunk0.lean",
+    "sha256": "7273079A3900A299D5D6D497DA8A9C14B6FD7721888478F913855233CC62FEC8",
+    "bytes": 1136
+  },
+  {
+    "path": "Main7A2/R22CStrong43Chunk1.lean",
+    "sha256": "00F4F10865162898296FEBBE161C4EBD32B3F382B1ABDD68DE021D5986F3B91B",
+    "bytes": 1146
+  },
+  {
+    "path": "Main7A2/R22CStrong43Chunk2.lean",
+    "sha256": "BC10AD8631BF99730D082B2CD05F15EEE3F4B384D48A9CDC89B00670EBA1EF35",
+    "bytes": 1156
+  },
+  {
+    "path": "Main7A2/R22CStrong43Chunk3.lean",
+    "sha256": "534C46BB476D542CAA46F428052F008E8BBE4ADDEBC6AED38AB38AA09E3DB624",
+    "bytes": 1156
+  },
+  {
+    "path": "Main7A2/R22CStrong43Chunk4.lean",
+    "sha256": "00E0E3A4B0499D606640DC7694327EE3B31939920E91F395541FDE86CA8DB95B",
+    "bytes": 1156
+  },
+  {
+    "path": "Main7A2/R22CStrong43Chunk5.lean",
+    "sha256": "FB5F4D8ECFD6140AA86F8C6F62AB0697636C2FF4ACB5B3525CA45ED1447D4F90",
+    "bytes": 1156
+  },
+  {
+    "path": "Main7A2/R22CStrong43Chunk6.lean",
+    "sha256": "7CF785F99CE3F408ED69795C112D66A40D6B363104400582EDE2EBFA604C1DF4",
+    "bytes": 1156
+  },
+  {
+    "path": "Main7A2/R22CStrong43Chunk7.lean",
+    "sha256": "A8426EDFC537AC2ACF4BA6646D632211A7BCAC3AE02CA8224FCBAB4C183A9C5C",
+    "bytes": 1156
+  },
+  {
+    "path": "Main7A2/R22CStrong43Chunk8.lean",
+    "sha256": "C0E3D07D050B0D7AD55158BFFCA762D024178880D67D0808BE6FFEE5C6A2F715",
+    "bytes": 1156
+  },
+  {
+    "path": "Main7A2/R22CStrong43Chunk9.lean",
+    "sha256": "485C5592AABF8534E6A99C0AAEF02CD7606672FED3CEDD6E0A6AFC2385FF4E34",
+    "bytes": 1156
+  },
+  {
+    "path": "Main7A2/R22CStrong43Chunk10.lean",
+    "sha256": "2B957A057FEFCB5D7C4F27A5A6A27B7D91A914207310A94D0B114A452D94CB02",
+    "bytes": 1156
+  },
+  {
+    "path": "Main7A2/R22CPalette43.lean",
+    "sha256": "6475B606B4C9CD8D55D1E42D1629C36FB19A849EE845CC3B4F03C2329C8AC204",
+    "bytes": 5709
+  },
+  {
+    "path": "Main7A2/R22CPalette43Pair0.lean",
+    "sha256": "8B5C268AD39EE9861224E11804D7F53BF5CA4C46AD370C240EDFE2A55E512315",
+    "bytes": 858
+  },
+  {
+    "path": "Main7A2/R22CPalette43Pair1.lean",
+    "sha256": "4C752260D685A51C42B1A5B395F4AF7CD9665D174A672B0F0DE911B9F9570AC1",
+    "bytes": 864
+  },
+  {
+    "path": "Main7A2/R22CPalette43Pair2.lean",
+    "sha256": "91695534FA4F54ADD1FB8958EA8A8A2FE8318D06A4FE27A9DE5147642794EF5F",
+    "bytes": 866
+  },
+  {
+    "path": "Main7A2/R22CPalette43Pair3.lean",
+    "sha256": "2100D836974867B901D6438AB3828547878FB4312CBA81B2E7FD6AD60F49D776",
+    "bytes": 866
+  },
+  {
+    "path": "Main7A2/R22CPalette43Pair4.lean",
+    "sha256": "ADE2EAAAEE211F3EA1F5A4421D403E35716190C1B34F013DDC352B6217EEF8EF",
+    "bytes": 866
+  },
+  {
+    "path": "Main7A2/R22CPalette43Pair5.lean",
+    "sha256": "ED20071B13D7AA9C9B9CCD945503E15AFFB247FCD625F74DD14E3ABCE42690BB",
+    "bytes": 866
+  },
+  {
+    "path": "Main7A2/R22CPalette43Pair6.lean",
+    "sha256": "A95F2D1D8BCFF5770160A86E60FF80F12ECCDAAAE2BF53424E6E994340122A3F",
+    "bytes": 866
+  },
+  {
+    "path": "Main7A2/R22CPalette43Pair7.lean",
+    "sha256": "13F85A05D37081D5C80791975AC730CFC34676EA33C22A98DB1D1B26EFD0D01F",
+    "bytes": 866
+  },
+  {
+    "path": "Main7A2/R22CPalette43Pair8.lean",
+    "sha256": "B7DBF6699BB5F065AA22160574ED09CA9E459E467E02AC8E64BF46E7AB77EC6F",
+    "bytes": 332
+  },
+  {
+    "path": "Main7A2/R22CPalette43PairCover.lean",
+    "sha256": "4ACC952A517C8A999A458A1B559F7556AA2E813DE1739FE2507F91BC38929275",
+    "bytes": 3056
+  },
+  {
+    "path": "Main7A2/R22COrbit43Closed.lean",
+    "sha256": "B6E2C7695A8CFB8F5F7B791F2CC1EC8FD78DF7E350BDC1D6F7BEE5330DA1BAB8",
+    "bytes": 6245
+  },
+  {
+    "path": "Main7A2/R23CLongGateClosed.lean",
+    "sha256": "11F513DB88821A8532AA6DFABD13E1CDC024BFB09A03D25BAF252C0CA4D1CBC6",
+    "bytes": 540
+  },
+  {
+    "path": "Main7A2/R24CProtectedRootNormalization.lean",
+    "sha256": "802AB4D089158040D76F22C59703C30C6251AED596DE054C48B2A8C2FD2AB6A2",
+    "bytes": 1978
+  },
+  {
+    "path": "Main7A2/AuditFiveSixArmLink.lean",
+    "sha256": "E8B90BFE4D740504D2E6AD8CE8F8456676B77E87684778DA064F62E1CCBDF550",
+    "bytes": 5114
+  },
+  {
+    "path": "Main7A2/AuditFiveSixOneRetainedArm.lean",
+    "sha256": "70B00D93E822EA869FECA79D9314F9FAF59FEAFEE36DBB75366CDF264B90E30D",
+    "bytes": 4214
+  },
+  {
+    "path": "Main7A2/AuditFiveSixOneRetainedLock.lean",
+    "sha256": "370C4D3ADEF229C04E5D1FB45795FE263CCCFADD61A138714B9310719DDDF5C6",
+    "bytes": 4955
+  },
+  {
+    "path": "Main7A2/AuditFiveSixOneRetainedCapacity.lean",
+    "sha256": "8F6609E83584795551E54B3374450C9856066F408B15D8D89D714C71B89A8062",
+    "bytes": 6850
+  },
+  {
+    "path": "Main7A2/AuditFiveSixOneRetainedPayment.lean",
+    "sha256": "65EA5A5B3DC297E54CBC9C24E032F84703FBF31A342ED00B426C061505EC930F",
+    "bytes": 2756
+  },
+  {
+    "path": "Main7A2/AuditFiveSixCommonComponent.lean",
+    "sha256": "42E7916ECD09FAAB3D7763B18410D79045861D4683EBF29DCF6B40812A962A4F",
+    "bytes": 2791
+  },
+  {
+    "path": "Main7A2/AuditFiveSixUnpaidChain.lean",
+    "sha256": "CE39DF627AAE293F5B0AAB78AC6E98CAB6606D7AB15CFF181602642A7882D8DF",
+    "bytes": 2417
+  },
+  {
+    "path": "Main7A2/AuditFiveSixCrossRootLock.lean",
+    "sha256": "07471027E1CD7AD1FEC2602C7F97CE44214D199623AC7D25583FF854B2F4F17A",
+    "bytes": 2859
+  },
+  {
+    "path": "Main7A2/AuditFiveSixRemoteCrossLock.lean",
+    "sha256": "D6E72F2E8554F972709B0907F4E2C1BD68113A9419092F18795EB54E30177A8D",
+    "bytes": 3887
+  },
+  {
+    "path": "Main7A2/AuditFiveSixRemoteSixDisjoint.lean",
+    "sha256": "63FA5D9D28671EC49C95E62F6453CE5B7E9012ED5DF26D29A78D7ACB104BD4D1",
+    "bytes": 3329
+  },
+  {
+    "path": "Main7A2/AuditFiveSixCommonLeafClosure.lean",
+    "sha256": "BF76628E0A3E9A0489B408D8BC5F1AE43184D3F8EC241C7ECE41E2F6D1360598",
+    "bytes": 6249
+  },
+  {
+    "path": "Main7A2/AuditFiveSixOneRetainedPrivate.lean",
+    "sha256": "A919341F845B2AECC397C3F4644B0F104E66AFB64CA7B99CC3AD5C8DF8937FE8",
+    "bytes": 2484
+  },
+  {
+    "path": "Main7A2/AuditFiveSixCommonArmTable.lean",
+    "sha256": "8DDFA383B307766E80DBE4A0B79225C507578F306FD8609DA4EAB19430117873",
+    "bytes": 5637
+  },
+  {
+    "path": "Main7A2/AuditFiveSixCommonArmNormalize.lean",
+    "sha256": "9CDFA869D287ED7790A3C0A9AF7044124E527B321D6105BB9B88AF4ECD731416",
+    "bytes": 6333
+  },
+  {
+    "path": "Main7A2/AuditFiveSixCommonArmLeg.lean",
+    "sha256": "A0FBC5B012352EB0F4EB33D50855C5816C51FDA7F74157A8B502D5C15E3AD71B",
+    "bytes": 2561
+  },
+  {
+    "path": "Main7A2/AuditFiveSixCommonArmClosure.lean",
+    "sha256": "4580234098FFACD8F0CF2C3293A39F426A7A31D82A97D5C024D97697DEC4BC76",
+    "bytes": 5255
+  },
+  {
+    "path": "Main7A2/AuditFiveSixOneRetainedPaymentClosure.lean",
+    "sha256": "04575C7B96F97156309668801CD8BD35514052C8B6C54E9218960CA8B762DF5E",
+    "bytes": 3095
+  },
+  {
+    "path": "Main7A2/AuditFiveSixBothCommonLock.lean",
+    "sha256": "C28B5023E4038F269D96E1783B07C82CB5F83741274398739DEEDCA289CE472D",
+    "bytes": 4333
+  },
+  {
+    "path": "Main7A2/AuditFiveSixBothCommonArm.lean",
+    "sha256": "DDE36AE0595E289C34B8D28A06FEE068DFA91EA0DC94B0D9D8A28080788860D3",
+    "bytes": 4135
+  },
+  {
+    "path": "Main7A2/AuditFiveSixBothCommonLeaf.lean",
+    "sha256": "6F0C97FF84D10091642F17428FBA9445FE31FFF3BB3BBE4AD4E215B97B3F8247",
+    "bytes": 5481
+  },
+  {
+    "path": "Main7A2/AuditFiveSixBothCommonOutside.lean",
+    "sha256": "96AAE9DFE50C0C55A0CEDA4627884BCC7D1DAB2C2E8BFC13D67E3B2D1046C5A7",
+    "bytes": 4404
+  },
+  {
+    "path": "Main7A2/AuditFiveSixBothCommonOutsideClosure.lean",
+    "sha256": "742FE6304B75D4CB1F34A4331A8778499E342E0D4F33030886A984C69EF149CA",
+    "bytes": 5823
+  },
+  {
+    "path": "Main7A2/AuditFiveSixBothCommonOpposite.lean",
+    "sha256": "BEE756E0D79DF83B91BECD1157B08C45C956222ADB43D4E279B5459AD94C52E0",
+    "bytes": 8499
+  },
+  {
+    "path": "Main7A2/AuditFiveSixBothCommonClosure.lean",
+    "sha256": "3C258BE73E48C1FBC855CAECD243DE2CDDC1063F41D1F93E727359B76422A847",
+    "bytes": 7604
+  },
+  {
+    "path": "Main7A2/AuditFiveSixThreeSixPayment.lean",
+    "sha256": "F9C8EECC0B011623ADBF2D82E5B279817A20987AC40A9D1EB3CF0624FF9D6AC5",
+    "bytes": 2547
+  },
+  {
+    "path": "Main7A2/AuditFiveSixStrongPair.lean",
+    "sha256": "74A5F0E6EE6C447D2E1E7605F5F3C0A896DE4E6842261023BEC7239E74AE68F6",
+    "bytes": 9483
+  },
+  {
+    "path": "Main7A2/AuditFanMoveTwoColour.lean",
+    "sha256": "506623BD2060A139D7D6E26F36B8D7E73EE78B92AF09B3275F10B6ECCF6AB757",
+    "bytes": 2307
+  },
+  {
+    "path": "Main7A2/AuditFiveSixMigratedArm.lean",
+    "sha256": "565D46DBA559A96B17027F62ED85E25C7D990696976C1257237AF6F1DA6DBABC",
+    "bytes": 6502
+  },
+  {
+    "path": "Main7A2/AuditFiveSixMixedStrongPair.lean",
+    "sha256": "14F041D879A8EB40EE08193929ED8E794F860209AAA9D503FA5F705B3D9DB388",
+    "bytes": 6757
+  },
+  {
+    "path": "Main7A2/AuditFiveSixMixedCubic.lean",
+    "sha256": "66221B9FE88F417693095650BC21C8AEAF85AC6B694E9EC205C4B252E4E32B27",
+    "bytes": 7760
+  },
+  {
+    "path": "Main7A2/AuditFiveSixTwoSixRetainedPayment.lean",
+    "sha256": "4598355891B66CF93050800959A8551482366D4142764363C2634AB034348BE8",
+    "bytes": 5333
+  },
+  {
+    "path": "Main7A2/AuditFiveSixTwoSixCommonLock.lean",
+    "sha256": "FF6760B61CC9B76E06CA31F3B49531BD431A7012B4075620AD649C7A61779B72",
+    "bytes": 2087
+  },
+  {
+    "path": "Main7A2/AuditFiveSixTwoSixArmLeaf.lean",
+    "sha256": "56F71E9D76DB8073B33B3C8A2B2801A44CA3B79C991BEB2A8692C2E1AEB8D70E",
+    "bytes": 10646
+  },
+  {
+    "path": "Main7A2/AuditFiveSixTwoSixOutsideClosed.lean",
+    "sha256": "79BF297F1F2C0760AECA11EC523282AD44E0A1C12FE4B19DA0F956EE535511CD",
+    "bytes": 5669
+  },
+  {
+    "path": "Main7A2/AuditFiveSixTwoSixColourLock.lean",
+    "sha256": "159A370F5811BF99AB2165A613BAFD1625ED9C591FFB882CDFE672968969D694",
+    "bytes": 6140
+  },
+  {
+    "path": "Main7A2/AuditFiveSixTwoSixLegUniform.lean",
+    "sha256": "4EB9CF9C4B948C210975B3D44D86E3353ACE321FD3110FCCFCF073412085538F",
+    "bytes": 7708
+  },
+  {
+    "path": "Main7A2/AuditFiveSixTwoSixPaymentClosed.lean",
+    "sha256": "9838B39B38B1B8DA3546036023DE7594A88A163C34EA5FF9A3BD545C4547A09D",
+    "bytes": 6604
+  },
+  {
+    "path": "Main7A2/AuditFiveNoFivePayment.lean",
+    "sha256": "4F96291687AA5F2E0911703FF9EAC7542ECC57E1D5F6DAD340AC1F264718DDF7",
+    "bytes": 4160
+  },
+  {
+    "path": "Main7A2/AuditC5TwoCleanPaymentClosed.lean",
+    "sha256": "19399F154B2C5EF278DEB29C591C359EAE80A9DA4A961281ED2E9A84591C2787",
+    "bytes": 1551
+  },
+  {
+    "path": "Main7A2/AuditFourSixProjection.lean",
+    "sha256": "01A436F3BF8565ED1E00A46D111B058C1525A6DFD3096FA5621F2C929831611D",
+    "bytes": 4407
+  },
+  {
+    "path": "Main7A2/AuditFourSixPrivate.lean",
+    "sha256": "0BBDF8687E7B99C940F7915211F560700B6F1743564823F2742C8705BD5B0BA5",
+    "bytes": 9967
+  },
+  {
+    "path": "Main7A2/AuditFourSixTwoSixPayment.lean",
+    "sha256": "6F67216C2857C618F307C81FE406E8089DC57C6A055ABFB51FB8FAF137BE9575",
+    "bytes": 5859
+  },
+  {
+    "path": "Main7A2/AuditFourSixPairLock.lean",
+    "sha256": "EEAA8570FFFA9A5B7125596A7B67C603128704827D1CDC33A3249F885914E389",
+    "bytes": 4880
+  },
+  {
+    "path": "Main7A2/AuditFourSevenDoubleProjection.lean",
+    "sha256": "1AF149302FA7A8253D99F36B4308C5D102FA14EEB45B45AE15FAFA7128C477FE",
+    "bytes": 6879
+  },
+  {
+    "path": "Main7A2/AuditFourExactCapacity.lean",
+    "sha256": "E01B2FA963C4DB0D2E6439777856CFE58DAA21FB66310C68918C10D4D5981FEB",
+    "bytes": 5612
+  },
+  {
+    "path": "Main7A2/R24CTwoTerminalNormalization.lean",
+    "sha256": "BA8FBC8E79942861D4C3A409D264CE7E87CC3872559E17F24B9D23FAB016092A",
+    "bytes": 3039
+  },
+  {
+    "path": "Main7A2/R25CPatchRecolour.lean",
+    "sha256": "5F692F1F12C9EE47C111404CC5E534012862786A62767C1B97D707AC00F348A3",
+    "bytes": 2497
+  },
+  {
+    "path": "Main7A2/R25CPatchReroot.lean",
+    "sha256": "BA80F9E82408BE5C9BBB85D82AE8B6AC976593E9BAAC53FD418429D25AD33005",
+    "bytes": 2269
+  },
+  {
+    "path": "Main7A2/R25CPatchRerootExact.lean",
+    "sha256": "DEEADAA045F9C3819ACB97D101DEFD8935B7849E7EE4859EF9076C4C0965A28F",
+    "bytes": 2087
+  },
+  {
+    "path": "Main7A2/R26CBetaArmLink.lean",
+    "sha256": "A6FE5D891900B94A131B33C1E24C973F2447EB5C458337859B027D11C698991D",
+    "bytes": 3412
+  },
+  {
+    "path": "Main7A2/R26CCutVacancies.lean",
+    "sha256": "97839FF9AA99DCCA1821A74675F4A9E09484E062D19B3FC1339C55194DC28CBD",
+    "bytes": 1635
+  },
+  {
+    "path": "Main7A2/AuditQuarticMove.lean",
+    "sha256": "EBDDFC6E575166388865D42A06A8390CC83E54188B45C95AEB869653E2649636",
+    "bytes": 7158
+  },
+  {
+    "path": "Main7A2/AuditQuarticPalette.lean",
+    "sha256": "5B758624AF914551D06EA87DAC217D9CA54C8A00D3CE05C8EA9392F23B4F920D",
+    "bytes": 7788
+  },
+  {
+    "path": "Main7A2/AuditQuarticPivot.lean",
+    "sha256": "995DAB9060F66106D0559F8D62BAD2AE9BD639508351F89ECAFB88A8A2A438CB",
+    "bytes": 6706
+  },
+  {
+    "path": "Main7A2/AuditQuarticLegNormalize.lean",
+    "sha256": "44E2240EBD2486DEF368955057095D98506E8F549D5DCDB740B0E216202DDEA8",
+    "bytes": 4453
+  },
+  {
+    "path": "Main7A2/AuditQuarticTwoRetained.lean",
+    "sha256": "E0EE3A8DE83C990942183DDF668F45D3FA4D2605C6E54F69DFE22FEA3BF0715B",
+    "bytes": 8127
+  },
+  {
+    "path": "Main7A2/AuditQuarticMixedArm.lean",
+    "sha256": "64CE68CB74050B844563B345B2DE6F98D0E2105C1872259E54C72CDD9BDE63D2",
+    "bytes": 5579
+  },
+  {
+    "path": "Main7A2/AuditQuarticOneSixClosed.lean",
+    "sha256": "818EE40BD036936C9025EDDE8580F8ADA2A2BC04E39AEEAE9C0D00A330E1154E",
+    "bytes": 7001
+  },
+  {
+    "path": "Main7A2/AuditQuarticSaturatedPalette.lean",
+    "sha256": "05CF2AC2552FBAF285E8CFEA1B48BDEBE867C4A282B9DFCBD4124E7F2DDC851D",
+    "bytes": 8424
+  },
+  {
+    "path": "Main7A2/AuditQuarticSaturatedOutside.lean",
+    "sha256": "B53986A77ED470FE8456A3EB78FDAE40F727D49F918DBC67B28268187862F2B0",
+    "bytes": 9372
+  },
+  {
+    "path": "Main7A2/AuditQuarticSaturatedMatch.lean",
+    "sha256": "B29B15036DE572375895A63CEC74176F049712D84B2BEC0728518F59A7AF64A7",
+    "bytes": 4522
+  },
+  {
+    "path": "Main7A2/AuditQuarticSaturatedDisjoint.lean",
+    "sha256": "F76A53211360ECB9EF4B59F67D54A05C6CDFEA3512FFFF619E5E3C08D92C3AA3",
+    "bytes": 6111
+  },
+  {
+    "path": "Main7A2/AuditQuarticSaturatedPrepare.lean",
+    "sha256": "D49625096EF57D968ADCAE55E7ECA0A0D94659F46112A47916D9B9F805AAC925",
+    "bytes": 6510
+  },
+  {
+    "path": "Main7A2/AuditQuarticSaturatedTerminal.lean",
+    "sha256": "A6D487417D2C013F3421D651D9997514FFBA51F884A18BA877FF514120876982",
+    "bytes": 6401
+  },
+  {
+    "path": "Main7A2/AuditQuarticAllClosed.lean",
+    "sha256": "AA8F4EE216115136DF3174A4C31BF109622A61FD0EDBF3F0DF9AE47EF1D3C5E9",
+    "bytes": 4747
+  },
+  {
+    "path": "Main7A2/AuditFiveFivePairLockGeneral.lean",
+    "sha256": "F149B594FAFE09928BAF0681AFFCC3382F3841A35E86325B593D78B400D4D7F1",
+    "bytes": 7483
+  },
+  {
+    "path": "Main7A2/AuditFiveFiveArmCapacityGeneral.lean",
+    "sha256": "BE01DDEACA01A5103CF148F8A8983CFA42E102F06F44891F414AF5DB1C84711C",
+    "bytes": 4561
+  },
+  {
+    "path": "Main7A2/AuditFiveFiveRetainedCapacity.lean",
+    "sha256": "2CEFBBD89807E5494ABA5ED06FF7F6BDA060E95AF82BF8104262ACD01BAF8EEC",
+    "bytes": 7334
+  },
+  {
+    "path": "Main7A2/AuditFivePaymentAllClosed.lean",
+    "sha256": "E212CBF28D3236DD35549E8947696304EB231B657F5CE41BB5F50175BAAD9994",
+    "bytes": 5597
+  },
+  {
+    "path": "Main7A2/R26CBetaArmCutOrder.lean",
+    "sha256": "A5902222F1FDAF68ACB4869469783C8DFE0668811406DEA12E58C064907FEFC7",
+    "bytes": 5353
+  },
+  {
+    "path": "Main7A2/R26CBetaArmOrientation.lean",
+    "sha256": "48C830CA8FA924638B12F96207E75A65305DFC679827FD4D8AF1BAC55F13C173",
+    "bytes": 5322
+  },
+  {
+    "path": "Main7A2/R27CBetaArmSide.lean",
+    "sha256": "6E274A1EF54F5DB7C2D186FFB0C18A50E180E239FB9CA922E18D9FFFBC19D850",
+    "bytes": 3317
+  },
+  {
+    "path": "Main7A2/R27CBetaTwoArmLink.lean",
+    "sha256": "F410DE51749F2D47D849D05492CA0E2F3175AB8ACE9C442AA3136B775EE7A60C",
+    "bytes": 4647
+  },
+  {
+    "path": "Main7A2/R27CBetaTwoArmSeparation.lean",
+    "sha256": "54CAF038FC55857D3B6DACF6DDB72E3DBA85A33DBF53A736E1D838C3BFCB1A93",
+    "bytes": 3705
+  },
+  {
+    "path": "Main7A2/R27CBetaKiteRefill.lean",
+    "sha256": "38280135D632643CAE269EEAB463A43AEC45DE21A9A236723F76C7AA5A4871DF",
+    "bytes": 6774
+  },
+  {
+    "path": "Main7A2/R27CBetaKiteCutEither.lean",
+    "sha256": "E9C26B928C1348B873ED56852C2DF025911431AEB416CD91A64DA7D9F0DBC05B",
+    "bytes": 4834
+  },
+  {
+    "path": "Main7A2/R27CBetaSwitchRoot.lean",
+    "sha256": "074DFD3B5B71D438331792C2F1CB478F701B1571E5C73BE1ABA7C2DF23B32594",
+    "bytes": 2290
+  },
+  {
+    "path": "Main7A2/R27CBetaKiteRerootLink.lean",
+    "sha256": "15BEDAD9F247ADDBA1E12954AE74EE8DD79A375654C17A73958A2B3C20423529",
+    "bytes": 3506
+  },
+  {
+    "path": "Main7A2/R27CNormalizedKiteClosed.lean",
+    "sha256": "BBACE114A02516D29C7D010C01B66E19A8BECEC4C63EDC0D16A67E7C29984BB5",
+    "bytes": 5476
+  },
+  {
+    "path": "Main7A2/R28CBetaRootSwap.lean",
+    "sha256": "77D88826F465DFC68D911BF54A68B39BF65B309BC8D4D7C4DA3724554323A97D",
+    "bytes": 3955
+  },
+  {
+    "path": "Main7A2/R28CTwoRemoteSwap.lean",
+    "sha256": "BDBEE08B4A3141B9742DDF2139B72CBBE36374098574B8BDC1703D35A3350EDA",
+    "bytes": 5274
+  },
+  {
+    "path": "Main7A2/R28CKiteOrbitModel.lean",
+    "sha256": "EB1C757B6589C80813E61B0499576F1B28D4CF944C9A7EF40A0DEB323D98AC08",
+    "bytes": 5954
+  },
+  {
+    "path": "Main7A2/R29CForkOrbitModel.lean",
+    "sha256": "7FD41EB63CFE0B98FBE1890AB2DB7474870004F27FB955F53F4988AD808660BC",
+    "bytes": 4604
+  },
+  {
+    "path": "Main7A2/R29CForkOrbitRows.lean",
+    "sha256": "22A01FC3A1CC5CC8177C1096F9EE1E28FE07EFBD80E9EB83F99C527BC76644BC",
+    "bytes": 14409
+  },
+  {
+    "path": "Main7A2/R29CForkCertTest.lean",
+    "sha256": "3371CAB2CAF6E90BFC44198B39C39CA1E6BE5F1CB7AE82CAC3DED5190D35B7A6",
+    "bytes": 319
+  },
+  {
+    "path": "Main7A2/R29CForkCertChunk0.lean",
+    "sha256": "2EA0D3AA794FF7757E9029439D1B939678CA4DC47AF90E66FC4102E2FD9404C1",
+    "bytes": 919
+  },
+  {
+    "path": "Main7A2/R29CForkCertChunk1.lean",
+    "sha256": "FAD9B38F3D90A908D1B3C0F98849318D607AF24EAA52B7DB8EC51CFC5EF22A8D",
+    "bytes": 925
+  },
+  {
+    "path": "Main7A2/R29CForkCertChunk2.lean",
+    "sha256": "CDBA4B7FF8D133DDAEC9BD812074F1532A70D39B9757A5D7A07E349A7063D14F",
+    "bytes": 940
+  },
+  {
+    "path": "Main7A2/R29CForkCertChunk3.lean",
+    "sha256": "A80B9650B47AD3500FEC4D64D934FE2C4F98DE16F6F17EA1C49389072596174F",
+    "bytes": 943
+  },
+  {
+    "path": "Main7A2/R30CForkFastLookup.lean",
+    "sha256": "F2339867385169255AAE155A285461AD1C7628D290D6C07DA2E3C9664E918C55",
+    "bytes": 34466
+  },
+  {
+    "path": "Main7A2/R31CForkOrderGeneric.lean",
+    "sha256": "B7BDBBF802761DA792AC18B3141346FE89C12A9553F599FAAD18A3973899038F",
+    "bytes": 3236
+  },
+  {
+    "path": "Main7A2/R31CForkOrderBlocks.lean",
+    "sha256": "B99C6877A094C30998502A7759F5D9298FD3557C5E96B65872AF2A20ADA9BACB",
+    "bytes": 810
+  },
+  {
+    "path": "Main7A2/R31CForkOrderAssemble.lean",
+    "sha256": "9A99A6B6F274808ACFE6DC2129432F7C8A5CAADBEFA4095ACBCA768A2150451F",
+    "bytes": 1045
+  },
+  {
+    "path": "Main7A2/R31CForkOrderOpaqueBridge.lean",
+    "sha256": "9AB983DBC1AD777D65F0375028583C30FBCABB1F1D08CD9C844FC2A73BE2AA6B",
+    "bytes": 1896
+  },
+  {
+    "path": "Main7A2/R30CForkFastTest.lean",
+    "sha256": "9B15126BF7273807DC90AC3E6C6D57689ED53103A0AD604C3C6AFEDC4007C522",
+    "bytes": 276
+  },
+  {
+    "path": "Main7A2/R30CForkFastChunk4.lean",
+    "sha256": "3F859DCAA079185337215B3B875E8078A9CBF84601375AAA4DACAA9839C1D34C",
+    "bytes": 814
+  },
+  {
+    "path": "Main7A2/R30CForkFastChunk5.lean",
+    "sha256": "424432C3F7D26CF35378AD2C8A38F3DB05C29FD4E3071F34D55658B855439DFD",
+    "bytes": 949
+  },
+  {
+    "path": "Main7A2/R30CForkFastChunk6.lean",
+    "sha256": "99909E78C50E6595F8C4E9E4E1A98F0B1C493463FB9E4A84A514F9BE4A598ADF",
+    "bytes": 949
+  },
+  {
+    "path": "Main7A2/R29CForkCertChunk7.lean",
+    "sha256": "8391FEEF0A1439ACEC741B756A17DEE7ECB5DBC804CED8149C4534D01F4D43F2",
+    "bytes": 273
+  },
+  {
+    "path": "Main7A2/R31CForkCertMerged.lean",
+    "sha256": "3EB9878D13161E2B38B0D1A5887196F053CA25167E77FA79ABE65A21A13321B9",
+    "bytes": 5298
+  },
+  {
+    "path": "Main7A2/R30CForkCanonicalWord.lean",
+    "sha256": "5558D134D2322CBF0DDF8341ED1D491E62F10585AE243FBA9CFAA5402C7EBD86",
+    "bytes": 4066
+  },
+  {
+    "path": "Main7A2/R30CForkCanonicalCover.lean",
+    "sha256": "527EF8ABC86E3481B66BBA550D659149FB366BB7563711F390681DDF03F48CC6",
+    "bytes": 2787
+  },
+  {
+    "path": "Main7A2/R28CKiteOrbitCertificate.lean",
+    "sha256": "6E9D02916B597150D3004C80FFCCAE40714223C947EB6CAEF40B637039D6E723",
+    "bytes": 2708
+  },
+  {
+    "path": "Main7A2/R28CKitePhysicalFrame.lean",
+    "sha256": "45E4E0614ADB56A0A8849E605114D1DF22AC975A839693A62BBF9F2DE6C6C045",
+    "bytes": 5226
+  },
+  {
+    "path": "Main7A2/R28CKitePhysicalStep.lean",
+    "sha256": "F1ABE9C7479A70671842F223E5F537A9D9F43EB3EB37AFCB6C089BBEB833347D",
+    "bytes": 4509
+  },
+  {
+    "path": "Main7A2/R28CKitePhysicalGoal.lean",
+    "sha256": "EE05FA0D368EBE5F1C99B7B46738C67F3C46E5D2CB870617C1346C79C04571EC",
+    "bytes": 2454
+  },
+  {
+    "path": "Main7A2/R28CKiteOrbitClosed.lean",
+    "sha256": "DEDE19C3E6B28C4F59A2A02CA6BF23EB58C9ED55F07A40EB57835F5B2359BC92",
+    "bytes": 1028
+  },
+  {
+    "path": "Main7A2/R28CRootKiteClosed.lean",
+    "sha256": "6674C5ED57FAA5144F56C3047FB109774C7BC6C606B8819716488CEAC36F09D0",
+    "bytes": 4634
+  },
+  {
+    "path": "Main7A2/R23CParentReceipts.lean",
+    "sha256": "5B1BF014861B5938C27DE2D03E5B9BEC8B4FCBE1C11AC26841E3FE91C1EBC753",
+    "bytes": 1123
+  },
+  {
+    "path": "Main7A2/R28CKiteChargeGateway.lean",
+    "sha256": "97DC03A6E4E8B56328A4FC7D010D26C5FBA1BE8E0958A5F16B3FD959210B18F6",
+    "bytes": 1031
+  },
+  {
+    "path": "Main7A2/R29CForkBridge.lean",
+    "sha256": "F7B9E461904E00E8E7B7BB950DC68DAC21171EFB0B02B62727FA20FBD6F5926B",
+    "bytes": 3251
+  },
+  {
+    "path": "Main7A2/R29CForkTailRefill.lean",
+    "sha256": "407389B8A657942B8AB8817872948BCBE3EF02AB7A0492E6AC972D2D3A01E1F9",
+    "bytes": 3943
+  },
+  {
+    "path": "Main7A2/R29CForkTailAway.lean",
+    "sha256": "2BA46999BE9973056831A55A8894F3F77B6F3D5B066E32522BC7E7E970DC758E",
+    "bytes": 3122
+  },
+  {
+    "path": "Main7A2/R29CForkTailClosed.lean",
+    "sha256": "1828BE03B5275F6473DAC7B4ECC62B18A8F5FD34CFE0D47B649B3BABEFB825C7",
+    "bytes": 5462
+  },
+  {
+    "path": "Main7A2/R29CForkMigrated.lean",
+    "sha256": "3F9C21A31D32BB0BC66FEEDA9EC49D5F13718E1CD0BE03D30721E1A336997F43",
+    "bytes": 6457
+  },
+  {
+    "path": "Main7A2/R29CForkFanMove.lean",
+    "sha256": "955E5F86C035EB994288C77FE5BBDB6B2BEBDA5EEFA90F10121B4F0E0F6B449F",
+    "bytes": 1600
+  },
+  {
+    "path": "Main7A2/R30CPathFirst.lean",
+    "sha256": "CA54BC13BF7D3C183179639D7BCD6F050F94FE0A4B6585EC91F0464BAB430D76",
+    "bytes": 2674
+  },
+  {
+    "path": "Main7A2/R30CPathResult.lean",
+    "sha256": "BCEC21B13E5812B8CCB07D798B65C19969A63D40ED30577BA1C52156E63845F3",
+    "bytes": 3368
+  },
+  {
+    "path": "Main7A2/R29CBetaArbitrarySwap.lean",
+    "sha256": "3594EDB88316250AF7319F83F925CCF3DBADF5DCB6A92697EF4CB1426A8CBE3E",
+    "bytes": 2335
+  },
+  {
+    "path": "Main7A2/R29CForkPhysicalFrame.lean",
+    "sha256": "13031B8456BD2FFC8F52E979BBC2E1295FCCC0C073E1C5F4C75BC42314B31D8C",
+    "bytes": 4618
+  },
+  {
+    "path": "Main7A2/R29CForkComponent.lean",
+    "sha256": "EB14A4EE2BCD8A0D15FD2657B9252BEB4CC58499AC4E1E9D3C37D771095710BE",
+    "bytes": 4265
+  },
+  {
+    "path": "Main7A2/R29CForkRealStep.lean",
+    "sha256": "EB6735C9AF54919F66A36FD5C976DE3A6A6904B19B05AED8338C4058FB52C720",
+    "bytes": 2151
+  },
+  {
+    "path": "Main7A2/R30CForkPhysicalGoal.lean",
+    "sha256": "B56EA28C5E7D0F6EF819B0FE32D18FD8D8093636E2AF01C7DD99A6BC8EB1E4E8",
+    "bytes": 4599
+  },
+  {
+    "path": "Main7A2/R30CForkRankDescent.lean",
+    "sha256": "E8F197A66F88E2EBD4EF88A731F1661341A2D6BB7C2CF632FDCB058584C114B7",
+    "bytes": 1538
+  },
+  {
+    "path": "Main7A2/R30CRootCrossPhysical.lean",
+    "sha256": "A66EB0A2B0E001A353B825F6A2F9C6036FEB0B714A994E91C81FD87E4F850CC6",
+    "bytes": 3908
+  },
+  {
+    "path": "Main7A2/R31CRootCrossClosed.lean",
+    "sha256": "0A30A0AEE5FB8509F64C39C36D71677A505CE4FC989122F6F430DCD010E8E139",
+    "bytes": 1020
+  },
+  {
+    "path": "Main7A2/R31CParentChargeClosed.lean",
+    "sha256": "231575CA5A59A95B13ABDDC6AB327801DBE0A7C69CFA1584389F9B1DE7D1883C",
+    "bytes": 2773
+  },
+  {
+    "path": "Main7A2/AuditR56GlobalChargeGateway.lean",
+    "sha256": "EB7D76E9503D0EC14EF7939A52E41219852475FA19DE9DBF44BEF1ED9ADC5503",
+    "bytes": 3573
+  },
+  {
+    "path": "Main7A2/R33CBCLocalSeparation.lean",
+    "sha256": "C44D28486FAA1FCA3FD0506B1E04F8CF1B6AE022C8D57AB2EB582C06DD131743",
+    "bytes": 4111
+  },
+  {
+    "path": "Main7A2/R33CBChargeClosed.lean",
+    "sha256": "9A5FF6227EF13E45C0F8F532EB3F31CC54F1398B9E135237992B7A323BB38B12",
+    "bytes": 2331
+  },
+  {
+    "path": "Main7A2/R33CSmallCCompetition.lean",
+    "sha256": "596ADD462E5A58EBE78DE163EDCBB25336438C556DE786C25F94735F63A582FE",
+    "bytes": 3825
+  },
+  {
+    "path": "Main7A2/R33CSmallCCharge.lean",
+    "sha256": "DC8CAB609C19A976B550C7FF739DC577FBF3D9DD8CA74EDB407F54B197673821",
+    "bytes": 5770
+  },
+  {
+    "path": "Main7A2/R33CSpecialChargeGateway.lean",
+    "sha256": "1A57487FA8EFF636BE492F87FC528506ECBCC4C008EC742ADFB76EE74BC58176",
+    "bytes": 4499
+  },
+  {
+    "path": "Main7A2/R33CBalancedCharge.lean",
+    "sha256": "8DB0157893E79515BE264DE3514CEB53E2F229AA40B304AEA6D13EF7EBADE188",
+    "bytes": 5376
+  },
+  {
+    "path": "Main7A2/R33CBalancedTwoGateway.lean",
+    "sha256": "4822FA0FEA5B765F0A0E5432813D2D5A7909E897FD3D1B0952E1660A94BB2780",
+    "bytes": 2450
+  },
+  {
+    "path": "Main7A2/R33COnlyFiveGateway.lean",
+    "sha256": "17A95026074B12C3677D9A5992D439A9D212D86ADD556B2F96D8B9D9FE9DE5F8",
+    "bytes": 1403
+  },
+  {
+    "path": "Main7A2/AuditR56BalancedChargeClosed.lean",
+    "sha256": "40C4039336132E75A21ECB0CD05DD7B721FEE1140EC8AF0E28EB5BF3D5EE83CA",
+    "bytes": 1506
+  },
+  {
+    "path": "Main7A2/AuditR57SmallCCount.lean",
+    "sha256": "968F2E99A396FB73A29C6EE8C6A54C5DCF9628109E169BDD371CD9E75A8C3E27",
+    "bytes": 5437
+  },
+  {
+    "path": "Main7A2/AuditR57SmallCClosed.lean",
+    "sha256": "FDDC70AC254126EB2212321CBA82114B22749B10FF68D11D3F5F7AB9ECD149FE",
+    "bytes": 5994
+  },
+  {
+    "path": "Main7A2/AuditR57BEquality.lean",
+    "sha256": "50BBF203A13B8BDC98376C252341A4CAA06A1593D30AD41EAD13DAB57C47509F",
+    "bytes": 5091
+  },
+  {
+    "path": "Main7A2/AuditR58BRemoteFive.lean",
+    "sha256": "D9723C993031C4ECB3674F0FD1329019FEA645A9FDA4E72100001F84CEA0F0B8",
+    "bytes": 7397
+  },
+  {
+    "path": "Main7A2/AuditR58BZeroFive.lean",
+    "sha256": "F7197163B7B242DA75B1A87E20443E1D5ACBB25ECD0E11C012E22E86D831232E",
+    "bytes": 5272
+  },
+  {
+    "path": "Main7A2/AuditR58ThreeSixPrivateLock.lean",
+    "sha256": "7E132CC6CEE58C274100FD0CBFA49490FA8B774BC015AFCF9D45652E882C7A42",
+    "bytes": 7417
+  },
+  {
+    "path": "Main7A2/AuditR58ThreeSixPrivateCommon.lean",
+    "sha256": "E75810166A6934F5F13304DAF6F295AA9B72CB04F21C12848CEE63A8520614A1",
+    "bytes": 31278
+  },
+  {
+    "path": "Main7A2/AuditR58BNoTwoFull.lean",
+    "sha256": "6B2953D6B5EF38DA38DCA7EED99BE9E2C7DEE2C777FE8E1D7C4F58D9374CA59E",
+    "bytes": 3725
+  },
+  {
+    "path": "Main7A2/AuditR59TwoSixGoodLock.lean",
+    "sha256": "677772EDC0314A568492D5E1D0825B91D12E0618ED5FF2AD95ACA750E67B43E5",
+    "bytes": 6980
+  },
+  {
+    "path": "Main7A2/AuditR59TwoSixGoodClosure.lean",
+    "sha256": "824D51F869A60CF668F870F0E2E380E643FED7CD2692ED354C1AA7D24B8378AB",
+    "bytes": 32662
+  },
+  {
+    "path": "Main7A2/AuditR59BFiveFiveLocks.lean",
+    "sha256": "A2C29235293FD265FDCF221E5190B1D93733498FAC28A9685BC235233C56525A",
+    "bytes": 9600
+  },
+  {
+    "path": "Main7A2/AuditR59BFiveFiveClosed.lean",
+    "sha256": "A015FEF182B176024B5D186273494C6025AFAFC8D4A6BC3FE1753CC4F032EF8A",
+    "bytes": 7307
+  },
+  {
+    "path": "Main7A2/AuditR59SaturatedOutsideArms.lean",
+    "sha256": "8336C5A97852E520F38AA06D71034C03420763A18947EC0F4EDC3F91B7CCEED3",
+    "bytes": 9791
+  },
+  {
+    "path": "Main7A2/AuditR59SaturatedTripleArms.lean",
+    "sha256": "4AD11F83A876B566B0DE96B725A5FC60A5ED487F5FEF696901E540071EA6B7C6",
+    "bytes": 6913
+  },
+  {
+    "path": "Main7A2/AuditR59SaturatedSupportClosed.lean",
+    "sha256": "B251F0BF01591D849EBBE269F90BD8521370B670299090706AFE28589433D199",
+    "bytes": 7813
+  },
+  {
+    "path": "Main7A2/AuditR59BClosed.lean",
+    "sha256": "76F1FC301D25AC883C1DD9DBC165B4922A99416A041441C1C0BB37AAB76D9715",
+    "bytes": 3750
+  },
+  {
+    "path": "Main7A2/AuditR61FiveLocalZero.lean",
+    "sha256": "4B567CD99FD9BCE03740DF8586D0C50DEC3F8CDE079447138381094A3AF74368",
+    "bytes": 4937
+  },
+  {
+    "path": "Main7A2/AuditR61FiveLocalZeroFiveFive.lean",
+    "sha256": "0BCBD0BC65060A789969BD6E585D930B6664C518E079D19F3D31F8A3A235F860",
+    "bytes": 11901
+  },
+  {
+    "path": "Main7A2/AuditR61FiveStrictPositive.lean",
+    "sha256": "0A4D9E22855552FB9A1F2293B399195759147CC29C18FD8B67201C91E803BF07",
+    "bytes": 3512
+  },
+  {
+    "path": "Main7A2/R36COwnerMigration.lean",
+    "sha256": "44003618BA0685F46D8780CEAAC3C689387FC3542FB6B90B27F719452E170761",
+    "bytes": 1585
+  },
+  {
+    "path": "Main7A2/R36COwnerLink.lean",
+    "sha256": "D41A850BC3B550704D22DAC998A20DC7B8EC438C7023B9405CE44B0F2FC641A8",
+    "bytes": 2740
+  },
+  {
+    "path": "Main7A2/R35CRetainedLowCapacity.lean",
+    "sha256": "B78E8A4FF443ECB61F91E5138D9EA52EE8E0966A57AF2F12B63B4BC4A590560E",
+    "bytes": 8140
+  },
+  {
+    "path": "Main7A2/R35CRetainedLowNormalization.lean",
+    "sha256": "B7F52BEDD43343281C9187005413071EE35475B121015090B39FB9E0A0DB09EA",
+    "bytes": 8016
+  },
+  {
+    "path": "Main7A2/R35CMultiLowGate.lean",
+    "sha256": "3B8B177B4E859491216827AB9DB65A0F1E8BB5D5F77B868EB036789D47DB3D25",
+    "bytes": 11354
+  },
+  {
+    "path": "Main7A2/R35CGeneralReceiverArms.lean",
+    "sha256": "E1ABFAE31373DA73EF7004964A859C3768C3D08D90CB090C63E8168C0031931F",
+    "bytes": 10244
+  },
+  {
+    "path": "Main7A2/R35CThreeArmSaturation.lean",
+    "sha256": "1A8CB7782AA7D49F06BE50D31CF3B8B4751383D6B4F15965A2EAED9E193D1987",
+    "bytes": 9183
+  },
+  {
+    "path": "Main7A2/R35CGeneralReceiverClosed.lean",
+    "sha256": "CB194B9AA18CB9D50145E619E72DC71425ACBA98DD5A72EB20AB81FBBA235497",
+    "bytes": 10930
+  },
+  {
+    "path": "Main7A2/R34CRetainedFiveLinks.lean",
+    "sha256": "37DF9F22C4FDF444CBA6F21E7BC16233D9F7BF6FABEA0C0C1A1A854C83137F5D",
+    "bytes": 6249
+  },
+  {
+    "path": "Main7A2/R34CFiveBadSlots.lean",
+    "sha256": "7D239124DA6085014FBD6E2F9F652684521A696F5E9ED93D12F21C876353B657",
+    "bytes": 6340
+  },
+  {
+    "path": "Main7A2/R34CThreeRetainedCapacity.lean",
+    "sha256": "9FC2F27BD2F922BB72051F13CB81AEAF40264E6DCD42D3FE0ADD2B18486F9334",
+    "bytes": 5061
+  },
+  {
+    "path": "Main7A2/R34CFivePaymentClosed.lean",
+    "sha256": "922379DF89B41FDA25032121FD91F6BC2FB463EC7CC6761FF5F9E2A6F5C7F39E",
+    "bytes": 6296
+  },
+  {
+    "path": "Main7A2/R34CSpecialBudget.lean",
+    "sha256": "0E70300DBBE68395095F8CC09BEA0E0D77657F16B51934E3DA4FD11D8F42B234",
+    "bytes": 4502
+  },
+  {
+    "path": "Main7A2/R34CQuarticCGroup.lean",
+    "sha256": "EDB827EE891784A3043080B33AFF0628DDF534BF243B0E9D661F82A3319367FA",
+    "bytes": 3758
+  },
+  {
+    "path": "Main7A2/R34CQuarticCClosed.lean",
+    "sha256": "F4463D8FE3F11FDADF5BBAD5F07D45CE5067213A76837BE5FF5CDD847F0662F1",
+    "bytes": 5985
+  },
+  {
+    "path": "Main7A2/R34CC5BudgetGateway.lean",
+    "sha256": "A9A25B102F4835E0EFC4FEF95993776C3996FB0F7BFC78829F73BB93D6FDC290",
+    "bytes": 2386
+  },
+  {
+    "path": "Main7A2/R35CJointReceiverActual.lean",
+    "sha256": "01B0DFFD8AFBD42324556E24DFB8EF0173B5E439FC37FDA93B04F54D8378CF54",
+    "bytes": 5142
+  },
+  {
+    "path": "Main7A2/R35CC5TerminalGate.lean",
+    "sha256": "9F21EB5C561785BAC898855FF8DE6C05AFD33F71E346C28CAB5E29F29E81EA18",
+    "bytes": 4469
+  },
+  {
+    "path": "Main7A2/R36CQuadraticOwnerBudget.lean",
+    "sha256": "23492ACE3A1C2A95AEEFAE7374CC9E86BEC2942919D23D77BE8315B4FBD6FCE6",
+    "bytes": 6098
+  },
+  {
+    "path": "Main7A2/R36CFourCleanSaturation.lean",
+    "sha256": "FD68E42B44AF7AE9E4C18D287AE0351E2EFCF6DDF834076CD7B6BE5B0AAE4371",
+    "bytes": 5092
+  },
+  {
+    "path": "Main7A2/R36COwnerUniqueness.lean",
+    "sha256": "CC815CA5DEC940DBCF615767AE549B9183F4FD21A4F7B96FC4214285FA92FEA8",
+    "bytes": 10874
+  },
+  {
+    "path": "Main7A2/R36COwnerTerminalClosed.lean",
+    "sha256": "475AE5571D6069C25ABCDC87FEA10C19F29135AF81EFC2626F4D3850FDFC02E2",
+    "bytes": 1794
+  },
+  {
+    "path": "Main7A2/R37CTerminalSlots.lean",
+    "sha256": "EDBDDEA6CC64D12BA273262558098C2F8A6C9753AF0646E336DE066760815E8A",
+    "bytes": 4951
+  },
+  {
+    "path": "Main7A2/AuditR62C5FiveMargin.lean",
+    "sha256": "1EE315549AA5D7491A80EDCBE65DD0A904EE40D88EAF977FC27E9AD440524A39",
+    "bytes": 6922
+  },
+  {
+    "path": "Main7A2/AuditR62C5OwnerBudget.lean",
+    "sha256": "451A515AAA6AAECA81F679B9E40333BF5C92ED9E2B46F6224DDB037844E7DF5C",
+    "bytes": 4131
+  },
+  {
+    "path": "Main7A2/AuditR62C5PhysicalP.lean",
+    "sha256": "3AEE86AF3774E271BC9D79D1A857A68A61E205DDB0C8B1821B83CA41C6620308",
+    "bytes": 4457
+  },
+  {
+    "path": "Main7A2/AuditR62SinglePReduction.lean",
+    "sha256": "42BE83C839FF57D6D38ABAECDA6D0ED8AD27657DF010BF8D1B7828CC7AB2BAD6",
+    "bytes": 7613
+  },
+  {
+    "path": "Main7A2/AuditR63ThreeSixAllPrivateLock.lean",
+    "sha256": "F32E900309A14B7B7940FF2BB484DF8E9BB956301B875ECEE97BAF9589CF30D1",
+    "bytes": 5511
+  },
+  {
+    "path": "Main7A2/AuditR63ThreeSixAllPrivateCommon.lean",
+    "sha256": "5C163121B5B56294DE8E1A149D2DB1C633D12CA460E7DFBD911FB57AA3002A01",
+    "bytes": 31122
+  },
+  {
+    "path": "Main7A2/AuditR63SinglePEqualClosed.lean",
+    "sha256": "279D9CB1F5E425E32FF4611304D4EE67C049DDDA16B17336FC6960CF68717204",
+    "bytes": 4905
+  },
+  {
+    "path": "Main7A2/R38CThreeCleanEquality.lean",
+    "sha256": "D190265941925279CD7CA958CA3BBE451FBE6524C997D261B9BD4093467BE58A",
+    "bytes": 5543
+  },
+  {
+    "path": "Main7A2/R38CDoubleReceiver.lean",
+    "sha256": "BB3F67A3C4E000B017C35EAF04DB74E15C56635252711BA4A2FD899168740920",
+    "bytes": 11184
+  },
+  {
+    "path": "Main7A2/R38CThreeCleanPrivateFourGate.lean",
+    "sha256": "3524872808B5F9C3B9A3C24B2D487BD0F8B73EBC585576FEF7AD8A3345379A83",
+    "bytes": 2918
+  },
+  {
+    "path": "Main7A2/R38CQuarticZeroSignatures.lean",
+    "sha256": "31C6324A223D3ABE893F9C93BAC7705375EA3F7FBFB50F8DD683124F76A8F0FE",
+    "bytes": 5191
+  },
+  {
+    "path": "Main7A2/R39CQuarticSaturatedAllPrivate.lean",
+    "sha256": "D832281D83BB6EDF4C290C4A7531ED13D9BAD71848D4B80C2A6574ADB15856BD",
+    "bytes": 5294
+  },
+  {
+    "path": "Main7A2/R39CSixFourRoot.lean",
+    "sha256": "056D3F0316CC37EEDF278A1F74E21E8D714A3B0E565ED9DD5B84CA1F2850E859",
+    "bytes": 14304
+  },
+  {
+    "path": "Main7A2/R39CSixFourPrepared.lean",
+    "sha256": "34B373E1F72E65B81F36FBCF21D26DDC2666F0DE479FEB662DEFECF46E3F9F0B",
+    "bytes": 7651
+  },
+  {
+    "path": "Main7A2/R39CSixFourNormalize.lean",
+    "sha256": "91983185E75D69B79410762074C12072F7741AC1A2041226F0184188D09D637D",
+    "bytes": 7294
+  },
+  {
+    "path": "Main7A2/R39CSixFourTwoRetained.lean",
+    "sha256": "7403995BCD7816BB8014C92ED9EE503E6D83628A4C5E21F5B4AD5FE18524B4D8",
+    "bytes": 3480
+  },
+  {
+    "path": "Main7A2/R39CSixFourGoodNeighbours.lean",
+    "sha256": "D95EB3DC853C4A969C700473103082585DB41F92B0CFAC6D99AAB6ED33311FF1",
+    "bytes": 8980
+  },
+  {
+    "path": "Main7A2/R39CThreeCleanTwoSixGate.lean",
+    "sha256": "14C6523DEB99D744E983BC07C0549BAB67E0608FFC1F1CF8D0E4B69DC6E2FE97",
+    "bytes": 2278
+  },
+  {
+    "path": "Main7A2/R39CThreeCleanClosed.lean",
+    "sha256": "2EB8A814103D9B3007911195D80541453EC468D2180F757F7FA896F5239BE948",
+    "bytes": 5379
+  },
+  {
+    "path": "Main7A2/AuditR64FiveEdgeMargin.lean",
+    "sha256": "A9250EF94AE74A8F7F2C349317477A615B67BB432B6F6800901091A7380E7649",
+    "bytes": 8119
+  },
+  {
+    "path": "Main7A2/AuditR64SinglePThree.lean",
+    "sha256": "F7BF1BB2AB3DDFF1D03462264997A48078D5A19E1E3B7173E0EDB5B8256B552D",
+    "bytes": 8504
+  },
+  {
+    "path": "Main7A2/AuditR64FiveSaturatedPalette.lean",
+    "sha256": "C2767E3EE3239A0D8553F673102422EA60915AD0D4DDB22CE4EA5EBED28E8E4F",
+    "bytes": 9190
+  },
+  {
+    "path": "Main7A2/AuditR64FiveSaturatedTransfer.lean",
+    "sha256": "34CA79367E29C0FD3AD614F4AF9F7A3051E6C3D8D82A9BC1110B525D6F06F6ED",
+    "bytes": 7774
+  },
+  {
+    "path": "Main7A2/AuditR64FiveSaturatedNormalize.lean",
+    "sha256": "6FEAA3995D114618E6613CED316FF9D1FFEF9B2028665EE39A74A70BE0424FA5",
+    "bytes": 6413
+  },
+  {
+    "path": "Main7A2/AuditR64SaturatedFiveClosed.lean",
+    "sha256": "2A09F370F96D58323CFC3E5E56E6F171505AF9EB8186413798DA0603DD7BD186",
+    "bytes": 5616
+  },
+  {
+    "path": "Main7A2/AuditR65ZeroFiveSignatures.lean",
+    "sha256": "4F89D52781A80B36E3E2F5D4CB91513AEC3C29E579191F66607D73EBCBD74407",
+    "bytes": 5918
+  },
+  {
+    "path": "Main7A2/R40CLocalDoubleReceiver.lean",
+    "sha256": "358944766529454AC64D5519A809396D9F1A64DE8925B923ACA14D3B05F80C58",
+    "bytes": 8044
+  },
+  {
+    "path": "Main7A2/R40CDeficientCubicBudget.lean",
+    "sha256": "AD01DDC748E27EA19B4E0BC26158B335987924DE016F2C26CC6212E5017D0D26",
+    "bytes": 8815
+  },
+  {
+    "path": "Main7A2/R40CQuarticSlackBudget.lean",
+    "sha256": "BC331F2D193EE7D1609C5C554E123128F80B3A48D6F3EAAF1B6C5AA7DD763EC7",
+    "bytes": 3857
+  },
+  {
+    "path": "Main7A2/R40CQuarticSmallCharge.lean",
+    "sha256": "09E04C401C0137744FA4D3B4F0E4747E62DDA636FD371F2CA82624E7B7641297",
+    "bytes": 4900
+  },
+  {
+    "path": "Main7A2/R40CReservedSixSlots.lean",
+    "sha256": "6E716E65EA53A2577AC65548109658301D189E6FFC98C9D3B65BF399AB5B5749",
+    "bytes": 8263
+  },
+  {
+    "path": "Main7A2/R40CSixQuarticUnique.lean",
+    "sha256": "36E9DBC6647EEBCE5F49E54532710BB924E0267B903475BF734EBFC91035DDB9",
+    "bytes": 3468
+  },
+  {
+    "path": "Main7A2/R40CQuarticOwnerCounting.lean",
+    "sha256": "EAACFB88EFC89672E2F9A0E4BD0DD33CBAE810E379AAF46FBE72FF4D92603A8F",
+    "bytes": 7535
+  },
+  {
+    "path": "Main7A2/R40CCoupledCapacity.lean",
+    "sha256": "98146F8EA2983C85DBB396E750A82523271BD6556E2985C844070BCF603C5146",
+    "bytes": 9125
+  },
+  {
+    "path": "Main7A2/R40CFourCentreTerminal.lean",
+    "sha256": "985E65853185AE8FA5C0E3E8837B9B2472A6862770F9827C10A455136EA29FC5",
+    "bytes": 1083
+  },
+  {
+    "path": "Main7A2/AuditR65DoublePFiveCard.lean",
+    "sha256": "3487274B9E120D7CE6E2FEE711792EB0F65E2A60CDF516193C7B5A90044F6398",
+    "bytes": 2710
+  },
+  {
+    "path": "Main7A2/AuditR66CubicTriangleProjection.lean",
+    "sha256": "2DCF6777116711C133B01B4B44AF363028E78AD58FBD87CD7061E5A137965365",
+    "bytes": 5721
+  },
+  {
+    "path": "Main7A2/AuditR66CubicTriangleLock.lean",
+    "sha256": "741C855BB03B3CEFCA0C81738AF7C50DE94879DE93D68853D55AD3B084C698F3",
+    "bytes": 7625
+  },
+  {
+    "path": "Main7A2/AuditR66CubicTriangleCapacity.lean",
+    "sha256": "96C3617AC513A31FECB911C65BA307D5AE4DD60321CFA00A00E4F51344B473C4",
+    "bytes": 5637
+  },
+  {
+    "path": "Main7A2/AuditR66TwoCSixCommon.lean",
+    "sha256": "EE2877F6BADF64B70063F5BADFF9747DD3568C1CFFC85A639B6EFEE2DCC42221",
+    "bytes": 3088
+  },
+  {
+    "path": "Main7A2/AuditR67CSixVacancyLock.lean",
+    "sha256": "A61867320B6F45C58B516549C81F2BFF06C7ACB6BEAA577C3A915A56C4666CF5",
+    "bytes": 6551
+  },
+  {
+    "path": "Main7A2/AuditR67TriangleSixGeometry.lean",
+    "sha256": "44AB71098F67453C9B81608D709B1DFEA364D256189F27F5762A3C97FD797BF7",
+    "bytes": 6851
+  },
+  {
+    "path": "Main7A2/AuditR67TriangleSixCycle.lean",
+    "sha256": "3382AEB7653BE91A4CB584C49AE66CF4BAF7CEC36C3313841E046409BBA42FF8",
+    "bytes": 7514
+  },
+  {
+    "path": "Main7A2/AuditR67TriangleSixContradiction.lean",
+    "sha256": "EE7D39A177034E6A4E161693E11D63143CDFF3393A79D858C74D4C5A6E005EE7",
+    "bytes": 7499
+  },
+  {
+    "path": "Main7A2/AuditR65SinglePMargin.lean",
+    "sha256": "E08C2CAB35EBF6EED32DBEAA3BD26DA4D36F49B0FB4C18C18456B0C006F0F28C",
+    "bytes": 6805
+  },
+  {
+    "path": "Main7A2/AuditR65SinglePClosed.lean",
+    "sha256": "1CC36D11075F68B4BF888A37A78FE2701A3EDC95009F06C3BBA5F0610E18D0F8",
+    "bytes": 4269
+  },
+  {
+    "path": "Main7A2/AuditR67C5Closed.lean",
+    "sha256": "6ED0CD36066AAE05BAEF7B82E0BAC51250FDBD36B979D36B0A0FB6AF77702ED7",
+    "bytes": 6856
+  },
+  {
+    "path": "Main7A2/R42CCommonSixVacancy.lean",
+    "sha256": "B1B78168C201DCE6956B0FDC61EEED5B71E4FEB9C7400FFF283800D5BEBB09AD",
+    "bytes": 4564
+  },
+  {
+    "path": "Main7A2/R42COutsidePaletteVacancy.lean",
+    "sha256": "67D4045DF3808CC0651374BFAE44583EFC02FEC2A2496130638DCBA4A97D7265",
+    "bytes": 2903
+  },
+  {
+    "path": "Main7A2/R42COutsidePaletteLock.lean",
+    "sha256": "C4500A0E2843646C2AEFA46839E2A50A10E4FB7B3B7E93AD0C06E18C40300377",
+    "bytes": 2324
+  },
+  {
+    "path": "Main7A2/R42CProtectedVacancyNormalize.lean",
+    "sha256": "586992F75EC16563E53D8DAC7D01F3EEB72C901EFF162FA04C9688C056A120A7",
+    "bytes": 4439
+  },
+  {
+    "path": "Main7A2/R43COrdinaryGateway.lean",
+    "sha256": "0ECB2A71ABFA42750896D5BD6C52004DE176A890D0793B78E908ACF38CD2FCC3",
+    "bytes": 4440
+  },
+  {
+    "path": "Main7A2/R43COrdinaryFiveMargin.lean",
+    "sha256": "A808A570CF3DF26A730EAEF42DC2E9A129A49337F171D5938F574D0563D90862",
+    "bytes": 5620
+  },
+  {
+    "path": "Main7A2/R43COrdinaryCounting.lean",
+    "sha256": "6F108DC682E61CE92975A5214A2A1647175FAADE1029BFA3F573C7EB4E3784CD",
+    "bytes": 5992
+  },
+  {
+    "path": "Main7A2/R44CTight45PoolCharge.lean",
+    "sha256": "1871E8A9E037018AEF418C2913AA947EE34672EE256256EA54DD63BE53CC3D99",
+    "bytes": 5846
+  },
+  {
+    "path": "Main7A2/R44CProtectedVacancy.lean",
+    "sha256": "6D6442C098338EF084F643DFD0F988A25741BC06195407496F45141967806D41",
+    "bytes": 6610
+  },
+  {
+    "path": "Main7A2/R44CMiddleColourLock.lean",
+    "sha256": "71E28006C8738DC12BF9BC1AFE8F730F8BA82881B0605DD6F8F9FABBE064C6E4",
+    "bytes": 5894
+  },
+  {
+    "path": "Main7A2/R44CTightLongSharp.lean",
+    "sha256": "632CE6FB1EBCCB04029EFD8F52C7BD506E1E701AE88DC58F810520D6DB596348",
+    "bytes": 5482
+  },
+  {
+    "path": "Main7A2/R44CTight45Closed.lean",
+    "sha256": "036B456882CFA23C03CA42A7648A8150BD877EF0D91737DFD9238B8EDE59F5AF",
+    "bytes": 4460
+  },
+  {
+    "path": "Main7A2/AuditR68OrdinaryGateway.lean",
+    "sha256": "1004631DDCF79432689177E8B8187280ADE4B1D667806810D936D8EBAF806CA7",
+    "bytes": 3974
+  },
+  {
+    "path": "Main7A2/AuditR68OrdinaryFiveMargin.lean",
+    "sha256": "770FC51F1DA1F16C9AEE1012B72351D1C3847FAE450D222BF544B45A3277340F",
+    "bytes": 6652
+  },
+  {
+    "path": "Main7A2/AuditR68OrdinaryExtraSlack.lean",
+    "sha256": "B2038286A9EDFCCD77190B11634390B7F9E21CAE73242F9E7FDF75764B44D88E",
+    "bytes": 6871
+  },
+  {
+    "path": "Main7A2/AuditR68CoupledOrdinaryBudget.lean",
+    "sha256": "35BBC0F3BBCD2AB55E205986C055E63BAC14AE779E8C4D0DDA35AF7E51AAD3A8",
+    "bytes": 4176
+  },
+  {
+    "path": "Main7A2/R45CSaturatedFourAllFull.lean",
+    "sha256": "3883DA664ED7454C7D67DDDC5661FD86DB7AD121C9752117DC8C8354B8014390",
+    "bytes": 3423
+  },
+  {
+    "path": "Main7A2/R45CNoFiveSaturation.lean",
+    "sha256": "00595AE6CCDF0AE6A59F24F2EC4EB898A8294C68F5EE39FCBB4DCAAB46403010",
+    "bytes": 4153
+  },
+  {
+    "path": "Main7A2/R45CNoFiveQuarticTypes.lean",
+    "sha256": "6BFD066BA6F70C55CAF505A2BFB35B4B376D303D3820DAE5823716D00BDEDF8A",
+    "bytes": 5361
+  },
+  {
+    "path": "Main7A2/R45CNoFiveCleanJoint.lean",
+    "sha256": "973B2A35CADBFE883A557EB8BC81B7CFF1A2B56BFA32D38BAE2C3446EA024121",
+    "bytes": 7630
+  },
+  {
+    "path": "Main7A2/R46CRetainedArmGeneric.lean",
+    "sha256": "E1EB448553A7B3D2C8532DB22FB01AD8FF440AA7E0B0CB71790AFCDDFB9216A9",
+    "bytes": 2832
+  },
+  {
+    "path": "Main7A2/R46CGenericPivot.lean",
+    "sha256": "7AEC768624DE6468EB0C5AAB3D1AC98ABEABA3526EDA9558369D3B002C97D5E2",
+    "bytes": 10579
+  },
+  {
+    "path": "Main7A2/R46CGenericCubicTwoBad.lean",
+    "sha256": "F0632C46085C6891FE528DFEB4E0DAE076712E7F3CE7A4DE9C13FA457CAD77F3",
+    "bytes": 8109
+  },
+  {
+    "path": "Main7A2/R46CGenericCubicTwoGood.lean",
+    "sha256": "1196C58DDB7890C490AAA2603FA4827927D5B34F7F6943DC2832D98C65B95B8C",
+    "bytes": 5193
+  },
+  {
+    "path": "Main7A2/R46CFourShaveKernel.lean",
+    "sha256": "92C421F46549E8F6FF690D0393AA345F9EDFA671917EAE302C500830B33B325F",
+    "bytes": 4587
+  },
+  {
+    "path": "Main7A2/R46CFourShaveTwoBad.lean",
+    "sha256": "58866A436CEF2DDA6BB94D71CC187C21B4780C96AE39A02D7FDF4EF439AEAB8E",
+    "bytes": 4816
+  },
+  {
+    "path": "Main7A2/R46CFourThirdArmForced.lean",
+    "sha256": "368D15C9FD646460B18FA66C4FB9C1B6CE3AD110BAF986608889BCC759CE2D40",
+    "bytes": 4842
+  },
+  {
+    "path": "Main7A2/R46CFourThreeArms.lean",
+    "sha256": "EF8AB09E0C872E5054DC173674BF81B02E8655A507A8FF14AC55093AB1D599DD",
+    "bytes": 9101
+  },
+  {
+    "path": "Main7A2/R46CFourPrivateBound.lean",
+    "sha256": "8B2B1D2C2FF415C80B03CE339905E5EF780B8083E407EA88443709AAA63D1931",
+    "bytes": 5680
+  },
+  {
+    "path": "Main7A2/R46CSixLegNormalize.lean",
+    "sha256": "D7DA91F0103E391DCEE5EF7F054B451E9E88DC79FD577CD79F45A8F7E3FB5C94",
+    "bytes": 4502
+  },
+  {
+    "path": "Main7A2/R46CSixMixedArm.lean",
+    "sha256": "F840B0DD94C2CDB0D4C61723D3585F22F564EEE56F5CF5F46142A92D71E40236",
+    "bytes": 5613
+  },
+  {
+    "path": "Main7A2/R46CSixLeafCommonArm.lean",
+    "sha256": "64F5FE16E599F4E28A2E5DB596C5B9197DCBD6EC1C1DC778256E929DBEFFA938",
+    "bytes": 6464
+  },
+  {
+    "path": "Main7A2/R46CSixFourFourGood.lean",
+    "sha256": "43E38171C3966839C056F35D44C2B5F87C11F7E5604A61B181234A5BD6318388",
+    "bytes": 7883
+  },
+  {
+    "path": "Main7A2/R46CNoFiveTypeClosure.lean",
+    "sha256": "782570D5F9788A6F44BBDC53BCEAD8DDE9C16682AD98278298D4BAE0750E5F95",
+    "bytes": 4272
+  },
+  {
+    "path": "Main7A2/AuditR69EightCubicFiveProfile.lean",
+    "sha256": "6DCA542F8AEA83C67E8433E9116D5EC08F802F938BC810D52CA71E4FD4BDAB0D",
+    "bytes": 2339
+  },
+  {
+    "path": "Main7A2/R47CNoFiveCleanJoint.lean",
+    "sha256": "83E76DC72533C17EDDAB8262C70DDC8B15FFD36A04FC5EEE8B4E71CFA08EF586",
+    "bytes": 3136
+  },
+  {
+    "path": "Main7A2/R47CNoFivePUnique.lean",
+    "sha256": "DE1F4870C11C4C14BB8AC7A67155BE6A1246464C69315F8F0D253F3BF3CE98B7",
+    "bytes": 4773
+  },
+  {
+    "path": "Main7A2/R47CHPool.lean",
+    "sha256": "D8B29BB30294BFB5A2848648532CED4A123E3C48EF7AFA62D0FCF886A0008291",
+    "bytes": 2455
+  },
+  {
+    "path": "Main7A2/R47CHTriangleLock.lean",
+    "sha256": "B743E072D8631F3600D9F386B3F193A717C18B2B3ED3C439ED04C4A1CC5C30AE",
+    "bytes": 2846
+  },
+  {
+    "path": "Main7A2/R47CHSixTwoHop.lean",
+    "sha256": "72B5C1008453B99217BB843590E428490A824D3330424D996E1DF8ED09463FFD",
+    "bytes": 3778
+  },
+  {
+    "path": "Main7A2/AuditR70CubicStrictBudget.lean",
+    "sha256": "D40388D24F4E40D52E5C5EE092641455031E911149B916228EA8E0F67FF41F59",
+    "bytes": 5118
+  },
+  {
+    "path": "Main7A2/R48CHExteriorSwap.lean",
+    "sha256": "EC181D18CDF56589A409DB39FA179A64F1478C8B7DD7FDB28250ED81E161FE86",
+    "bytes": 4790
+  },
+  {
+    "path": "Main7A2/R48CHPairGeometry.lean",
+    "sha256": "A1EADBFB36D2E5AB609335AA19197F885943A35A0D222F27B35AD11DA2C101F3",
+    "bytes": 3179
+  },
+  {
+    "path": "Main7A2/R48CHUnique.lean",
+    "sha256": "39267AAFEA6290387809842E41A296B02A800DD90805D6FDE1F5844F7AFB88BC",
+    "bytes": 3921
+  },
+  {
+    "path": "Main7A2/R48CPPool.lean",
+    "sha256": "955BE8C9F5E4F88205B5B999853228F4DFB3F1C48644161C6810397B47F952BE",
+    "bytes": 2182
+  },
+  {
+    "path": "Main7A2/R48CFPopulation.lean",
+    "sha256": "E640310CD2E7C8046380D6C5F8A9C353CAFCB349998D40D46A932CA8ABB86694",
+    "bytes": 3640
+  },
+  {
+    "path": "Main7A2/R48CFTwoQuartics.lean",
+    "sha256": "1890AD2571478C5574BE4775EAA07B5C7CA8D281A3B62649819D2FFD2CFB6301",
+    "bytes": 2839
+  },
+  {
+    "path": "Main7A2/R48CFSharedExact.lean",
+    "sha256": "C28A391EEF39456B19B0BCF6CAD3CEE0A8A6C2987580A2084D66FA81DDA6C02A",
+    "bytes": 4244
+  },
+  {
+    "path": "Main7A2/R48CFDoubleTriangle.lean",
+    "sha256": "5EB5B4D1C8BC1F23E5044ED10302A9F9B3DBA0B56211784D406947E02FD85C97",
+    "bytes": 3526
+  },
+  {
+    "path": "Main7A2/AuditR71QuarticReceiverMargin.lean",
+    "sha256": "CD25C6D4CA139C81A0EADB876EF568DE9A394F88EF2B605FBA0A97B2BE25E83B",
+    "bytes": 7544
+  },
+  {
+    "path": "Main7A2/AuditR71CubicFourBound.lean",
+    "sha256": "647427A19C49F1F999ECA4F87275C3762215766D6871DA9C3C83F5AAAE53C024",
+    "bytes": 3833
+  },
+  {
+    "path": "Main7A2/R49CFullQuarticTriangleCut.lean",
+    "sha256": "53277FDAD4B5E8A1C852992DFA8297B285A973947B936C412E4745F8AE34A0AD",
+    "bytes": 4112
+  },
+  {
+    "path": "Main7A2/R49CDoubleTriangleColours.lean",
+    "sha256": "B7CB040CFF841A136BF9275041829A19D5A5920CA39A26E38C4770B34CAA2C1F",
+    "bytes": 3727
+  },
+  {
+    "path": "Main7A2/R49CTrianglePresence.lean",
+    "sha256": "8FC46960A226F02FF6F43429856039158C2AFAE0323336ED3251185ABDAB3010",
+    "bytes": 3209
+  },
+  {
+    "path": "Main7A2/AuditR75R66LockedPair.lean",
+    "sha256": "6471C817D703DC5EE05BFE49E8DC651ABBC50F25EF52F3BDEF562698791BDCBF",
+    "bytes": 15639
+  },
+  {
+    "path": "Main7A2/AuditR72FourCubicSignature.lean",
+    "sha256": "A4A6907A67EC9278BF7017E5C864A393CFA1B2B5CE7DE02D020E6A6D0122F67D",
+    "bytes": 8163
+  },
+  {
+    "path": "Main7A2/AuditR72FourCubicSaturation.lean",
+    "sha256": "C2423B5E7CD8CBFB1AD31A777B7FDFD75974A744B1D52A4F96ECC68B7CB982DE",
+    "bytes": 6679
+  },
+  {
+    "path": "Main7A2/AuditR73MixedPrivateBudget.lean",
+    "sha256": "A000BB0EFF95DCD854A1767F4BA702BE02ECA563337597C74CAD3FEDEF4BAF73",
+    "bytes": 7583
+  },
+  {
+    "path": "Main7A2/AuditR73FourCubicMixedClosed.lean",
+    "sha256": "CC59800FEDF4E6570E88A8B2AB76BF2C83B833593AD9BD7B32208CDB00087D31",
+    "bytes": 6165
+  },
+  {
+    "path": "Main7A2/AuditR74MarkedSixRigid.lean",
+    "sha256": "75849ABB3394C249FBDFD0EF9281201D323B5B3A5221A3100F805609228E0C29",
+    "bytes": 6021
+  },
+  {
+    "path": "Main7A2/AuditR74RigidTripleOrbit.lean",
+    "sha256": "C63E702A1820CB78F0CD5B7443E9E032C849A20A20AC1F9F81A7847CD2407D5D",
+    "bytes": 12285
+  },
+  {
+    "path": "Main7A2/AuditR74PhysicalMarkedTriple.lean",
+    "sha256": "DF2CBDFD089D4FC7053C8E3E2AC4856EDD328D4A36D4A100023BB772B3A3BB1C",
+    "bytes": 12137
+  },
+  {
+    "path": "Main7A2/AuditR75R66PhysicalLockedPair.lean",
+    "sha256": "635E1C5B52F9A1DC1F1DE328E4F94166CE2DDF0A73B89F0FA7D831D95EF87D11",
+    "bytes": 9831
+  },
+  {
+    "path": "Main7A2/AuditR74FourCubicIncidences.lean",
+    "sha256": "F08C5D32C1357F9897CA0A383179063C9BF81E8EED2EF9C7482344DB7D24BF10",
+    "bytes": 3561
+  },
+  {
+    "path": "Main7A2/AuditR74FourCubicCounting.lean",
+    "sha256": "58BC2F7F8953006CE2DBCD6D0EDA8B725CCD0CE911A630B974658FF67D15C2E0",
+    "bytes": 5753
+  },
+  {
+    "path": "Main7A2/AuditR74FourCubicClosed.lean",
+    "sha256": "07CBC6CD8D08E8093D5E80B73148F28F30182A30A8D214B0D2EE2B834E5DFAA2",
+    "bytes": 8277
+  },
+  {
+    "path": "Main7A2/AuditR75R66OneLockedStem.lean",
+    "sha256": "3BC1FA6567FE2063828F63C85DB7EADF0BF380F1719734133E6A86ABB708ECD4",
+    "bytes": 6072
+  },
+  {
+    "path": "Main7A2/AuditR75R66FixedComplement.lean",
+    "sha256": "D2B528D951F49F828DC1055ADEBA40024131E0F831B550499C14432F4B5CDFDC",
+    "bytes": 9232
+  },
+  {
+    "path": "Main7A2/AuditR75R66RigidSixCapacity.lean",
+    "sha256": "6A9FDFBEAD40AE9A9D010C38A8C231013126A4CD50C8992087C7814AE9364229",
+    "bytes": 6251
+  },
+  {
+    "path": "Main7A2/AuditR76R66LockedSlots.lean",
+    "sha256": "5E6EDBD902C3220464AF8F6B08B9DB6EC52BE8FB96F3C848303F423400AB05BB",
+    "bytes": 11328
+  },
+  {
+    "path": "Main7A2/AuditR76R66LockedCapacity.lean",
+    "sha256": "7B5CB1B6B65935619F013FEE32FEC8516142DC2A9A6D5697488AFBFB4EE87983",
+    "bytes": 10934
+  },
+  {
+    "path": "Main7A2/AuditR76R66ThreeReceivers.lean",
+    "sha256": "7E2D0E60C03B2FDB5FC7D9CAFBFB18D4F7BCCBE5DA9D13CFFC86D8BFA2C431E5",
+    "bytes": 8664
+  },
+  {
+    "path": "Main7A2/AuditR76R66ReceiverBudget.lean",
+    "sha256": "59C56D5B57EFC7FD60A56344C2A6279586DC58E45B9F2A2F6C3F2535E277ED06",
+    "bytes": 6325
+  },
+  {
+    "path": "Main7A2/AuditR76R66RigidCancellation.lean",
+    "sha256": "F740E059CF044E164891E1CBF719A156761C3266F545E95576BCDCC22F700BC2",
+    "bytes": 4085
+  },
+  {
+    "path": "Main7A2/R49CCommonNeighbourBound.lean",
+    "sha256": "F297532A2D5D981E687535344DEA1E75F79B892D493F6EF1BA8C85344CDE5004",
+    "bytes": 2114
+  },
+  {
+    "path": "Main7A2/R49CFSharedIndependent.lean",
+    "sha256": "033D617FFD40C0379B51F6B57B0B4ED8BC34D781355AB7B57AD2D3D91BF72E30",
+    "bytes": 3711
+  },
+  {
+    "path": "Main7A2/R49CSixCubicTriangle.lean",
+    "sha256": "B68ECE106F2E54EEE75F24FFE6B3EAB68E9C9B689D0D3E3D15644DA06475B24E",
+    "bytes": 2950
+  },
+  {
+    "path": "Main7A2/R49CFShaveFinish.lean",
+    "sha256": "22BE58357BE3E0A767563542854E6E4E352EF9C07F5594AF6220A5852FB47878",
+    "bytes": 4218
+  },
+  {
+    "path": "Main7A2/R49CFGeometryFinish.lean",
+    "sha256": "F108AC65D3036CC9790EF0B376E100BF7182ACFDFCC99617CE3414F67F1C40E9",
+    "bytes": 4707
+  },
+  {
+    "path": "Main7A2/R49CFClosed.lean",
+    "sha256": "898D4EC084CBE264642A15E861AB95E49D29A4B0D84F0DE7E3D1EBC03A10432F",
+    "bytes": 5860
+  },
+  {
+    "path": "Main7A2/R50CCubicPathProjection.lean",
+    "sha256": "5DCCA6F8F60160DBC3ABC9E1D6188C599A632ED74796D1DBAD044D0B643E8F7C",
+    "bytes": 3647
+  },
+  {
+    "path": "Main7A2/R50CHAllRootLinks.lean",
+    "sha256": "D7BDC11AB8F2D95BFEB947BA9F219B075FA0029B65B2FEF66D34E4A7063F95E8",
+    "bytes": 1942
+  },
+  {
+    "path": "Main7A2/R50CHProtectedCubicCut.lean",
+    "sha256": "CD41F0E2C4FD9F65870F291BD96BABE494EE0842DF9B36B041C524CDF9E31EB9",
+    "bytes": 3875
+  },
+  {
+    "path": "Main7A2/R50CRemoteCubicCounts.lean",
+    "sha256": "CA60A1FBAFA2DBD2D2E88CA0641295AA382AAEFA87D59F22A581EB313946D1B5",
+    "bytes": 4011
+  },
+  {
+    "path": "Main7A2/R50CFourPoolLower.lean",
+    "sha256": "E5BB5D6E78C0B5C75A7CA4C2F073D40461197DB6044584DE91D7EA1C8F6576FF",
+    "bytes": 6485
+  },
+  {
+    "path": "Main7A2/R50CFourPoolColourSlots.lean",
+    "sha256": "AE636F7EA773E79F62D55A154A2A56CB40BB0FB50AA62F22F29E49AAABEF3A11",
+    "bytes": 2642
+  },
+  {
+    "path": "Main7A2/R50CCubicCommonSupports.lean",
+    "sha256": "E56903030BE2082EC9EB51FF9647624648679A39DD642039858B6B2B0E7D8A50",
+    "bytes": 2641
+  },
+  {
+    "path": "Main7A2/R50CFourPoolPositiveClosed.lean",
+    "sha256": "71E4A443EE3D167AB221171B43B2B64FCA9823DFC1E2826A79A426C7375C7B13",
+    "bytes": 4536
+  },
+  {
+    "path": "Main7A2/R50CNoFiveClosed.lean",
+    "sha256": "62285F64F3218D76DCE831C33519448D23D14BE18E7E41C55B477489416544E0",
+    "bytes": 4499
+  },
+  {
+    "path": "Main7A2/R51CMixedQuarticGateway.lean",
+    "sha256": "5791D80BBDF8AECED58DC5201188C01159267729A23F155A62BA83C76BE6D1D0",
+    "bytes": 3564
+  },
+  {
+    "path": "Main7A2/R51CExactOrdinaryProfile.lean",
+    "sha256": "F3A50EBE9D9869D9D0B1437D156E1E9043F1D735A51E54AA69AA885FFA141124",
+    "bytes": 3184
+  },
+  {
+    "path": "Main7A2/AuditR77R66TailCounting.lean",
+    "sha256": "B4BE7E416780C6FFB3C7F9282E1B0CC41FAD09FE020BD1851A232CFC8D5A10B0",
+    "bytes": 8712
+  },
+  {
+    "path": "Main7A2/AuditR77R66SingleFiveClosed.lean",
+    "sha256": "A84414E3FA6D93928F2E2631CD05F491A171BA186207C69D506D2C341966FC94",
+    "bytes": 10109
+  },
+  {
+    "path": "Main7A2/AuditR77R66DoubleThreeTail.lean",
+    "sha256": "3320B48A172D1DA60945986C4474AAE509ECC72F397656D120FC4D0F65524018",
+    "bytes": 7040
+  },
+  {
+    "path": "Main7A2/AuditR77R66FourReceiversBound.lean",
+    "sha256": "03DC2DBCF4DC3C4660B8DA7BB40559B078826719C825609978A2638DFE3A69FA",
+    "bytes": 3226
+  },
+  {
+    "path": "Main7A2/AuditR78R66PaletteBoundary.lean",
+    "sha256": "6171FB729DA576E2078A2D4339B01DF65063D9E1FF9B2F38655C60CAB2C1EB77",
+    "bytes": 9379
+  },
+  {
+    "path": "Main7A2/AuditR78R66SharedSixTable.lean",
+    "sha256": "A9349B4296868F5812EA5958012B7BAD9E408CCF752D2417782CBA13D3CD2C97",
+    "bytes": 7398
+  },
+  {
+    "path": "Main7A2/AuditR78R66DoubleStarRestore.lean",
+    "sha256": "8187A343BB84D65CD56907FB5C046DD2EDF23F8F91CC0EAF75A456128F1C72F5",
+    "bytes": 7924
+  },
+  {
+    "path": "Main7A2/AuditR78R66DoubleStarExchange.lean",
+    "sha256": "D77E4B044BDA3005AF5C9E9F49A0A512839623DA7596FA54ECFE0E4AA5987AB4",
+    "bytes": 5565
+  },
+  {
+    "path": "Main7A2/AuditR78R66DoubleStarTransfer.lean",
+    "sha256": "78862AE49431EF94568675ABA2C998CDF0E7A51F7B959E760D0680DEF440D592",
+    "bytes": 9422
+  },
+  {
+    "path": "Main7A2/AuditR79R66OneSlotMoves.lean",
+    "sha256": "B16F23D41B94B8FA4E370B3CBAB085A01D52DBA7868CF3A629483C82317617F2",
+    "bytes": 6370
+  },
+  {
+    "path": "Main7A2/AuditR79R66VacancyRouting.lean",
+    "sha256": "51ECE97F6EBA6EC1F487F6C16FC063C6F1794BCCAA3A526E7EB2F3FAA5E36816",
+    "bytes": 8252
+  },
+  {
+    "path": "Main7A2/AuditR79R66RootPreparation.lean",
+    "sha256": "7DF4468D27B6EB83CAA7C92A24BB2AFAE55E69C11A99E935038093D7835C09BA",
+    "bytes": 4837
+  },
+  {
+    "path": "Main7A2/AuditR79R66TerminalRestore.lean",
+    "sha256": "BA5E6CA37B0354AC4F97F265BBE99FD57D8A404A754473BF15DAF8A2C8A690C0",
+    "bytes": 5765
+  },
+  {
+    "path": "Main7A2/AuditR79R66CommonTerminal.lean",
+    "sha256": "D5F6F077E7DB97F369418A0A84F7F9E3969D771AB2113F9530226E254100DDB9",
+    "bytes": 7560
+  },
+  {
+    "path": "Main7A2/AuditR79R66PrivateTerminal.lean",
+    "sha256": "3FB33725C0086610B5B5823CD628E1332D0CF3354DD4492F698EF7742008C42E",
+    "bytes": 6489
+  },
+  {
+    "path": "Main7A2/AuditR79R66PrivateRigid.lean",
+    "sha256": "090E176E4456C593190EBDC5693D9D932D29B14755F5BE2AD0612379F3E1A770",
+    "bytes": 4025
+  },
+  {
+    "path": "Main7A2/AuditR80R66PrivateZLock.lean",
+    "sha256": "07E8B34B74E2922EC613C67B7FBDE88E0872142B7ABF0A09EC331E74BF42EBFE",
+    "bytes": 5254
+  },
+  {
+    "path": "Main7A2/AuditR80R66ClearZ.lean",
+    "sha256": "16E728AF77C74F5ED24E9D9B85B06614E0C01E118FCE1F82B75080BAF4155214",
+    "bytes": 5425
+  },
+  {
+    "path": "Main7A2/AuditR80R66PrefixRestore.lean",
+    "sha256": "17BA060CC41ADF5E02D10B520EBF072C13A6F925B11808119B0D652A3AB03002",
+    "bytes": 5481
+  },
+  {
+    "path": "Main7A2/AuditR80R66PrefixPreparation.lean",
+    "sha256": "057547DAD26A08C1E77C8AE1CD526D46FC6620DB5C3C0619383F21C5959DCAC9",
+    "bytes": 5621
+  },
+  {
+    "path": "Main7A2/AuditR80R66PrefixCommonClosed.lean",
+    "sha256": "84C770B1AADB9FAE679BFED1D9CA8097AFF26F775BECC4D66EBEED468FA2D6D0",
+    "bytes": 3292
+  },
+  {
+    "path": "Main7A2/AuditR80R66PrefixPrivateN.lean",
+    "sha256": "553370E3FBF31A37640337D178BC6C3F97713A1EA7C3A78F71B746971C1E6ADF",
+    "bytes": 4960
+  },
+  {
+    "path": "Main7A2/AuditR80R66PrefixPrivateClosed.lean",
+    "sha256": "56AA28C304655A25F79877C36A5E4B02FBE5B65D86ED6647DE80362B452320AC",
+    "bytes": 7116
+  },
+  {
+    "path": "Main7A2/AuditR80R66JointClosed.lean",
+    "sha256": "9E222E903712C5D5C258689D92F6DACC4E956F16D534B28C26D1412B6CED47CE",
+    "bytes": 3122
+  },
+  {
+    "path": "Main7A2/AuditR80R66TripleSixExclusive.lean",
+    "sha256": "1F8F4A1396D122E2B589B93A5D75157A3B2AAE97843496143DC522F452226D37",
+    "bytes": 6318
+  },
+  {
+    "path": "Main7A2/AuditR80R66AppendixPClosed.lean",
+    "sha256": "58672F340C6C71046AD09306C9A4D70D8F232F023B862604F285A361A2C95983",
+    "bytes": 4056
+  },
+  {
+    "path": "Main7A2/AuditNearTightProjection.lean",
+    "sha256": "D7386505EAE140AE57F1B833C0069F1384BE4DCB7CBA6D1FA87F3A8A56A2643D",
+    "bytes": 8351
+  },
+  {
+    "path": "Main7A2/AuditR81R66NearTightVacancy.lean",
+    "sha256": "331391224FCD0F98B6FE8099EBCA638BD51E0372A6DFDEA6823981C19677D7CF",
+    "bytes": 9191
+  },
+  {
+    "path": "Main7A2/AuditR81R66NearTightIsolation.lean",
+    "sha256": "81F2E63C608D02B88F5DB197D2851A8C92CD7E64183181B89AFFFB01AC640C07",
+    "bytes": 8941
+  },
+  {
+    "path": "Main7A2/AuditR81R66AdjacentTailReduction.lean",
+    "sha256": "9BAB4DBD3B9BA7930047C17EB447DE33CF335094B33506B77EA997A0B94C7A38",
+    "bytes": 10445
+  },
+  {
+    "path": "Main7A2/AuditR81R66VacantSixOrbit.lean",
+    "sha256": "E60D64CE8AF9FBEE02331DBB340D38F0E49682A49A904637DC11BBEE4F0BAD87",
+    "bytes": 12629
+  },
+  {
+    "path": "Main7A2/AuditR81R66MultiSixStar.lean",
+    "sha256": "D37AA69861709566ABE144E7A1332FD94B944785CDD29BB7DA66D43B15305926",
+    "bytes": 10395
+  },
+  {
+    "path": "Main7A2/AuditR81R66AppendixQClosed.lean",
+    "sha256": "89507AEF29480C406969DDC404F84E1881B5AF1720D7EF74FB17E8AC2A0FCAF6",
+    "bytes": 7472
+  },
+  {
+    "path": "Main7A2/R51CPaperInterface.lean",
+    "sha256": "69BAA45B81EC83DE8581F87AFD889B8FA05096EACD19032E9AFBB33F5A50E7F5",
+    "bytes": 1807
+  },
+  {
+    "path": "Main7A2/R51CMarkedQuarticBudget.lean",
+    "sha256": "63136598EF42BB738AB69416A23083A6D143B3E42F7EA260C0E44A9F72F85457",
+    "bytes": 2980
+  },
+  {
+    "path": "Main7/FlowCut.lean",
+    "sha256": "6496CE538F3693E04728EDED159D98419202F1107739BB6059043F6B1DC830BF",
+    "bytes": 2990
+  },
+  {
+    "path": "Main7A2/SixPaymentGate.lean",
+    "sha256": "419E63AD4DC13651A4F8B2EDAF26ABBE445A44C8A975C84FD4E8C5AB39B115B3",
+    "bytes": 13100
+  },
+  {
+    "path": "Main7A2/R51CRoutedCharge.lean",
+    "sha256": "CE9FE12203DCA5C7189C3FAFDEABB42B65311842C3396110FB558DD346D24197",
+    "bytes": 3480
+  },
+  {
+    "path": "Main7A2/R51CRoutedKernel.lean",
+    "sha256": "82E817E949F8DDF26CA4DA3E453A17598DCC78A5390AE8272CD5D18C0C3CA166",
+    "bytes": 1668
+  },
+  {
+    "path": "Main7A2/AuditR82R66IntegerSupport.lean",
+    "sha256": "F0F80C31220E5D41AFAD1B97CD8DE00604294A4D91D45D857764CA4E15B129F8",
+    "bytes": 6881
+  },
+  {
+    "path": "Main7A2/AuditR82R66SupportStability.lean",
+    "sha256": "F98DF0C9AA1EC623B5AA76C49DCA94D4958C466C20C3CEEBBD41A02DD22311E8",
+    "bytes": 4242
+  },
+  {
+    "path": "Main7A2/AuditR82R66RetainedRows.lean",
+    "sha256": "D37B00FB35FF53032C850BA72F96860F4950C2284A1CEA3F20830413274ABE9A",
+    "bytes": 3137
+  },
+  {
+    "path": "Main7/FullStar.lean",
+    "sha256": "A56F939FC422AA4D2E6E06F9430BEBCC49C571701B3DFBE4420B44221F7B3419",
+    "bytes": 1994
+  },
+  {
+    "path": "Main7/ColourClassGlue.lean",
+    "sha256": "02EDBF2817C983BA47A8CC4E6842AEC0A950B9DEFCC6693E80AA150DF5EC73E0",
+    "bytes": 2528
+  },
+  {
+    "path": "Main7/ColourClass.lean",
+    "sha256": "58CC5054D379E4E4AD7C95E3EF2769F5425B53B774B145F297FF57731F644AD6",
+    "bytes": 1506
+  },
+  {
+    "path": "Main7/PaletteProjection.lean",
+    "sha256": "B63D6C769E86CC205103A6C9E2EC06D1C927539BD058A6473405E129A36D8469",
+    "bytes": 4840
+  },
+  {
+    "path": "Main7/CriticalProjection.lean",
+    "sha256": "7561366BC6FE8007F1B1BD18C6FFF55C7807BD0BB68C12BAE55BA22F2A99D34C",
+    "bytes": 5651
+  },
+  {
+    "path": "Main7/KernelSupport.lean",
+    "sha256": "91B7C10753051D499D118C7B23A9DA2FEA7DF350298BE6E0C166813B7FBD38B8",
+    "bytes": 8097
+  },
+  {
+    "path": "Main7/CriticalFlowDescent.lean",
+    "sha256": "67C8F5883E93BA9889EE5507C6FFF093D64B5C63E59F53ADF4C49E208A362B2B",
+    "bytes": 4284
+  },
+  {
+    "path": "Main7/StableJointBridge.lean",
+    "sha256": "B6BD80F08E2A54CBEF592285F45EF2D5592AF544C8846B2417C39FD5F9C30833",
+    "bytes": 19494
+  },
+  {
+    "path": "Main7/DeliveryBridgeD5.lean",
+    "sha256": "5896A9D23025B684987F5BCD4606829975A480766C451BD94B757877EBD580D7",
+    "bytes": 8911
+  },
+  {
+    "path": "Main7A2/AuditR83R66CriticalSupport.lean",
+    "sha256": "AA43F8C1D4546CEE1199EA5A623C84010DCC49DAD04F4098ECA66BF893CC9B9D",
+    "bytes": 6650
+  },
+  {
+    "path": "Main7A2/AuditR83R66PerfectRows.lean",
+    "sha256": "22C678BAA032AF0604DE0C3CB1A194BD9AE99B48D2B42DCE1177606C0425959B",
+    "bytes": 5002
+  },
+  {
+    "path": "Main7/InducedPhysicalSlots.lean",
+    "sha256": "8B492107DF7BF8ACAB0249E99DDBB003ADDC95E6BB802E72DFA5264969BE4CD6",
+    "bytes": 3127
+  },
+  {
+    "path": "Main7/DeliveryTuttePhysical.lean",
+    "sha256": "E3AD15A7C45818C899DB9E0FD10311BC986B0F4F0358F4AD38AEA99DE6D5DEA7",
+    "bytes": 10621
+  },
+  {
+    "path": "Main7/DeliveryTutteBarrier.lean",
+    "sha256": "4580B3A19FD3B18B68F0A0CEC45452E457BC444FEC04347E806D2696B4F01947",
+    "bytes": 8269
+  },
+  {
+    "path": "Main7/DeliveryTutteSeven.lean",
+    "sha256": "F21020D3BD3D002F299ADA053352C489FD95C74C7EE8D174AE3070E3DA27C520",
+    "bytes": 2993
+  },
+  {
+    "path": "Main7/DeliveryTutteCuts.lean",
+    "sha256": "EFAC60A267FBCEA5F95B9DA744381A77A24BC678A271157529F72931F0162BFE",
+    "bytes": 2638
+  },
+  {
+    "path": "Main7A2/R53CSmallEvenTutte.lean",
+    "sha256": "69FA312A16B095C0252E6615978AEF9FE1A90C9EA7A470F34B6368E56A9C85CC",
+    "bytes": 2944
+  },
+  {
+    "path": "Main7A2/R53CSmallEvenSingletons.lean",
+    "sha256": "F9E9AF8FB71ECF24A8D33FAC243338EE1DAD8A94232B6D54C8DCD2B238E777E9",
+    "bytes": 3700
+  },
+  {
+    "path": "Main7A2/R53CSmallEvenMatching.lean",
+    "sha256": "AC9E9BFA49A0BA3D4E63D23DADBC3D1267FE978384F3B282BA4BAA2C7146100D",
+    "bytes": 3816
+  },
+  {
+    "path": "Main7A2/R53CSmallEvenClosed.lean",
+    "sha256": "8296B00AF393C19C0BFACFD4779C809F0392D72DD90E1566B489E476D6B559FA",
+    "bytes": 959
+  },
+  {
+    "path": "Main7/HallTransfer.lean",
+    "sha256": "586988CB523F257758EEC9DAD92B86FEBD1170D99123754A8AEE932BFCDAF63A",
+    "bytes": 14604
+  },
+  {
+    "path": "Main7A2/R54CIndependentHall.lean",
+    "sha256": "B79A856DD472115B0064682924C11A4792BEFCBFE28EB068CBC11E2FC62A9AB9",
+    "bytes": 4179
+  },
+  {
+    "path": "Main7A2/R55CSaturatedPairPalette.lean",
+    "sha256": "7D41EFF39616FF75C0BB53AEC107564B011EC9ECB43638E46A1BCB673430AE97",
+    "bytes": 2839
+  },
+  {
+    "path": "Main7A2/R55CSaturatedFresh.lean",
+    "sha256": "3C6C20E13F777091D7411395BF3CEEF897D1E6E4A07F1ECD5457A508B36FDFFF",
+    "bytes": 4566
+  },
+  {
+    "path": "Main7A2/R55CK45Entry.lean",
+    "sha256": "C567B66826E90B04182505D2B10A30C8073F12D384AFCFFCC6BCB5C058DD33F5",
+    "bytes": 2920
+  },
+  {
+    "path": "Main7A2/R55CTwinRestore.lean",
+    "sha256": "5174A88654F8566B3A23E7C839D4ABFC1BD43E86EAC7502B2532B1A97D77D90B",
+    "bytes": 1565
+  },
+  {
+    "path": "Main7A2/R55COrientationCounts.lean",
+    "sha256": "A5B964A85652DFE12FEF7FFF12B208F7D12CD5DE663E4449051AEE921989D5A0",
+    "bytes": 3545
+  },
+  {
+    "path": "Main7A2/R55COrientationClosed.lean",
+    "sha256": "E16F69B7DBCE9367095817C6CDB05E8B5507DF0C74E21C65582CF56F433262A7",
+    "bytes": 5349
+  },
+  {
+    "path": "Main7A2/R55CFrequencyRestore.lean",
+    "sha256": "B0DC0BACD895C8D9B1974E661897D4CD23127514348720803E8B6163F3672E39",
+    "bytes": 2209
+  },
+  {
+    "path": "Main7A2/R56CTripleFrequencyRepair.lean",
+    "sha256": "B95552B07413207DF7B7E8A9B031198E39B208AB2FC137BAF85BC67E7CE0BE51",
+    "bytes": 4825
+  },
+  {
+    "path": "Main7A2/R56CFullRowCounts.lean",
+    "sha256": "6C7C1559A4DDEEE4AE5EB2D479990A5DAA8DFD97FF73BD7858E384A67CABD024",
+    "bytes": 4354
+  },
+  {
+    "path": "Main7A2/R56CSaturatedTwinClosed.lean",
+    "sha256": "090DEC73680DFC0019422A667A4C7DAA777AEB39E9A44E6782B5C4F47024FE2D",
+    "bytes": 6484
+  },
+  {
+    "path": "Main7A2/R56CIndependentHallClosed.lean",
+    "sha256": "B9FAEDEEC5A8F7402FAE678483F5799D5C026E187EF0522C31CDE7CC7D09AB19",
+    "bytes": 1510
+  },
+  {
+    "path": "Main7A2/AuditR83R66MinFiveTerminals.lean",
+    "sha256": "56F062AFF658EE193D6DBB4F84347A91B1F6171007C488AB6504131F760D3D53",
+    "bytes": 3404
+  },
+  {
+    "path": "Main7A2/AuditR84R66BoundarySlides.lean",
+    "sha256": "0F4C320AB0C6B349C3647A9E6A8E60ED081D2A9567AE705BB61004197D46F54A",
+    "bytes": 7552
+  },
+  {
+    "path": "Main7A2/AuditR84R66BoundaryRouting.lean",
+    "sha256": "E047A87D8818F32F826EECA46853AF1C495C744189BCD84DCAFB3323FE6603CA",
+    "bytes": 4158
+  },
+  {
+    "path": "Main7A2/AuditR84R66MiddleColour.lean",
+    "sha256": "09585D6B332043A6F73361923AE35F80B4C92905055A9D7B96321F169E99AFB3",
+    "bytes": 5568
+  },
+  {
+    "path": "Main7A2/AuditR84R66ThreeEdgeBoundary.lean",
+    "sha256": "5E691834FE988FBD027B0E09A9113D557B506933A4D386AEB865D1EDA9823939",
+    "bytes": 7344
+  },
+  {
+    "path": "Main7A2/AuditR84R66SharedSixGeometry.lean",
+    "sha256": "35DA4BDB6C33E851D35275E3FA5E87FCB19794AC2748F88F3AB219E37CE48EE0",
+    "bytes": 5323
+  },
+  {
+    "path": "Main7A2/AuditR84R66PaletteBoundaryClosed.lean",
+    "sha256": "67BACE6A74D0D00BCD166918AA235DD76EDEC59372E01F822F5C8BCEB7893142",
+    "bytes": 8115
+  },
+  {
+    "path": "Main7A2/AuditR85R66SharedSixJointBound.lean",
+    "sha256": "92896DBC7C71C1E5C264ED603D7699616477C233BA53A145CCB91692C42571D4",
+    "bytes": 4678
+  },
+  {
+    "path": "Main7A2/AuditR85R66GoodKernel.lean",
+    "sha256": "BD2A72B49BCD4F7D1EBC97FCC9EDB1C383C0384687F35C53F75D940510FE555D",
+    "bytes": 4327
+  },
+  {
+    "path": "Main7A2/AuditR85R66SharedSixFirstBound.lean",
+    "sha256": "B26A2E6847EFD00CB2D05AF23D0643D939C568D2C54CE9F87B521BB3D45B1834",
+    "bytes": 3855
+  },
+  {
+    "path": "Main7A2/AuditR86NearSixFacts.lean",
+    "sha256": "8F9C7D666FB5268A0D9744F3597F37010FA919ADB11E7BC82DB5E874D5F6F051",
+    "bytes": 5455
+  },
+  {
+    "path": "Main7A2/AuditR86NearSixCommonLow.lean",
+    "sha256": "8A270A80BE7A4F3BDE477469D65A834D258ADA60207B6FE8E1DBA18AC7B06651",
+    "bytes": 3932
+  },
+  {
+    "path": "Main7A2/AuditR86NearSixProtected.lean",
+    "sha256": "72CCD4549765C5622F08DCD00A0814B4E7078BEDB3A94C427B2F0891081128EC",
+    "bytes": 6699
+  },
+  {
+    "path": "Main7A2/AuditR86NearSixNoncommonPair.lean",
+    "sha256": "1A1859AE72A06CBF26FDCD41141AD76C65F5EEAFF367DC1B92BE88036BC193D3",
+    "bytes": 2490
+  },
+  {
+    "path": "Main7A2/AuditR86NearSixArmNormalize.lean",
+    "sha256": "877F63F0FACB60C80045683B77D800212CDB94129AC7F37F1A5284986979368A",
+    "bytes": 6306
+  },
+  {
+    "path": "Main7A2/AuditR86NearSixCaseOne.lean",
+    "sha256": "48406003CB6D62FDD047634414E34F96B7C1C03D56A1F52EB1EA4BA4803087BD",
+    "bytes": 6280
+  },
+  {
+    "path": "Main7A2/AuditR86NearSixPivotProjection.lean",
+    "sha256": "8886B1E5DED2DAD9EBFE545A14E15BC3E6A698ED289AF932CFA121C915BB96A3",
+    "bytes": 2943
+  },
+  {
+    "path": "Main7A2/AuditR87NearSixPivotPreparation.lean",
+    "sha256": "9D1AA8A83CC717DEFD13B7B5C7E0A2F2085D05A557A80D0068C233DDC51A2764",
+    "bytes": 4902
+  },
+  {
+    "path": "Main7A2/AuditR87NearSixTwoArmPreparation.lean",
+    "sha256": "481D38367288388AADAB7D4DC17BF6482791654AFA16B324F23BFF1C9BCEFE7C",
+    "bytes": 5507
+  },
+  {
+    "path": "Main7A2/AuditR87NearSixCaseTwoOne.lean",
+    "sha256": "055C40D3FF21AA00D3E21A5F55B627B1D436EE5F17BEEADEA47A934115B082AA",
+    "bytes": 8082
+  },
+  {
+    "path": "Main7A2/AuditR87NearSixCaseTwoPreparation.lean",
+    "sha256": "813E131C5453E199560EA9C7927ED21000207AC2AD632B9AB57B40E8819109E7",
+    "bytes": 6665
+  },
+  {
+    "path": "Main7A2/AuditR87NearSixCaseTwoTwo.lean",
+    "sha256": "008B5861541B6BAD108D41AE588F2301E0894C71823606F82AD2862AC56477A0",
+    "bytes": 3215
+  },
+  {
+    "path": "Main7A2/AuditR87NearSixClosed.lean",
+    "sha256": "1AFC1CE4534C21008C4E98BDC66678AD635349965D3815E1BA2E830330520F66",
+    "bytes": 5225
+  },
+  {
+    "path": "Main7A2/AuditR99NearSixAnyCore.lean",
+    "sha256": "342191C229D69C65A0D7D47DB4A852F983E4FC5EF38452794D3C70412F964D27",
+    "bytes": 31500
+  },
+  {
+    "path": "Main7A2/AuditR99NearSixAnyPivot.lean",
+    "sha256": "64343E582A37DEDC9CCAC84BC89C46CAE515D0A817F5BC9C59D8E64FB71A1DE0",
+    "bytes": 17832
+  },
+  {
+    "path": "Main7A2/AuditR99NearSixAnyClosed.lean",
+    "sha256": "8275B368FBF407CCC98288BFD76D127C9748202F858B1EF45D3D98BEAA6EF3BF",
+    "bytes": 15065
+  },
+  {
+    "path": "Main7A2/AuditR88TwoProjectionPhysical.lean",
+    "sha256": "37B2BA198888516307B10F5269BD1A05A149A9C0B8CA59CC54B1E71D28ABDFAE",
+    "bytes": 5883
+  },
+  {
+    "path": "Main7A2/AuditR99StrongProjection.lean",
+    "sha256": "7E2E193BD2528D0556AD84F770ADD450216A50E0F11190D92A47AE662C006EBD",
+    "bytes": 8503
+  },
+  {
+    "path": "Main7A2/AuditR88TwoProjectionCapacity.lean",
+    "sha256": "1168B18F567F41E3D9990AD8013B64E8DE6E4620EA8847E01CFAB15BF5D8A010",
+    "bytes": 5709
+  },
+  {
+    "path": "Main7A2/AuditR88TwoProjectionLoss.lean",
+    "sha256": "8BF0BF158B584402E8CCFCD818BB250252E15A40105B95B4A610757DB66DAD1B",
+    "bytes": 6152
+  },
+  {
+    "path": "Main7A2/AuditR89CoveredPairSwap.lean",
+    "sha256": "6B546A6F9C7434F1DDA12FD9E0554B4E4659D7916331DA5BE937A869055FEB30",
+    "bytes": 7077
+  },
+  {
+    "path": "Main7A2/AuditR89SpareCovered.lean",
+    "sha256": "BF91457DC64E17C7CD7789B7706A83E2DE61F385FD99C71DD6C201A9F89E2AFB",
+    "bytes": 3568
+  },
+  {
+    "path": "Main7A2/AuditR89ClearCrossOwners.lean",
+    "sha256": "6BF1738CA2E56527E1CBBC713734BB2B5A345C7618C24C8186650B3EFE23D07C",
+    "bytes": 6880
+  },
+  {
+    "path": "Main7A2/AuditR89JointLossPresent.lean",
+    "sha256": "0032390BAD18A9B62E28CED26CCBBBD9A7788121131E4B57A6A77343EED2DE28",
+    "bytes": 6452
+  },
+  {
+    "path": "Main7A2/AuditR89OrdinaryJointLoss.lean",
+    "sha256": "64AF8B204D1A5877B0165BFF8A6EF4A16B66D09278574D50B91CF98301271ADC",
+    "bytes": 7315
+  },
+  {
+    "path": "Main7A2/AuditR89OrdinarySlack.lean",
+    "sha256": "9E0D6A0C5BB3E1C83ACAFCD54485D5DF3983870971B65CB3E938710567A1C55E",
+    "bytes": 2331
+  },
+  {
+    "path": "Main7A2/AuditR90MarkedRows.lean",
+    "sha256": "6299577C76FA821F00EC520B2C150CEA7DF2D8B11A371F8B28560BE4CD7F2960",
+    "bytes": 5938
+  },
+  {
+    "path": "Main7A2/AuditR90MarkedPureCapacity.lean",
+    "sha256": "96F28B53CB4DDDF59BA73696687370B890261AF42DF449B44703B3BE91967467",
+    "bytes": 6482
+  },
+  {
+    "path": "Main7A2/AuditR90MarkedSlack.lean",
+    "sha256": "BE21626099BDC8CA1A250FE4D69BACC1EE830D28425CA661717E6A3B45C85A5B",
+    "bytes": 6019
+  },
+  {
+    "path": "Main7A2/AuditR90MarkedCredit.lean",
+    "sha256": "E87C90229810240EC4405487B377E94C5DD72CF2D03E728B06A280F77C842F1A",
+    "bytes": 7770
+  },
+  {
+    "path": "Main7A2/AuditR90MarkedSlot.lean",
+    "sha256": "D378F28F8A8741540B8E989D1CE33ECDC8015DBFCE8C680883F3B25D4D20FA37",
+    "bytes": 4475
+  },
+  {
+    "path": "Main7A2/AuditR91MarkedThreeResidual.lean",
+    "sha256": "78AFAA6DB83ADED5D21617D8E61C3B3C02279929B02C4D4835BA50C48115111F",
+    "bytes": 4908
+  },
+  {
+    "path": "Main7A2/AuditR92MarkedSingleLow.lean",
+    "sha256": "AEC9C8F94DAD2EFC1D4244AF0045BDDBF012DB956EAAF0CF5AE58767C8D51D94",
+    "bytes": 6799
+  },
+  {
+    "path": "Main7A2/AuditR93SharedMarkBudget.lean",
+    "sha256": "CD13B0BE511DD1C44B38E1D5B62F111E663F4322C27FCCF1F67C362E72E1351D",
+    "bytes": 5855
+  },
+  {
+    "path": "Main7A2/AuditR93SharedMarkActual.lean",
+    "sha256": "452279377124B87C52C1E958603DF1FAF8D1B48C21B52F03A1A85B1C9A869494",
+    "bytes": 4008
+  },
+  {
+    "path": "Main7A2/R57CIndependentPayment.lean",
+    "sha256": "49EF0A34A41222BC36C580A761CE31396FD5AF1419750630C99D9C13A5707157",
+    "bytes": 6037
+  },
+  {
+    "path": "Main7A2/R57CMinFiveIncidence.lean",
+    "sha256": "403F88B2DCEE25FABBA2E5C0A27D025C07E3724EC95358C02524731918B31599",
+    "bytes": 6085
+  },
+  {
+    "path": "Main7A2/R57CMinFiveJoint.lean",
+    "sha256": "5C26A0656FA2D3D6B97369A02AE310F6A4D2FC721111D1E5221AAF2CE34F032A",
+    "bytes": 4078
+  },
+  {
+    "path": "Main7A2/R58CTripleSixPalette.lean",
+    "sha256": "3A7EAA8FFBE3A4E1AFA7E84350889E9322978AECBFC9C37E40A35184CDE90BAE",
+    "bytes": 6525
+  },
+  {
+    "path": "Main7A2/R58CTripleSixRows.lean",
+    "sha256": "688F33744EAD46D7F287BE8AA4165444AC6C76282A8615BE98D6069B57B46EA2",
+    "bytes": 6565
+  },
+  {
+    "path": "Main7A2/R58CTripleSixUnion.lean",
+    "sha256": "142118829B1B5D1054EFCECFFCE63A54FB720A48797AA668E46A92C386476D9C",
+    "bytes": 5503
+  },
+  {
+    "path": "Main7A2/R58CTripleSixIndependentClosed.lean",
+    "sha256": "C54706993440A9B3A3623A6E032B9A757F391FEC2FAA2DC9DD3199A446CECAEF",
+    "bytes": 7631
+  },
+  {
+    "path": "Main7A2/R58CIndependentLoadClosed.lean",
+    "sha256": "342BA720A396100223F715A21BC156034F9EFD617E724BD29F6757592D662FCC",
+    "bytes": 2820
+  },
+  {
+    "path": "Main7A2/R59CIndependentDichotomy.lean",
+    "sha256": "5FAE9DE6221E80497A6449DC31DBCE6BB6A6AE0557128D2D48B7962FFACF5FB1",
+    "bytes": 9948
+  },
+  {
+    "path": "Main7A2/R59CSixOwnerSaturation.lean",
+    "sha256": "F6BAE56075D3C9D9281352174516532284FF884FF7E74C86937077F42AAFEA32",
+    "bytes": 5376
+  },
+  {
+    "path": "Main7A2/R60CSaturatedOwnerSplit.lean",
+    "sha256": "A64CF17DA2305E8D3BFAA533287FAFACF49F050F96A924BF6E0F4DF63CB3528F",
+    "bytes": 5791
+  },
+  {
+    "path": "Main7A2/R60CSixTwoClosed.lean",
+    "sha256": "01ECAFF6C0662ED0EB3883DEC9877EB2222AAA98419761B46AC669174E56F6D0",
+    "bytes": 6693
+  },
+  {
+    "path": "Main7A2/R60CIndependentEvenClosed.lean",
+    "sha256": "71A3332A20C015C48CC40445CE322420287A443F8EDE89BAA797244450485528",
+    "bytes": 4820
+  },
+  {
+    "path": "Main7A2/R61CSixOneExactSupports.lean",
+    "sha256": "A5DB906418872FA49501FF1B878D49510D52B81951784A507FFF12AEE01CADBC",
+    "bytes": 7008
+  },
+  {
+    "path": "Main7A2/R61CPrivateOrientation.lean",
+    "sha256": "F57B8540A9297A7E0CC0FB017B3D56BE0CA18489B0A8F54F9F4260867CAC4D61",
+    "bytes": 4373
+  },
+  {
+    "path": "Main7A2/R61CPrivateRestore.lean",
+    "sha256": "5F3C0AAE372E61347F4D2E43E1618043501497D4A2B522ADF15CBA5A20B519E9",
+    "bytes": 3572
+  },
+  {
+    "path": "Main7A2/R62CPhysicalFrequencyRepair.lean",
+    "sha256": "3D998E3B0195BF1A3B4E42572058E354FCFA7ACD1E56343C49BACEF982A48743",
+    "bytes": 4958
+  },
+  {
+    "path": "Main7A2/R62CPhysicalPrivateCount.lean",
+    "sha256": "79E51EA6314F52557509BB9B03380A80235C7D05CFF036945D6D482ECF900C9C",
+    "bytes": 4182
+  },
+  {
+    "path": "Main7A2/R62CPrivateTripleTerminal.lean",
+    "sha256": "51F2C157B2210AB3FBF71E82F343113F190920FEE4D3B354FAEA081B47982687",
+    "bytes": 3344
+  },
+  {
+    "path": "Main7A2/R62CSpecificSaturatedPair.lean",
+    "sha256": "174A49D88EC5CD65A50170F08DF4F8C1CC428A2CA3B7DAE6819DB25D55842B0E",
+    "bytes": 1371
+  },
+  {
+    "path": "Main7A2/R62CPrivateFullRows.lean",
+    "sha256": "23CBDD33ABB7E9FE1E0A704CE8FDE4951C04DAB7790E03B5A1E83C811D3A43BB",
+    "bytes": 3148
+  },
+  {
+    "path": "Main7A2/R62CSaturatedPrivatePair.lean",
+    "sha256": "D4F990C004C932AFF41A7A3F5A0D8C9DEC43ECD12D2537F9C0DC4B4460F718EC",
+    "bytes": 10991
+  },
+  {
+    "path": "Main7A2/R62CIndependentDichotomyClosed.lean",
+    "sha256": "BF9AB408EC12BD9983C0ED11118F888287BE42D66B68FDE401DF9178E6A23500",
+    "bytes": 5752
+  },
+  {
+    "path": "Main7A2/R63CGeneralTripleSix.lean",
+    "sha256": "BB5CAB033AE03471DEA5541FCF7B2E6568AEFCDCA7FA214DFDB501780912AB04",
+    "bytes": 3828
+  },
+  {
+    "path": "Main7A2/R63CAdjacentGoodGate.lean",
+    "sha256": "8938AAD0A180C463502141398D47AD189D3E4E62DBE03C3768534E18C160C134",
+    "bytes": 5490
+  },
+  {
+    "path": "Main7A2/R63CPairedChargeBudget.lean",
+    "sha256": "7A21EA642969A5B49E3D2555024616AEFA0E98F5A5FC13B3BB1A3BD4A526EA5B",
+    "bytes": 5665
+  },
+  {
+    "path": "Main7A2/R63CMinFiveLoad.lean",
+    "sha256": "E72207AE159C9AB8B9EC87A6AC7BFE2A2BCF347CF30B3527584E0C4979F41517",
+    "bytes": 4438
+  },
+  {
+    "path": "Main7A2/R64CPairedIncidence.lean",
+    "sha256": "3445F692558B4DDBAF21420A797EEF2A8DCA572A0603B3A107703AC502B72FAF",
+    "bytes": 4689
+  },
+  {
+    "path": "Main7A2/R64CAdjacentNumeric.lean",
+    "sha256": "41EEB115A2F7116FAC84A9199765A35A105410FB4CC10325AA9AED756D8CE926",
+    "bytes": 7185
+  },
+  {
+    "path": "Main7A2/R64CFourPairedClosed.lean",
+    "sha256": "554AEDA3AF0CE58AAF586FE8499215AB70053B9152FA2F37F63817DB845DCAFB",
+    "bytes": 5349
+  },
+  {
+    "path": "Main7A2/R65CFiveOwnerEquality.lean",
+    "sha256": "F43AC7943171835FC0E7C8AD0B82B2C43C04C25F942B6F83614EA1C9FFFF0462",
+    "bytes": 4416
+  },
+  {
+    "path": "Main7A2/R65CExactOwnerSignatures.lean",
+    "sha256": "10ACD12600A07744B42105D3006A15EA06E59E78BDA40953459C791CD2D23D60",
+    "bytes": 4969
+  },
+  {
+    "path": "Main7A2/R65CSupportPool.lean",
+    "sha256": "F6D3171E77A9354DE7E57F35EF394DBD6B926EC5851A63840EAB80A67F6BC224",
+    "bytes": 5509
+  },
+  {
+    "path": "Main7A2/R65CAllLongResidue.lean",
+    "sha256": "C32BF704DFBD0BC333FB323127B67872BD8F5194A494C6BE64674ED9B913B20A",
+    "bytes": 5025
+  },
+  {
+    "path": "Main7A2/R65CMinFiveEvenGate.lean",
+    "sha256": "FFFE06701F52639A2314CEFA848BA32F776285BEFB9EF5478B95F559A232422E",
+    "bytes": 4162
+  },
+  {
+    "path": "Main7A2/R66CLastSixProfile.lean",
+    "sha256": "BA87A7920286264B726BD6B71C5B8916FD445ABFE3EA8896F3F60A8AB2B72EC9",
+    "bytes": 5739
+  },
+  {
+    "path": "Main7A2/R66CMinFiveDichotomyClosed.lean",
+    "sha256": "E2616A6BA6AD111DFA6109A120862CE9D3EC77B37F6D60668525E5F956F68FCD",
+    "bytes": 7530
+  },
+  {
+    "path": "Main7A2/R67COddPartition.lean",
+    "sha256": "E2E095677C710CEDBE27680216ABC13C56C6DABE3E673511B350F6FEB7DFDE1E",
+    "bytes": 8569
+  },
+  {
+    "path": "Main7A2/R67COddFactorCritical.lean",
+    "sha256": "B578B38E39A671942B62FE7BBBBF9210F18038440A76441FF6D5893C35E2D5ED",
+    "bytes": 3831
+  },
+  {
+    "path": "Main7A2/R68CNearSevenFacts.lean",
+    "sha256": "2764DEB5D237515F14B799E1B2C3F8D2AF21A71656F6A8A7A72319F40FD75998",
+    "bytes": 5723
+  },
+  {
+    "path": "Main7A2/R68CNearSevenCommonLow.lean",
+    "sha256": "0DA3FDD6FAAE7AA5BA2A27288751891C8F70C022824B58E797147FE120D7EC8B",
+    "bytes": 3936
+  },
+  {
+    "path": "Main7A2/R68CNearSevenProtected.lean",
+    "sha256": "8A3ECBB1749F4DF73BDB298C5C96EAB49A40BB3B206C2DF97A5D453631617BBE",
+    "bytes": 6705
+  },
+  {
+    "path": "Main7A2/R68CNearSevenNoncommonPair.lean",
+    "sha256": "7A8F802ABF009915091C1176DCA6C6AAEFCDA2B1D1145661669433162C810F00",
+    "bytes": 2496
+  },
+  {
+    "path": "Main7A2/R68CNearSevenArmNormalize.lean",
+    "sha256": "519D6DC0E24002F4BE1FEC9D4FDCAC98FABDF434CA9090386BB5047BA739C021",
+    "bytes": 6316
+  },
+  {
+    "path": "Main7A2/R68CNearSevenCaseOne.lean",
+    "sha256": "BD99EA55467DE30F4135471BC93E4447DA9F571B041C8E1450A6534D6A114028",
+    "bytes": 6294
+  },
+  {
+    "path": "Main7A2/R68CNearSevenPivotPreparation.lean",
+    "sha256": "BB8CE63D38C598504F0AB4470CDE78584806FB12F645E137A1313755986FB825",
+    "bytes": 4946
+  },
+  {
+    "path": "Main7A2/R68CNearSevenTwoArmPreparation.lean",
+    "sha256": "98D43A9F71C12AD7BEFFADFE95341ED030AB202CB10337A2BFC9AD4C259A96AA",
+    "bytes": 5513
+  },
+  {
+    "path": "Main7A2/R68CNearSevenCaseTwoOne.lean",
+    "sha256": "008FA069959ECAED24E0DB6BBB87959906866BBE27754F95910FD10891715C21",
+    "bytes": 8088
+  },
+  {
+    "path": "Main7A2/R68CNearSevenCaseTwoPreparation.lean",
+    "sha256": "FBCC49CC50F5AF33CF413CE6AE58DB42A3DD3E135A3275B0D57B1580CFE69F02",
+    "bytes": 6671
+  },
+  {
+    "path": "Main7A2/R68CNearSevenCaseTwoTwo.lean",
+    "sha256": "BD20AB1A4E9681A8DD83B32E959EF23F72372B901411037D0FE9AFD69520957B",
+    "bytes": 3248
+  },
+  {
+    "path": "Main7A2/R68CNearSevenClosed.lean",
+    "sha256": "EFD924DF6E2F28F32FB5F015F1F13FFCBDD2B8FD025DA99EF0F2402BA28FC91C",
+    "bytes": 5739
+  },
+  {
+    "path": "Main7A2/AuditR94QuarticSaturation.lean",
+    "sha256": "A8385E5A06A902BCDF966261FD1253E528019F319EC5B9D9E72B0FBCE3F310B6",
+    "bytes": 5169
+  },
+  {
+    "path": "Main7A2/AuditR94QuarticTripleProfile.lean",
+    "sha256": "BB9D0A3199193B0C3B4E6ABAEC41287CBC1AA494C1012D8282FCE6D72E5A8823",
+    "bytes": 5252
+  },
+  {
+    "path": "Main7A2/AuditR94TripleOwnerEquality.lean",
+    "sha256": "94A5D85DAA62B13CE31F199CEF4B01FF0B940DA538FA74F1E4C1E147E280C063",
+    "bytes": 5113
+  },
+  {
+    "path": "Main7A2/AuditR95TripleBudget.lean",
+    "sha256": "3E2EFF772D88EF31065EE40AC9973566843899758C35C7E39225854AABCDFE80",
+    "bytes": 5043
+  },
+  {
+    "path": "Main7A2/AuditR95TripleMarks.lean",
+    "sha256": "4809A40FCD98893D3540E58FDFA5833B32F04FE2174CFDD2DD739402289844ED",
+    "bytes": 5869
+  },
+  {
+    "path": "Main7A2/AuditR95TripleClosed.lean",
+    "sha256": "C278D81D2C9E399508656186D130227CE17163F01CB584F7E60FE2D04B2E70A6",
+    "bytes": 3929
+  },
+  {
+    "path": "Main7A2/AuditR96FiveMargins.lean",
+    "sha256": "5555683B1FA8BFA296AE47B51642D2654B1C83BB4377BE9498F088FE99E79CC9",
+    "bytes": 3522
+  },
+  {
+    "path": "Main7A2/AuditR96TripleMarkGeometry.lean",
+    "sha256": "BD56FB29DCCA9225573C625A81EE5DFF19E3C213F1126E47974F720CE38D9359",
+    "bytes": 4983
+  },
+  {
+    "path": "Main7A2/AuditR96TripleMarkCounting.lean",
+    "sha256": "FA4E5F63B73C5A0F59B1D97DB017A18460D24386D0F0BB24C1150A3F8DE9F06A",
+    "bytes": 6264
+  },
+  {
+    "path": "Main7A2/AuditR96TripleMarkClosed.lean",
+    "sha256": "25E0149D44B2F084C43DC6B3A63372D1099910A790E9A1C1F58458B4772E6B26",
+    "bytes": 4578
+  },
+  {
+    "path": "Main7A2/AuditR97QuarticSupportExact.lean",
+    "sha256": "C7AE108C21E7044CB4D23173805B7A7742D9B17AC33FCE14929B6C31DF286D45",
+    "bytes": 6963
+  },
+  {
+    "path": "Main7A2/AuditR97OrdinaryExactBudget.lean",
+    "sha256": "20AB7BCF72B09F8CAEE3F944459D10189D968014D2B33B2585A813921989E978",
+    "bytes": 6809
+  },
+  {
+    "path": "Main7A2/AuditR97QuarticIncidence.lean",
+    "sha256": "B7CDC1FC1370A89045C88F1BA2D84685E88792815D080E8A4B56AFCD57A3783A",
+    "bytes": 7283
+  },
+  {
+    "path": "Main7A2/AuditR97DoubleQuarticBound.lean",
+    "sha256": "C3C7445F8B8CB8CDC8812BE190733288E5B86FE8CFE8BFDA383BD3CA23285F57",
+    "bytes": 4058
+  },
+  {
+    "path": "Main7A2/AuditR98HalfSigmaProfile.lean",
+    "sha256": "433F5B6C4A7BFC99868E30ACBBB3ADC981F4F5B944B55962FBC9880C727EA15B",
+    "bytes": 5477
+  },
+  {
+    "path": "Main7A2/AuditR98HalfSigmaBudget.lean",
+    "sha256": "013DE2D9C584EBAE1D106F9866E6FDE5BA08D148CD167976461F9E2E202B4370",
+    "bytes": 5982
+  },
+  {
+    "path": "Main7A2/AuditR98HalfSigmaMarks.lean",
+    "sha256": "87D275142140FBF5B8B3363E975DAD3201938552F509C0B4E7BA17DB4CF5CE9C",
+    "bytes": 4728
+  },
+  {
+    "path": "Main7A2/AuditR99TripleStrongClosed.lean",
+    "sha256": "E19C34ADB0717ADEEF5232C43ADB394A545FE6D7B68A2AE0FCD4D7B6D2A03DFA",
+    "bytes": 6543
+  },
+  {
+    "path": "Main7A2/AuditR99HalfSigmaClosed.lean",
+    "sha256": "DF64D9124BDFE111DE8989E4A3B79B72A8C28E0C857657CC34C156F01DA20A98",
+    "bytes": 4551
+  },
+  {
+    "path": "Main7A2/AuditR99SigmaReceiverClosed.lean",
+    "sha256": "8A37AB62373C7059DE6BAB817DBF0BBD581623D3C469874AB0EB49285280B9B1",
+    "bytes": 3258
+  },
+  {
+    "path": "Main7A2/AuditR100FourStrongBudget.lean",
+    "sha256": "4100E1F954B185990A456A97393B9FFC6B2C561AD732E99235F46E6693AA5402",
+    "bytes": 7200
+  },
+  {
+    "path": "Main7A2/AuditR100FourStrongVacancies.lean",
+    "sha256": "5B4FD0C0D65D1A4E2930070D610738EC1AB3D670E31E56CC5071F7F1D2BB8F10",
+    "bytes": 9228
+  },
+  {
+    "path": "Main7A2/AuditR100FourStrongDistinct.lean",
+    "sha256": "492F33757EFB86D38E8E38A9DF8A0BE32359D320991CFB6D26122C5A5F932FAA",
+    "bytes": 5934
+  },
+  {
+    "path": "Main7A2/R68CMinFiveUnconditional.lean",
+    "sha256": "E33B32DA993875208E0E60E7C02BEA9CE32F6D06EFEADCA9DA757C185F9BE563",
+    "bytes": 2217
+  },
+  {
+    "path": "Main7A2/AuditR100OrdinaryFiveMatching.lean",
+    "sha256": "724B7FF7ED857E43565D2A2ECB26F911DD9A40B11145A15E5E267437B3E637ED",
+    "bytes": 5131
+  },
+  {
+    "path": "Main7A2/AuditR100OrdinaryFourStrong.lean",
+    "sha256": "6C236384E6DC72022F15BD6CFBD182DAA9778AE0E5BBC5DDE6676D3F6F89CCCD",
+    "bytes": 9323
+  },
+  {
+    "path": "Main7A2/AuditR101TwoStrongCommonBudget.lean",
+    "sha256": "CF0E2AB233270041A7293811525FDDA0605E2821E53C8774F76DB470E91AA9C1",
+    "bytes": 6929
+  },
+  {
+    "path": "Main7A2/AuditR101TwoStrongCommonLock.lean",
+    "sha256": "076EF2E3DDCB2BE46AAB92AF26D3C37BCDA3A437C214D0CCBF93A3A3156D07F4",
+    "bytes": 7582
+  },
+  {
+    "path": "Main7A2/AuditR101TwoStrongCommonForm.lean",
+    "sha256": "0C9751F466CB5CF0D155B2AF2A56E2D7B130F9100D619CC34F436F418F23CF88",
+    "bytes": 7562
+  },
+  {
+    "path": "Main7A2/AuditR102ResidualBudget.lean",
+    "sha256": "2B84197DCDD02F4A6E9DCCF8D4974EED3829F77FFA252F6B8EFA9036927CCE13",
+    "bytes": 6254
+  },
+  {
+    "path": "Main7A2/AuditR102ResidualFirstCase.lean",
+    "sha256": "76A584972A71ECF27A4A8D6CB92F0F600C0AC760F0DC1B0610D06F1BC27A7BE0",
+    "bytes": 11443
+  },
+  {
+    "path": "Main7A2/AuditR102ResidualSecondLock.lean",
+    "sha256": "FDD72EC849FEBD06AFA5CDA13631D926518F02FDF0435E1EF8CF033D6B0A2545",
+    "bytes": 4365
+  },
+  {
+    "path": "Main7A2/AuditR102ResidualPivot.lean",
+    "sha256": "D4C5FBD26C1F21908F7A723449974032DDF483E060C860CF05188BA06829E760",
+    "bytes": 8667
+  },
+  {
+    "path": "Main7A2/AuditR102ResidualOutsideArm.lean",
+    "sha256": "0946CE701023A5B00C75BD5229A36C8FB0F531B6DC0E786EBD4AA72AE297A385",
+    "bytes": 10871
+  },
+  {
+    "path": "Main7A2/AuditR102TwoStrongUnconditional.lean",
+    "sha256": "7EE6A23E74B2882F5E2621C3D863AF9ECACFE82A30A2963B9A5BB229E46AA9F6",
+    "bytes": 3836
+  },
+  {
+    "path": "Main7A2/AuditR103StrongPartition.lean",
+    "sha256": "738CC29AA2B68768FCB7B12D82141ED249F98973C38976064EA9C1752C60BB84",
+    "bytes": 8297
+  },
+  {
+    "path": "Main7A2/AuditR103WeakPaletteBoundary.lean",
+    "sha256": "8D71F084382DEA60325F0DA76D36B7D7A4B31983ACFE256397D3527711418443",
+    "bytes": 29168
+  },
+  {
+    "path": "Main7A2/AuditR103StrongRootLock.lean",
+    "sha256": "6F87BCBC5D0DA52693AD14C60DB3E8681B5B56AFC80F073C1C26A94BCAD94CF7",
+    "bytes": 8624
+  },
+  {
+    "path": "Main7A2/AuditR103StrongGeometry.lean",
+    "sha256": "56DDA87193EC0E678358673D7052D95CF461EF666D7EC305D66F9F3D15AA002A",
+    "bytes": 6914
+  },
+  {
+    "path": "Main7A2/AuditR104StrongLocalBudget.lean",
+    "sha256": "603DC00D44CDA1CEBC49573BDB479A157F45C2CB75399EC2F4A9114DF4CD5CBA",
+    "bytes": 7232
+  },
+  {
+    "path": "Main7A2/AuditR104StrongSixCapacity.lean",
+    "sha256": "FC319B6F8C54E3BAF9B1B83C34C0AD89B716B9A9205BCAE78195496163C6344A",
+    "bytes": 12445
+  },
+  {
+    "path": "Main7A2/AuditR104StrongEquality.lean",
+    "sha256": "E1F85FC15D85108B5950FFA81A54FFA22DC391C0B28ACFDC97C627D47DAE6180",
+    "bytes": 10773
+  },
+  {
+    "path": "Main7A2/AuditR104StrongTerminal.lean",
+    "sha256": "21AB8D15C03EC4CA8E3E704EA7DDB7741D3C72747B780432C4A8624331333D47",
+    "bytes": 4850
+  },
+  {
+    "path": "Main7A2/AuditR105StrongSixTerminal.lean",
+    "sha256": "87B24A349B708BD7C55F7085E9A7C99512D9B91FEB17DA9A4E770D43AB638E30",
+    "bytes": 10744
+  },
+  {
+    "path": "Main7A2/AuditR105StrongGeometryFinish.lean",
+    "sha256": "3F2EF49F778EC6C1167993B1B94813B54B0955CE99CD83F34A091536091EDCD7",
+    "bytes": 9540
+  },
+  {
+    "path": "Main7A2/AuditR106ClosedOwnerLocal.lean",
+    "sha256": "4F57FF648091BDBC384F46AA42EA5467386A1CEC27E542F3E39B70951C595E64",
+    "bytes": 6118
+  },
+  {
+    "path": "Main7A2/AuditR106ClosedSingleton.lean",
+    "sha256": "154F9D9C6FEE4DDE690FEF42B26CD3B9A2F54263C029AC555B4A25423976D32D",
+    "bytes": 8981
+  },
+  {
+    "path": "Main7A2/AuditR106ClosedBlockProfiles.lean",
+    "sha256": "71DF9AA798832AA3C6961CE7A78B4229225506EB38ABAB8FF0C4618395283A9E",
+    "bytes": 6229
+  },
+  {
+    "path": "Main7A2/AuditR107ClosedThreeBlock.lean",
+    "sha256": "CB4A1257885B6DDA83682A2B281685783BBBBEC666EC8E6D9065BFB038E9C983",
+    "bytes": 7971
+  },
+  {
+    "path": "Main7A2/AuditR107ClosedTwoBlock.lean",
+    "sha256": "2A73400925D4A5B88C7F8DCF7D6D38BA63B332919C336AB084D2744B1B1B3EC2",
+    "bytes": 4978
+  },
+  {
+    "path": "Main7A2/AuditR108ClosedThreeReduction.lean",
+    "sha256": "2F455114341CB91CC9F0AC6C2F7641DA8B19FA081B142B08A41947EB9F43F408",
+    "bytes": 7921
+  },
+  {
+    "path": "Main7A2/AuditR109ProtectedRootRouting.lean",
+    "sha256": "340E7915CD29AF3DFEE5F047A0124D01360840CB5B26AE9D0F0F37724C0CCF54",
+    "bytes": 6049
+  },
+  {
+    "path": "Main7A2/AuditR109ProtectedToken.lean",
+    "sha256": "B3B9A2825C659FADA941494A17688ADDD8F4981160149516E011258CE1C04DFE",
+    "bytes": 6854
+  },
+  {
+    "path": "Main7A2/AuditR109ThreeArcExit.lean",
+    "sha256": "72FD422244A20CEEE6EBF319C5E9B4B7DDCC2DEE510E04F0D69508C251D838DE",
+    "bytes": 2553
+  },
+  {
+    "path": "Main7A2/AuditR109ThreeCommonPrepared.lean",
+    "sha256": "19D9B25DB35BD6C647BD98D27D60B6A89C9AD4D55F92C0D0F04C4D765C246962",
+    "bytes": 5346
+  },
+  {
+    "path": "Main7A2/AuditR110LocalPermutations.lean",
+    "sha256": "860FDC0EB85207FCCFF34E7959F3DF91C690F2F2773336472D7D9DCB3EEF80DA",
+    "bytes": 5723
+  },
+  {
+    "path": "Main7A2/AuditR110ReadyReversal.lean",
+    "sha256": "9E55D733833E7BD7227477080DC0BEB592DF7E959CF782C0DF278129DE761A44",
+    "bytes": 8266
+  },
+  {
+    "path": "Main7A2/AuditR110ThreeHigh.lean",
+    "sha256": "6BD7BE3CA0727CE7164395F0A9F844441576947F7BF350021036D4700D4B20FD",
+    "bytes": 3874
+  },
+  {
+    "path": "Main7A2/AuditR110ClosedBlockCommon.lean",
+    "sha256": "B2097724C06CDCE6D23BEA020E8034BF477E4D06EEC9689537B9DC88FA9F61D8",
+    "bytes": 3625
+  },
+  {
+    "path": "Main7A2/AuditR111PrivateRows.lean",
+    "sha256": "28E67DFF66C7C576AA259915A71D19650BEA7969BFB2AFE43F97F95F478B1508",
+    "bytes": 5625
+  },
+  {
+    "path": "Main7A2/AuditR114SplitTerminalRows.lean",
+    "sha256": "8E8F41CA36CB4C8366C310E8C10BA3DE06683437D016D7B84CA035B20EBA569F",
+    "bytes": 5633
+  },
+  {
+    "path": "Main7A2/AuditR111PrivateIndexed.lean",
+    "sha256": "B2949EFFEAC12E256852886368CE2475D2F635A1C4005476527CD797BCD6BF3C",
+    "bytes": 3470
+  },
+  {
+    "path": "Main7A2/AuditR111PrivatePrefixes.lean",
+    "sha256": "813AE745804A07AA561F7B508569628FE2BEE42F9D6B66E6CA2A422BE5DE7ACE",
+    "bytes": 6251
+  },
+  {
+    "path": "Main7A2/AuditR112TwoPrefixCombinatorics.lean",
+    "sha256": "F48A68D40656B811545CB1C3C11CAB258C1F268E62EDC9392A92B0F96876F7E1",
+    "bytes": 3276
+  },
+  {
+    "path": "Main7A2/AuditR112GenericReady.lean",
+    "sha256": "85C2064EE23BFA207D7FDB4FAB266188C7697A20C4FED904AD7F379C1937FEB5",
+    "bytes": 7954
+  },
+  {
+    "path": "Main7A2/AuditR112NoExitTwo.lean",
+    "sha256": "02590A6ACDD31A4BFF5EA92CEBF68BAB20AEED24463985648093710B97D03C4E",
+    "bytes": 4484
+  },
+  {
+    "path": "Main7A2/AuditR112ActualPrivatePrefix.lean",
+    "sha256": "1D2CCC77BA317E098B817F65B79A34D712A3EA2E57EDC6D41A51F195DCC0DD84",
+    "bytes": 5354
+  },
+  {
+    "path": "Main7A2/AuditR113GlobalRouting.lean",
+    "sha256": "824AB298D5801EBDBD08FDE84F7666AFCDDCA73853A92DE829F1AF5F2A6492BA",
+    "bytes": 6257
+  },
+  {
+    "path": "Main7A2/AuditR113PrivateTerminal.lean",
+    "sha256": "66C272804C21F786EF8D86C9E168467796F720C6E6C41E98F4FEA3038A8081F5",
+    "bytes": 5572
+  },
+  {
+    "path": "Main7A2/AuditR113PrivateTerminalC.lean",
+    "sha256": "0E1737EADAD09590824EADAAF067544D28F8CEDCD0794E3A63758E41F075876B",
+    "bytes": 2618
+  },
+  {
+    "path": "Main7A2/AuditR114DoublePalette.lean",
+    "sha256": "DB3D970B35BCE9C943C539E372A285205EA2AF5DB8A7A11EDDEEA03674AC3E96",
+    "bytes": 4220
+  },
+  {
+    "path": "Main7A2/AuditR114DoubleTerminal.lean",
+    "sha256": "1E62E2284CC024D6A6B64B8322FF7BD68952A0133880AEC085F4F390597E70ED",
+    "bytes": 6049
+  },
+  {
+    "path": "Main7A2/AuditR114DoubleSwapEndpoints.lean",
+    "sha256": "8C1B9934FB8F57109694F6D0460FEC8B83F9346798426BB1909711A63AF57F4B",
+    "bytes": 6814
+  },
+  {
+    "path": "Main7A2/AuditR114DetachedSwap.lean",
+    "sha256": "28C3A675F3384F0D4339CD5D054BEC1FD25DF73B0CAC05322AF8FD2B644226B4",
+    "bytes": 5698
+  },
+  {
+    "path": "Main7A2/AuditR114DetachedPatterns.lean",
+    "sha256": "6AF4D83E1C208050DC921564115250030C443837F090D0167BF363DF5ABE40E3",
+    "bytes": 1714
+  },
+  {
+    "path": "Main7A2/AuditR115SplitIndexed.lean",
+    "sha256": "FFF98A6F3435B23CF746DF3A8F37704098FB39058E05245540FC80CF302B79DB",
+    "bytes": 3615
+  },
+  {
+    "path": "Main7A2/AuditR115DetachedPrefix.lean",
+    "sha256": "B176558A85FE7C5EB18C78CAEA8CBA4F83F38D2DA97FD355F42F8E4AD24718BC",
+    "bytes": 7502
+  },
+  {
+    "path": "Main7A2/AuditR115PatternRestoration.lean",
+    "sha256": "5551F01ACB88E8C33BBC585198FC8ECE29FB4D74494906837120F0994D003F69",
+    "bytes": 6913
+  },
+  {
+    "path": "Main7A2/AuditR115DetachedFinish.lean",
+    "sha256": "93159729B6BFF22BFDBBB52A7DF9C0D74ED2C4B70F0721B09367A79C841B6BFC",
+    "bytes": 5508
+  },
+  {
+    "path": "Main7A2/AuditR115DoubleClosed.lean",
+    "sha256": "97D0CCB7BE3219739953B4CF9A0FEA2E59E75F349C8FB3E6BA29BA1387A36A34",
+    "bytes": 2392
+  },
+  {
+    "path": "Main7A2/AuditR116OnePalette.lean",
+    "sha256": "3B32B320B1F46C0271D1BBECA2E9F38116A34660213FA1B982457AE673D117DC",
+    "bytes": 5058
+  },
+  {
+    "path": "Main7A2/CollabDoubleTriangleLocks.lean",
+    "sha256": "7B1BAC7DA32D9456567CA7944B2BCA315B200A0CC9EDF683F848BE5F4AFD3E42",
+    "bytes": 5221
+  },
+  {
+    "path": "Main7A2/CollabDoubleTriangleNormal.lean",
+    "sha256": "D6A7693224EBE592D1860D9824A43DAB9D3B1D4E94D397745C45D3AD10502024",
+    "bytes": 4090
+  },
+  {
+    "path": "Main7A2/CollabDoubleTriangleTwoVacancies.lean",
+    "sha256": "326B6195A3988DBC1A1EAED3FE24B59825950434D4BA8227DF8E6607CF40B884",
+    "bytes": 4654
+  },
+  {
+    "path": "Main7A2/Lean1R143DoubleTriangleSquare.lean",
+    "sha256": "E993AAA0A775B2E03A5789F26E4DC07E8CAB62E5E87D9802B7BAFD9BA6A18ED8",
+    "bytes": 5964
+  },
+  {
+    "path": "Main7A2/Lean1R143DoubleTriangleTerminal.lean",
+    "sha256": "5B89CBEFEC6A1B58BDCF789C02C2C84C8A022280F986D34CE41D6AE2EE84D932",
+    "bytes": 8650
+  },
+  {
+    "path": "Main7A2/Lean1R143CoverageRedistribution.lean",
+    "sha256": "266F8BE96DF6BE17B13D35256751ADF0FD15B2A73C939D76D9053B2979E1F290",
+    "bytes": 13382
+  },
+  {
+    "path": "Main7A2/Lean1R143CoverageFour.lean",
+    "sha256": "E8322151D3A2835661E272F8F677E7FEF1AC01008D278FE7369B96B5F81BAD2A",
+    "bytes": 7286
+  },
+  {
+    "path": "Main7A2/Lean1R143CoverageSingleton.lean",
+    "sha256": "65D6EDC7C56EAB10A76394AAD78E06B9AC503BB918F94DCBD87A6AE37C074B81",
+    "bytes": 8515
+  },
+  {
+    "path": "Main7A2/Lean1R143CoverageTwo.lean",
+    "sha256": "2950D4B7361E603011E4978BBF814886CC944A460E0378F3BB4299CAF514915B",
+    "bytes": 11157
+  },
+  {
+    "path": "Main7A2/Lean1R143CoverageThree.lean",
+    "sha256": "AC79E19163AD00CD14868F627816C35FA530107C6EA8F762DF0BF07B62667071",
+    "bytes": 11163
+  },
+  {
+    "path": "Main7A2/Lean1R143SharedSixContract.lean",
+    "sha256": "CEF19E892D2DDB2142E557C78657255ED6895BC2353FF23AB0423487CC4175B1",
+    "bytes": 1958
+  },
+  {
+    "path": "Main7A2/CollabPrivateNStem.lean",
+    "sha256": "1E843D623540F3180DE36241F3A5C84A16CFAC92C18EC469D67F325239F5402F",
+    "bytes": 3460
+  },
+  {
+    "path": "Main7A2/CollabPrivateFanLock.lean",
+    "sha256": "6CA2AD5DBAF17BE4DFE2FCA45C1A8BE21A8DE29F578A3CEEAF80CB7B98D7902C",
+    "bytes": 4618
+  },
+  {
+    "path": "Main7A2/CollabPrivateZeroFanRows.lean",
+    "sha256": "36F556A79C059CFF924D006DD386BCEEF1B35BEE98E0D077AB0DF143392B6802",
+    "bytes": 4281
+  },
+  {
+    "path": "Main7A2/CollabPrivateZeroFanFinish.lean",
+    "sha256": "DF9FBABE3EFE7B1E1BA1012E120F3B097D48D3D224C3F114E161C8136ECC7F50",
+    "bytes": 6320
+  },
+  {
+    "path": "Main7A2/CollabPrivateCommonLock.lean",
+    "sha256": "8FFD441F12A4E85EF4CCACEEECAAE3CF62F9FE3804682BB3623D8BD437C93885",
+    "bytes": 4978
+  },
+  {
+    "path": "Main7A2/CollabPrivatePositiveNClosed.lean",
+    "sha256": "20B42D5E68D5DE04129E5293A1DD09F1A6AFAD4AC07DDB1BD1E18F5B5B0B246B",
+    "bytes": 8566
+  },
+  {
+    "path": "Main7A2/CollabPrivatePositiveClosed.lean",
+    "sha256": "C6C4CAA8A463DD9FAAFC5DE1C4250DFD79BB9E68608AF15C7C9E048251929451",
+    "bytes": 9450
+  },
+  {
+    "path": "Main7A2/CollabPrivatePositiveTable.lean",
+    "sha256": "A9ADD76469432BB179532282468D970845C6C6051BAD33CF057BC709068AC93C",
+    "bytes": 4317
+  },
+  {
+    "path": "Main7A2/CollabClosedBlockPrivateEntry.lean",
+    "sha256": "D1310DA35EF7E8BA1D766BDF3546629D746AAC846A334D7EE2A397A7BE6CF591",
+    "bytes": 5278
+  },
+  {
+    "path": "Main7A2/CollabClosedBlockPrivateClosed.lean",
+    "sha256": "BD7A7E349E48A469D9051E0A01D181C33746E05F85B7BD3EA1E87111958C98BA",
+    "bytes": 3950
+  },
+  {
+    "path": "Main7A2/Lean0R143DoubleSixPairBridge.lean",
+    "sha256": "532C9BC0CD5E88A38E32F0A8F4CB0B8EACE3251062EAFEEC7D841F8119439CD1",
+    "bytes": 2194
+  },
+  {
+    "path": "Main7A2/Lean1R143CoverageComplete.lean",
+    "sha256": "DE6FEC51C049859293CE0DC33C54A6656748700CBDADEF1D4DBE77387B810D32",
+    "bytes": 2595
+  },
+  {
+    "path": "Main7A2/Lean1R143IndependentQ1Short.lean",
+    "sha256": "ED6C73446948707A84C0B8C292CBF00DA2D7085A1E6AE6AFA2A73056A211C1E1",
+    "bytes": 9083
+  },
+  {
+    "path": "Main7A2/Lean1R143ThreeOwnerArithmetic.lean",
+    "sha256": "C518C18986E31462A9ED5718858B2DB88B9AEE655D8BCE3A7CC83530B63A07FE",
+    "bytes": 4719
+  },
+  {
+    "path": "Main7A2/Lean1R143ThreeOwnerIncidence.lean",
+    "sha256": "BEF6471B23B444DBC3257E4F701DBC1BB7CF65FEA018202356CE4151092786FF",
+    "bytes": 4189
+  },
+  {
+    "path": "Main7A2/Lean1R143ThreeOwnerStrongTerminal.lean",
+    "sha256": "BE0CC3C87C60A01F37ADF41DBCB6116C5D90BB665778DA20C27F504999EB5710",
+    "bytes": 1895
+  },
+  {
+    "path": "Main7A2/Lean1R143ThreeOwnerBudgetComplete.lean",
+    "sha256": "87AA80B5313B545CFDEFA7CCD99C530D1F90CAB8620D1898AF3694BBF326F0A7",
+    "bytes": 6453
+  },
+  {
+    "path": "Main7A2/Lean1R143ThreeOwnerFiniteSets.lean",
+    "sha256": "C11876B690F09FDA42529C11D8619DB51ED34BDAA2EA61DA2C3627B79CF34A50",
+    "bytes": 5137
+  },
+  {
+    "path": "Main7A2/Lean1R143IndependentQ0Rows.lean",
+    "sha256": "A5220E6091DA36839C5B9040962F344BD923F6396A73AED81FFE88245D0F468A",
+    "bytes": 7020
+  },
+  {
+    "path": "Main7A2/Lean1R143ThreeOwnerLabels.lean",
+    "sha256": "42C42BA74E0D023618A364FC97BE5A1CADCE544D30FFEC388E7CC92BA7FBE2D3",
+    "bytes": 2221
+  },
+  {
+    "path": "Main7A2/Lean1R143IndependentQ0PhysicalSets.lean",
+    "sha256": "12A7A5A580477A45D5478A9F7E4570F823A40355C196DBE4869B96CB5ABEA96A",
+    "bytes": 6906
+  },
+  {
+    "path": "Main7A2/Lean1R143FourOwnerZeroSlackShort.lean",
+    "sha256": "431238A2563EEDCE82AD1D776D6B9614E1E70A7F16E4171711841B2A81C828CC",
+    "bytes": 7430
+  },
+  {
+    "path": "Main7A2/R69CMatchingShore.lean",
+    "sha256": "1084FA62D684EA8A36A83627CE60E1990368F0E584542D2AD44A657ECEAE2483",
+    "bytes": 5220
+  },
+  {
+    "path": "Main7A2/R69CSmallShoreCapacity.lean",
+    "sha256": "FDD4147A2876F6788CEC9FF4EC5FA6FEF09BEDCC307F23C690BAD75FC0632E07",
+    "bytes": 8470
+  },
+  {
+    "path": "Main7A2/R69COneFullShore.lean",
+    "sha256": "E56BC0EFF0C59A8A73A353F232792E3B2BFE94AA14FB2774166D8E1EFABAC67D",
+    "bytes": 7391
+  },
+  {
+    "path": "Main7A2/R69CSmallKernelSpanning.lean",
+    "sha256": "AE7A89550EE38A569C5DE564FF8E9C7D4DA6E410CCCE15E2A722F233FC32A26C",
+    "bytes": 4615
+  },
+  {
+    "path": "Main7A2/R70CSevenShoreOne.lean",
+    "sha256": "53EEB20923A90339D12D599A84D61288CFD7538981B58D633DE24AD2F9CA4E01",
+    "bytes": 9229
+  },
+  {
+    "path": "Main7A2/R70CSevenShoreMultiple.lean",
+    "sha256": "13AC505EA840BC4E0311395295362D7DB7B5C62E8F8C9DEB5C4C87DE4CB886C5",
+    "bytes": 7192
+  },
+  {
+    "path": "Main7A2/R70CMinFiveEvenTerminal.lean",
+    "sha256": "4942B063CF6CB405C501ABD43A8FCD3DC0674C97C5AE30EA4D8C2C3704F447E0",
+    "bytes": 5289
+  },
+  {
+    "path": "Main7A2/CollabMinFiveLargeOrder.lean",
+    "sha256": "D3657C85D044E7A04A59D45D0669D8CBFBBF9DC88F11547F514F34ED19E71431",
+    "bytes": 1717
+  },
+  {
+    "path": "Main7A2/CollabSmallKernelCut.lean",
+    "sha256": "C4A437A03141EBDCDE2DE0304738C9674DEDE758696BC59EDD86ED1D72917210",
+    "bytes": 2019
+  },
+  {
+    "path": "Main7A2/CollabSmallKernelNoFull.lean",
+    "sha256": "1770FFB573A7708AED6441E1DF80854DC085D09A31A1501C7D0CF548F2E029CB",
+    "bytes": 2528
+  },
+  {
+    "path": "Main7A2/CollabMatchingRows.lean",
+    "sha256": "5B0C4801083151790A39426F34C7D9F1DDD73784879797C7920D2A3C3831913B",
+    "bytes": 2737
+  },
+  {
+    "path": "Main7A2/CollabActualKernelCut.lean",
+    "sha256": "90A8B0771B75A640EDF38DBA23455D4F36BC33ACFCEDD8C77CBC6057100EE5A9",
+    "bytes": 6099
+  },
+  {
+    "path": "Main7A2/CollabCutRows.lean",
+    "sha256": "753F378372F8AB8651E90EA8A86D38F02A6D3BD51400C6FF65FEB80337F67E09",
+    "bytes": 3438
+  },
+  {
+    "path": "Main7A2/CollabCutSingleFull.lean",
+    "sha256": "CDE3BD9544727C7964B0BD793E78A6E150E00DA29DBDDF74E179962349F8002A",
+    "bytes": 2459
+  },
+  {
+    "path": "Main7A2/CollabSmallShoreClosed.lean",
+    "sha256": "549BB73744298E83C35EA61FF53273F697A87F8FBC0B6CC690314F50BDA56834",
+    "bytes": 4643
+  },
+  {
+    "path": "Main7A2/CollabSevenShoreThree.lean",
+    "sha256": "09E6FB8C2D24303928ED89C020B34D10B366702D243271E76F6C98999A5C0625",
+    "bytes": 4478
+  },
+  {
+    "path": "Main7A2/CollabReserveLift.lean",
+    "sha256": "047BFAE2C20B67F8B00B55A358BDEF468262B7A51CBFBD737D035FF547118FAD",
+    "bytes": 4082
+  },
+  {
+    "path": "Main7A2/CollabOddHost.lean",
+    "sha256": "6EE37DCEA3E1F1C6605F0461EEB9E9F52D19AB1FB67A61D5DAEBBD8B077CBE7C",
+    "bytes": 1657
+  },
+  {
+    "path": "Main7A2/CollabReserveAugment.lean",
+    "sha256": "ED27FDE84E1612312DAA4C64729A3DFD362B694EC4D508338C9886D4D3E0FF7D",
+    "bytes": 3379
+  },
+  {
+    "path": "Main7A2/CollabReserveActual.lean",
+    "sha256": "05E6FB0A226B9FB52A5B0FFAD33276FEF0DE4D5236FBCAD843A8299697F7B477",
+    "bytes": 2168
+  },
+  {
+    "path": "Main7A2/R71CReservedTerminal.lean",
+    "sha256": "A5F7715AFFE379CEEF66632547D88C12FC4CCD11F3EA556448E1D51B3BA19CBA",
+    "bytes": 5174
+  },
+  {
+    "path": "Main7A2/R71CReserveSixUnique.lean",
+    "sha256": "453879B043B5CEF00E8517749CFCDF2B52A8A5D10A248054A281020EE8DD936C",
+    "bytes": 5473
+  },
+  {
+    "path": "Main7A2/R71CChooseHighNeighbour.lean",
+    "sha256": "F2CF82761B52B8D3E88688990E7A82402A0F767B015FD4F5EC86A3FC37CA79BD",
+    "bytes": 5467
+  },
+  {
+    "path": "Main7A2/R72CNineColourTable.lean",
+    "sha256": "EF277188C2ABCF89944B648B7E0725CB14E273F067C91B626D84F33A5A040C78",
+    "bytes": 2360
+  },
+  {
+    "path": "Main7A2/R72CHighBasic.lean",
+    "sha256": "221208CB6D5410CCCAF0D889072C1A70A06D4E0320614538B21E91BADBC6A695",
+    "bytes": 4581
+  },
+  {
+    "path": "Main7A2/R72CTwoFiveHigh.lean",
+    "sha256": "388F4AADB6998341CC3FA413CAAD86AA24BFF217246DB04E5F4B67F895530E43",
+    "bytes": 6874
+  },
+  {
+    "path": "Main7A2/R73CFourFiveHigh.lean",
+    "sha256": "666B8CA14AF37B3516E70F30EF3E7F22698A0B14162AC76C9994C2EF0229E089",
+    "bytes": 7729
+  },
+  {
+    "path": "Main7A2/R73CFiveFiveOdd.lean",
+    "sha256": "4D646DBD18A6EF59509A0E68DBAA7D00960351D7AB8A9FE7B451F9DB115F1E80",
+    "bytes": 5926
+  },
+  {
+    "path": "Main7A2/R73COddHighClosed.lean",
+    "sha256": "7C9B0EDAB3BA87EC126EF1C8F4499A4A4591A9CC4F481D4E96FE8B410E547DCE",
+    "bytes": 8711
+  },
+  {
+    "path": "Main7A2/CollabNearTutte.lean",
+    "sha256": "35F1CAD96AC98110FEA23FA07EECF106C20FA57D3D3A264D3684A59FAAB4143D",
+    "bytes": 3431
+  },
+  {
+    "path": "Main7A2/CollabDoubleDeleteNear.lean",
+    "sha256": "E92387A971B04A5EF345D231AB7A9B3FA26B4E90F7DE2B11ED0E589B2C0B810C",
+    "bytes": 3646
+  },
+  {
+    "path": "Main7A2/R74CReservePhysical.lean",
+    "sha256": "A1DDD6C0B0BCF984CB0BEA127D3CCD0034EEC276C2EB3DED87703C972B8063F5",
+    "bytes": 3444
+  },
+  {
+    "path": "Main7A2/R74CReserveMiddle.lean",
+    "sha256": "310DB8A7F53F412483B594F95750DAB0851C9C098DD1BBF5C99EEECEA1E3D0AF",
+    "bytes": 8467
+  },
+  {
+    "path": "Main7A2/R75CReserveZero.lean",
+    "sha256": "08468CBF787D2697338E92F1D54D00517A83E36FF80C5B8880AE9684DC3F7974",
+    "bytes": 7927
+  },
+  {
+    "path": "Main7A2/R74CReserveSixShore.lean",
+    "sha256": "2BAFB53EB9008D5A1E32559A56CB6308EC52A1070D1945BFD4C1C0545112CCF1",
+    "bytes": 6538
+  },
+  {
+    "path": "Main7A2/CollabAugmentTutte.lean",
+    "sha256": "8A1B8B27694906E98F4CF9FE537A7A767D71DDECD404E05E182506E5C6F4C8AA",
+    "bytes": 4827
+  },
+  {
+    "path": "Main7A2/R75CReservePhysicalClosed.lean",
+    "sha256": "72B0955617EE2640D407392DEC64E41F88D506327935AE3DDC99B867072985FE",
+    "bytes": 3529
+  },
+  {
+    "path": "Main7A2/R76CReserveProject.lean",
+    "sha256": "DAFA7AFD450643EFE5DD0F936B9B59D6EF53BB0882CB69F781308C89AB8BFA93",
+    "bytes": 6515
+  },
+  {
+    "path": "Main7A2/CollabAugmentParity.lean",
+    "sha256": "F16B557CAAC539571860F92029014684A510508D1801791DBA36EE318790991C",
+    "bytes": 3650
+  },
+  {
+    "path": "Main7A2/R76CMinFiveTerminal.lean",
+    "sha256": "5E649EC77B46696BAD5575E6072AECDE5E9F108BF93DC701835A247E7B9277A3",
+    "bytes": 3865
+  },
+  {
+    "path": "Main7A2/R77CDensityGateway.lean",
+    "sha256": "027DF809E239EA09CDB26F3838A7B48B5EDEFC12F85AC4548C38B3D3F45D6BCB",
+    "bytes": 3218
+  },
+  {
+    "path": "Main7A2/CollabDensityInterface.lean",
+    "sha256": "9921169E58F61E8CB8970587F527BB717EC2FF47C84EB67A3BB3697084B120A3",
+    "bytes": 1904
+  },
+  {
+    "path": "Main7A2/R78CBoundedDensity.lean",
+    "sha256": "815B725EB4B43E4BD02A4835531F36215052DEEA5547AFC64057EAAA1439DBA2",
+    "bytes": 4268
+  },
+  {
+    "path": "Main7A2/R78CMainGateway.lean",
+    "sha256": "8EB1FABCBA98BFBABA89D7CC010B32C598AFC7940C5CAEE498BDA63C12ECB981",
+    "bytes": 6265
+  },
+  {
+    "path": "Main7A2/R79CSixDensityLocal.lean",
+    "sha256": "9094C5BBC4C9BF9CC0708CE6D890F81E28914E8EB0516755E61BAABD045FC02C",
+    "bytes": 6094
+  },
+  {
+    "path": "Main7A2/R79CSixDensityResidual.lean",
+    "sha256": "462212ACD5C658507C6BB9793DD3ED96089152E0520F483441314B7A62A49660",
+    "bytes": 5992
+  },
+  {
+    "path": "Main7A2/R80CSixTightPrivacy.lean",
+    "sha256": "7026BA95E239C8A21B35410A89BCA8096DC6CCB4438FB72B7C5C586504A914C7",
+    "bytes": 7320
+  },
+  {
+    "path": "Main7A2/R80CThreeTwoSaturation.lean",
+    "sha256": "391A3B56CFEF4AA6F6BC9CD691D9FFAF12754A950F6DD8DEC270B6B727C98DE0",
+    "bytes": 4725
+  },
+  {
+    "path": "Main7A2/R81CThirteenTable.lean",
+    "sha256": "121752FEB2BE647DC96D7CD06C9EF8A021C106CB45169703E59C8A7F40BCB68A",
+    "bytes": 5034
+  },
+  {
+    "path": "Main7A2/R81CThreeTwoClosed.lean",
+    "sha256": "6194B5B7C1F3070443C9FE4F0487445FA801C0F0853DC86A9E31C7245D251487",
+    "bytes": 6591
+  },
+  {
+    "path": "Main7A2/R81CTwoTwoResidual.lean",
+    "sha256": "77684CCA701D5641E00C3D7DCFBC953B39F273C675BD17C02466B7694599AD8C",
+    "bytes": 5142
+  },
+  {
+    "path": "Main7A2/R82CQuarticTwoPrivate.lean",
+    "sha256": "3C8DF918FCDD2F625AE34AF0BBDD4DB7DE0D26F4715C515CD6297489CEFF967E",
+    "bytes": 5086
+  },
+  {
+    "path": "Main7A2/R82CQuarticShared.lean",
+    "sha256": "E6A221180E29E4577CF3FD5B5CF1B36311C9A221B8AB2DC31AA96A4F770EB39C",
+    "bytes": 2577
+  },
+  {
+    "path": "Main7A2/R83CTwoTwoEight.lean",
+    "sha256": "CA33F5A10B4B9E87918496C08AD93AFFF392AF3768EABD85D741D0C9C3234BA1",
+    "bytes": 7671
+  },
+  {
+    "path": "Main7A2/R83CEightFullTables.lean",
+    "sha256": "54B55EE80EEE88194C3D3C357A4076C0AD06F0D0FA4F80298D0FCFD56F29354B",
+    "bytes": 5110
+  },
+  {
+    "path": "Main7A2/R84CEightResidualRows.lean",
+    "sha256": "70B4AE1EAA69FF9E6B468DC227F0B439ABE4E4B475BABF45F1ED80F7A3CD2581",
+    "bytes": 6305
+  },
+  {
+    "path": "Main7A2/R84CMatrixClassification.lean",
+    "sha256": "E35FBC59A3F2BCEFCD1935A5D0D77A66C9288F9F75B73A8F437606B5727A256D",
+    "bytes": 3751
+  },
+  {
+    "path": "Main7A2/R84CEightLabelling.lean",
+    "sha256": "5FFC1B5084BD1D3C3A1950C4A1A81903281887FF042A2AADB59EF682D28F51CC",
+    "bytes": 9764
+  },
+  {
+    "path": "Main7A2/R84CIndexedRows.lean",
+    "sha256": "F4B1FA72A23A4793330591DD31C7BE64F56A2D5AE1D588F8FE01A6F440B16142",
+    "bytes": 3975
+  },
+  {
+    "path": "Main7A2/R84CEightTwoFives.lean",
+    "sha256": "196026E2C42D408673E4828D853575670C324BD52B6F306434733B964260A2F8",
+    "bytes": 3255
+  },
+  {
+    "path": "Main7A2/R84CEightFourFives.lean",
+    "sha256": "948EF2579D6E20A8E568EC02C7F1DEC1D2052E163E91B7D5188506F135EB0A9D",
+    "bytes": 2573
+  },
+  {
+    "path": "Main7A2/R84CEightFullClosed.lean",
+    "sha256": "DF85FE4D12BBDDF78A4095F63E541422E720F5A770F34B5A5728C1AAC148DD8D",
+    "bytes": 4100
+  },
+  {
+    "path": "Main7A2/R84CTwoTwoUniqueCubic.lean",
+    "sha256": "2D921EDBA830E85DAFDBD36438E7DC7CEB7B0F1B51EA01AE64BE873D4DB89268",
+    "bytes": 848
+  },
+  {
+    "path": "Main7A2/R85CCubicRows.lean",
+    "sha256": "553AFA2C3BDCD14F46BBA979B3351BFC8141B79CF1F0A3AFB0CA48156EB25737",
+    "bytes": 5172
+  },
+  {
+    "path": "Main7A2/R85CCubicSaturation.lean",
+    "sha256": "06EFDC602E71B0C3C53D733661F5AC78D960C02DD6356E50E56B28374F5AC1DA",
+    "bytes": 4989
+  },
+  {
+    "path": "Main7A2/R85CCubicFourteen.lean",
+    "sha256": "4FA4BCC364623817C0F89766094EFE8086ED944BCA0572F62C732483711A0E2E",
+    "bytes": 9010
+  },
+  {
+    "path": "Main7A2/R85CCubicCore.lean",
+    "sha256": "56D64C9AB8381B18D66780920941DADCFF276C6E6727BBBBEA572EC933ABF0E5",
+    "bytes": 7062
+  },
+  {
+    "path": "Main7A2/R85CCubicTable.lean",
+    "sha256": "C3429DD68B900B17387DFC2B0E0616382E86C3773EFECC4F38269CDFED75CC6B",
+    "bytes": 5725
+  },
+  {
+    "path": "Main7A2/R85CCubicLabelling.lean",
+    "sha256": "E5AEE14238C02C2FB664B41220577601324B8E8B030881293D618FB86481D52B",
+    "bytes": 8911
+  },
+  {
+    "path": "Main7A2/R85CTwoTwoClosed.lean",
+    "sha256": "03C3B93E434658143FBD9C88CADB73049C4CD9928BBD8F5B43C169E9D6B4D8CF",
+    "bytes": 4793
+  },
+  {
+    "path": "Main7/WeightedHall.lean",
+    "sha256": "0F13C3F1C3F7CD4C99C262119F42EB66DE4FF6AFDB2E921C056167378D779D1C",
+    "bytes": 2115
+  },
+  {
+    "path": "Main7/DeliveryBridgeHall.lean",
+    "sha256": "D03CBBCFD3CC30924BA42E298FB9AC77254E168851683ABA491B29AB3BC108B2",
+    "bytes": 5014
+  },
+  {
+    "path": "Main7/DeliveryBridgeActualD5.lean",
+    "sha256": "4F5D8922C77D251C60895E8A5AD5DF0115C9D4C581C194A8B043376DDD0D1906",
+    "bytes": 4708
+  },
+  {
+    "path": "Main7/SixDensityR5.lean",
+    "sha256": "5358B6FB0A4B7AA69544F1C867FDFA049408F55A9E2A3AA703310B4063C446FD",
+    "bytes": 14247
+  },
+  {
+    "path": "Main7A2/CollabSixDensityMinFive.lean",
+    "sha256": "33A2D753B14254FC7439B9E02E057829BBAD16DD3727582F1A80AB996A66D0E4",
+    "bytes": 2399
+  },
+  {
+    "path": "Main7A2/CollabSixDensityFour.lean",
+    "sha256": "839CCA482DDCFD66A0150EE07958B868BDB295F1A956FB3BB611B2B0E83B22DD",
+    "bytes": 5250
+  },
+  {
+    "path": "Main7A2/CollabSixDensityLow.lean",
+    "sha256": "23791141B5780DB766AE8F04C4CC84F3243E566EA0190E7C74B11DC65AD02076",
+    "bytes": 5601
+  },
+  {
+    "path": "Main7A2/CollabSixTwoCapacity.lean",
+    "sha256": "85751F2087F50FFD67AA9CDCA4F323CABDBE58779F6DF8E53685E6E0E0CBAD2F",
+    "bytes": 4367
+  },
+  {
+    "path": "Main7A2/CollabSixMixedCapacity.lean",
+    "sha256": "528D39666BF1BAFC28C819997F4377B344E5B476A42A04C8E5FBDCB4629B9EE9",
+    "bytes": 6111
+  },
+  {
+    "path": "Main7A2/CollabSixActiveCapacity.lean",
+    "sha256": "0A7FC09CDF60E4065144290C52BD1B46E41AFAEEBFA1A50E3DE9D41A8A4B8C8B",
+    "bytes": 4637
+  },
+  {
+    "path": "Main7A2/CollabSixTwoCubic.lean",
+    "sha256": "E262C4F1FFBA294AD67A37B133331B0928BCD5B82D9061A4A643F7745C3D8D12",
+    "bytes": 4338
+  },
+  {
+    "path": "Main7A2/CollabSixTwoCubicSlots.lean",
+    "sha256": "E03DF9FE2C090BEDEB3DB2CFBC016BDDB5512033DFE416F80B13E1AFC92059E8",
+    "bytes": 5302
+  },
+  {
+    "path": "Main7A2/CollabSixTwoCubicFive.lean",
+    "sha256": "74E7DCB89981741931ED751618650BE63242CA13FC2C90573FABA09C3D9F53B1",
+    "bytes": 5627
+  },
+  {
+    "path": "Main7A2/CollabFourteenTable.lean",
+    "sha256": "8F278DBFB7811EA3F8B0125E4F3B1386C89386386B3C180A1B34316AAC5F0266",
+    "bytes": 1724
+  },
+  {
+    "path": "Main7A2/CollabSixTwoCubicSaturated.lean",
+    "sha256": "3475AD0FBA60C265FBC480F918898F688FB06E350869A191EEAA0D2700D6D095",
+    "bytes": 5005
+  },
+  {
+    "path": "Main7A2/CollabSixTwoCubicMiss.lean",
+    "sha256": "8175751BFE738D8FCDBCC4695577F5EFAD7AD8FB2EB69E97C884ABD4CC08BA56",
+    "bytes": 4457
+  },
+  {
+    "path": "Main7A2/CollabFourteenPhysicalRows.lean",
+    "sha256": "EBDF28A8CC912C7217E1E515BB305C14CD7C9E892E062E5D1D767B99BE9209F4",
+    "bytes": 8345
+  },
+  {
+    "path": "Main7A2/CollabFourteenClosed.lean",
+    "sha256": "8D5BA84BDE9A09B9FADE006E37D348AFD1483A59D920FB730CC9FD49023EBA59",
+    "bytes": 13068
+  },
+  {
+    "path": "Main7A2/CollabSixOneTwo.lean",
+    "sha256": "28D6C52D55F5D656336D6C1E4EF66B3FFE00F55E079F0AA60F18F771760705C5",
+    "bytes": 8731
+  },
+  {
+    "path": "Main7A2/CollabSixOneTwoQuartic.lean",
+    "sha256": "9C8E83D59BEB092112092A0701489AD246C53F2C3BEA9ADC92CC193565BDA3B6",
+    "bytes": 4181
+  },
+  {
+    "path": "Main7A2/CollabSixOneTwoRows.lean",
+    "sha256": "D2D5EFACADC4DF8D8C239E74ACAE45259C989F0D99A3556AC4FCCE1D74109FA1",
+    "bytes": 6202
+  },
+  {
+    "path": "Main7A2/CollabSixOneTwoFive.lean",
+    "sha256": "E4441C2FFE3E23FC8C265EEF49B5FFF6DE3236FEE90BBE5F7F90A321B246ADB4",
+    "bytes": 7531
+  },
+  {
+    "path": "Main7A2/CollabOneTwoCertificates.lean",
+    "sha256": "EB5113A1C5686D11D600C50648607F8B32E1F618A7AEFA5E83855DE087868176",
+    "bytes": 17578
+  },
+  {
+    "path": "Main7A2/CollabOneTwoCertificateTransfer.lean",
+    "sha256": "928F0178ABBF9AAAEF14DD1E6DE14A7ED9BDB6B3BE14E199EB5229D6CB7B0764",
+    "bytes": 1817
+  },
+  {
+    "path": "Main7A2/CollabOneTwoResidualRows.lean",
+    "sha256": "17D578916D3FA50DD55017A89B6116B33A41127EBD3A0692859E54EE925D5EF6",
+    "bytes": 8500
+  },
+  {
+    "path": "Main7A2/CollabOneTwoZeroCode.lean",
+    "sha256": "9D0967D500F5CEB0259C47EBF5B35C198D89CAD86FCC84EC7181652ABFD91AB5",
+    "bytes": 55294
+  },
+  {
+    "path": "Main7A2/CollabOneTwoZeroCheck.lean",
+    "sha256": "6F8B5C12D4CED52905BE821D0661DD52239EF7CDA99A8D0993B83A23631BCA78",
+    "bytes": 1104
+  },
+  {
+    "path": "Main7A2/CollabOneTwoZeroEncoding.lean",
+    "sha256": "DAC5CECDDECB52485BFA47E2BC44148F32EDE795DAD3A7FFE05BC7E94E2FDE2F",
+    "bytes": 13516
+  },
+  {
+    "path": "Main7A2/CollabOneTwoZeroCovered.lean",
+    "sha256": "76BDA0F9FF4C10FAB0DBADDD54CC2F678813CC6827BF98F9F3B28A2387828F21",
+    "bytes": 2687
+  },
+  {
+    "path": "Main7A2/CollabOneTwoZeroPhysical.lean",
+    "sha256": "336E041093D3D0C6BD0AFDCC8B521C6BE15BAC7CA10B21EA2BB23A4B229967EC",
+    "bytes": 5970
+  },
+  {
+    "path": "Main7A2/CollabOneTwoZeroClosed.lean",
+    "sha256": "76B8CC7B985B75346200523A7C4D6352D96FED3C6DE8F5E1F4FB178EB5D90119",
+    "bytes": 8442
+  },
+  {
+    "path": "Main7A2/CollabOneTwoTwoCode.lean",
+    "sha256": "51E667116D12EC417519917BC97FEF7A2F19B781EEE97D464BFA3A9DBA6E5BD2",
+    "bytes": 14608
+  },
+  {
+    "path": "Main7A2/CollabOneTwoTwoCovered.lean",
+    "sha256": "0D4842D39B04E84D400F46ABC011DA665AAA7F282ACBB7268F6600854855840B",
+    "bytes": 4154
+  },
+  {
+    "path": "Main7A2/CollabOneTwoTwoPhysical.lean",
+    "sha256": "C1C4AC9AFC2FC6E93EB8663FB77A9FA737A508A05A89C5968527FF23B60985D0",
+    "bytes": 7497
+  },
+  {
+    "path": "Main7A2/CollabOneTwoTwoResidual.lean",
+    "sha256": "9551EE6B6019F68E51226981A454F2CE33D307CBDFDEB8B14086B5970C3FCA1D",
+    "bytes": 4614
+  },
+  {
+    "path": "Main7A2/CollabOneTwoTwoClosed.lean",
+    "sha256": "B1A4C5862329D1A17EA5689286E26D0360CD239279FCD1CE2A557DADB6622BB1",
+    "bytes": 8613
+  },
+  {
+    "path": "Main7A2/CollabOneTwoFourCode.lean",
+    "sha256": "04432CAB4CFE8C298E15B115E0C808571FE94BC7D3FE9B10E4BBF169E1876810",
+    "bytes": 74702
+  },
+  {
+    "path": "Main7A2/CollabOneTwoFourPopulation.lean",
+    "sha256": "3F87ABB77B7E97373E8E8EF0F1CAE5C33F64107CE0DD5499064F60483A00519B",
+    "bytes": 4043
+  },
+  {
+    "path": "Main7A2/CollabOneTwoFourCheck.lean",
+    "sha256": "D4BA89DEA92FA2E3BFD19725F9F5B9270362F427B0DE5C0C8BCC7F897E532001",
+    "bytes": 826
+  },
+  {
+    "path": "Main7A2/CollabOneTwoFourCovered.lean",
+    "sha256": "5C92D8C7BBD2E3C961BF1265F7BE7C7F5E4A73AFA51DF80D77C1143BFE3638F5",
+    "bytes": 2789
+  },
+  {
+    "path": "Main7A2/CollabOneTwoFourCanonicalCore.lean",
+    "sha256": "411DE2DCFF355C8E044603D04FBB3AC0D1E7E443063CAB94E2AAEB06469CCFED",
+    "bytes": 3139
+  },
+  {
+    "path": "Main7A2/CollabOneTwoFourGraphCode.lean",
+    "sha256": "97B5F1B98AD6E5E76F19F14A08E8833E4BE15EB02B5B68AE5857874AA7E91191",
+    "bytes": 7678
+  },
+  {
+    "path": "Main7A2/CollabOneTwoFourCanonicalSort.lean",
+    "sha256": "95A4744473A5F8D5134EC43BE2D5350C951F3128FADF50B14D847E48AC030A78",
+    "bytes": 8065
+  },
+  {
+    "path": "Main7A2/CollabOneTwoFourNormalize.lean",
+    "sha256": "8559FAC3E4F27768AACB1FEB5E0466A603AC8C9E0BFC937E61B0DB4CD6F5FD01",
+    "bytes": 2127
+  },
+  {
+    "path": "Main7A2/CollabOneTwoFourCanonicalPhysical.lean",
+    "sha256": "70A518CF9E7C318A49F4274F8C96509C49060C455DB21D233924B698CF35347A",
+    "bytes": 3779
+  },
+  {
+    "path": "Main7A2/CollabOneTwoFourRowBridge.lean",
+    "sha256": "C3E606BBDD86E69AFF1DB3B25E4432E1070BCB482C0C1EE23E0A042E928BACAA",
+    "bytes": 1555
+  },
+  {
+    "path": "Main7A2/CollabOneTwoFourPhysicalRows.lean",
+    "sha256": "530F1A53D9D9865AFE9AFFAE7A5C42581F66BB96003E15B458864B8F8575EFB1",
+    "bytes": 2395
+  },
+  {
+    "path": "Main7A2/CollabOneTwoFourActualCodes.lean",
+    "sha256": "A76B1A82E26527E444AEDECB4D6B256322CBB2D794031794EA302175E7CE99FA",
+    "bytes": 4940
+  },
+  {
+    "path": "Main7A2/CollabOneTwoFourAdjBridge.lean",
+    "sha256": "3DE7518D510C77FC0F46C9B9DC09E222E3FDC4AED8714D84DFA11BD051E403D1",
+    "bytes": 1655
+  },
+  {
+    "path": "Main7A2/CollabOneTwoFourResidualLabels.lean",
+    "sha256": "69AF146F47E02F95CD10AFE118808D88153677413B47AC80794C80E693E6120F",
+    "bytes": 5999
+  },
+  {
+    "path": "Main7A2/CollabOneTwoFourClosed.lean",
+    "sha256": "65E7B21CAE4CA1A5CC7CB210774EA4356CB6EDEF09CEB51522C48AD59FE1C3B6",
+    "bytes": 8695
+  },
+  {
+    "path": "Main7A2/CollabOneTwoClosed.lean",
+    "sha256": "66CB0FD59C44FB529D18836AEF7CF423DFAAA50900DC9C6B4785CC5BE28DD176",
+    "bytes": 806
+  },
+  {
+    "path": "Main7A2/CollabFourVertexPrivacyTwo.lean",
+    "sha256": "3AFC3CAFCB2E77BF62C39FD2785BB31E027EE7AB9D333A9C294BA3A9AB10D8CC",
+    "bytes": 1842
+  },
+  {
+    "path": "Main7A2/CollabSixQuarticSaturationPalette.lean",
+    "sha256": "AC0CD42B5C9E1B332EBBF207C125AF2B4E3938C8594E0503818B0F5C0D59D0C8",
+    "bytes": 8468
+  },
+  {
+    "path": "Main7A2/CollabSixQuarticSaturationOutside.lean",
+    "sha256": "296F0B224BD2DA7F319823A67F74886614495ECAABA1F7152489A2971D61B979",
+    "bytes": 9801
+  },
+  {
+    "path": "Main7A2/CollabSixQuarticSaturationMatch.lean",
+    "sha256": "3E38FD7D5514B17DD99C4B6EEA380AE5859DC0B493534E45A820A2A4F502C930",
+    "bytes": 4713
+  },
+  {
+    "path": "Main7A2/CollabSixQuarticSaturationDisjoint.lean",
+    "sha256": "CEE8F8FB9F61E758A5322A88A63D3EF4E9BBAABCD12032539DABB6B258FF1683",
+    "bytes": 6290
+  },
+  {
+    "path": "Main7A2/CollabSixQuarticSaturationPrepare.lean",
+    "sha256": "C44FEFFBCDA4975D482DF771C198EBCDA6F210A51427C842F8435E7A83988689",
+    "bytes": 6702
+  },
+  {
+    "path": "Main7A2/CollabSixQuarticSaturationTerminal.lean",
+    "sha256": "B1A4792B6159B68168BB89F4A61B20359393234811712B4FB469B6DA49C3E8DE",
+    "bytes": 6604
+  },
+  {
+    "path": "Main7A2/CollabSixQuarticSaturationClosed.lean",
+    "sha256": "0A649E42A34EE49D2CCF75DAFF781CBE00B9979A0BBE929D137548748BBF2EAD",
+    "bytes": 4484
+  },
+  {
+    "path": "Main7A2/CollabFourVertexPrivacyCrowd.lean",
+    "sha256": "5B65EC34DEF59442DAE474BB131270DF1D1486F14AD9831875783810D93A2023",
+    "bytes": 6192
+  },
+  {
+    "path": "Main7A2/CollabFourVertexPrivacyClosed.lean",
+    "sha256": "BB7D1D7CD575579964F2FDD02ECD9D085FACC0F85C6337467F97954B1832DB1C",
+    "bytes": 1794
+  },
+  {
+    "path": "Main7A2/CollabSixDensityFourUnconditional.lean",
+    "sha256": "82AA9F1635578ABBF077621C1B1F5A34AAAEE00AFC5A66E50C48A10A4EB7A5E9",
+    "bytes": 1089
+  },
+  {
+    "path": "Main7A2/CollabMinFourReceipt.lean",
+    "sha256": "EA9CDC331980EF44782B1D1B5BD24C734ADDD6AC7E749D13FF1526FEAFA3A66D",
+    "bytes": 6829
+  },
+  {
+    "path": "Main7A2/CollabMinFourOrder.lean",
+    "sha256": "C950A127CC2A5CF9949EDE56D56488980283756662F3951F9D6D7A1ACBAACA6D",
+    "bytes": 5575
+  },
+  {
+    "path": "Main7A2/CollabMinFourOrderClosed.lean",
+    "sha256": "45ED9F4788375A43EBB5A628249A0C6DF00C0AF7CF021E9CACE22DAA46DC3D13",
+    "bytes": 3663
+  },
+  {
+    "path": "Main7A2/CollabMinFourEqualityPairs.lean",
+    "sha256": "80C4F2139FAA4FCFD9AC284FE41064D0B62C8B276A4F50D98B46C7307BECC487",
+    "bytes": 4967
+  },
+  {
+    "path": "Main7A2/CollabMinFourEqualityPopulation.lean",
+    "sha256": "04DBC691342F70016D0F93A3D3D0F3753607700799E6B171013BA411F5E8905F",
+    "bytes": 4771
+  },
+  {
+    "path": "Main7A2/CollabMinFourEqualityCore.lean",
+    "sha256": "6AF575FE875473C7881F562B143706FBEB9372EAF9C25AF8951A4F23CBFAC5E9",
+    "bytes": 3740
+  },
+  {
+    "path": "Main7A2/CollabMinFourEqualityPartition.lean",
+    "sha256": "00A42F65CADBA635462BDFAF84010F654D2A99BD69315942997DAB9374B0CB5A",
+    "bytes": 4621
+  },
+  {
+    "path": "Main7A2/CollabMinFourEqualityCertificates.lean",
+    "sha256": "61F4A7E0284145AB0127856BF9D4F8B0CB5AF092367388B3986A13D3DF3798B5",
+    "bytes": 3418
+  },
+  {
+    "path": "Main7A2/CollabMinFourEqualityCoverage.lean",
+    "sha256": "E66DF95BEA1449381C115F216625D6A41610695DD9CD5CC07690C2C5BE4BAB9F",
+    "bytes": 16334
+  },
+  {
+    "path": "Main7A2/CollabMinFourEqualityCoreLabels.lean",
+    "sha256": "CCD860AAD98D771CD8A1CF77F593B9E36531E8C91BA590F708A013B5498E961E",
+    "bytes": 3713
+  },
+  {
+    "path": "Main7A2/CollabMinFourEqualityClosed.lean",
+    "sha256": "6EDF5BECA7AB93EE83110D288DF9191BB0D3466DA4FC33120D1B68875F056132",
+    "bytes": 8075
+  },
+  {
+    "path": "Main7A2/CollabMinFourSmallCapacity.lean",
+    "sha256": "26D487357B96006B8F9C5317DF2F3643C2662C2840A79E33858513D5F21ADD04",
+    "bytes": 5923
+  },
+  {
+    "path": "Main7A2/CollabMinFourSmallPopulation.lean",
+    "sha256": "E4C9B475D3762EACBAD2D15100CAE5E0935AA401E0B94E2F02B260F188F3E13C",
+    "bytes": 5803
+  },
+  {
+    "path": "Main7A2/CollabMinFourNoFiveClosed.lean",
+    "sha256": "E79D2C1C2571746724B2DC1537287E5CF6291A96967121321DE23E13E08940EF",
+    "bytes": 8224
+  },
+  {
+    "path": "Main7A2/CrossGroupDensityGateway.lean",
+    "sha256": "15BA34E88716568B2053DA633A17EB8F1FCD603B00074C045B838DBF208F9E2C",
+    "bytes": 4496
+  },
+  {
+    "path": "Main7A2/CollabMinFourResidualShape.lean",
+    "sha256": "BF9126A7C27B2509BC57BBF27C84A5D8558B6416E5CA5A06D116BA6B9D5B7629",
+    "bytes": 6245
+  },
+  {
+    "path": "Main7A2/CollabPaperLibRoundRobin.lean",
+    "sha256": "A165123ED7FC1612DC6302E552046E7B9B2F486CE010E1DF51C88542F3001B6A",
+    "bytes": 4829
+  },
+  {
+    "path": "Main7A2/CollabPaperLibPairTransport.lean",
+    "sha256": "03D1F323A2F9CB110D5FB597B4DA7B40516519C1E26E999DF5D39BCC2E479D85",
+    "bytes": 4721
+  },
+  {
+    "path": "Main7A2/CollabPaperLibComplementMatching.lean",
+    "sha256": "C457170EF6EEE81E072AE9641CFA72086F8E1D53D9B149B6DB75E80B65160C18",
+    "bytes": 1637
+  },
+  {
+    "path": "Main7A2/CollabMinFourResidualEight.lean",
+    "sha256": "87069AC207323B6BF70D1597B766DA98BA338BE216ABB0B90C1E2FC67768D810",
+    "bytes": 9716
+  },
+  {
+    "path": "Main7A2/CollabMinFourResidualTenStructure.lean",
+    "sha256": "C6BBE55D6258BE5C3FD09433C3D03677C5C1857DC4AF9A32B65662213D86F6F7",
+    "bytes": 5189
+  },
+  {
+    "path": "Main7A2/CollabMinFourResidualTenLabels.lean",
+    "sha256": "7CDAD20AF80D17E0CC03C807E049FB65525368DBA804F91546B772F31919BF6B",
+    "bytes": 7326
+  },
+  {
+    "path": "Main7A2/CollabMinFourResidualCertificates.lean",
+    "sha256": "D3BF46A292C2201A2E6B1B53F42877D5EB6961DCAB97B2BBA495F45DB118746F",
+    "bytes": 3452
+  },
+  {
+    "path": "Main7A2/CollabMinFourResidualTenCode.lean",
+    "sha256": "F93BD4A9A56757A93337757F5D6F156399A5E9418395F5905DFA1DFF85B1C0CE",
+    "bytes": 24007
+  },
+  {
+    "path": "Main7A2/CollabMinFourResidualTenEncoding.lean",
+    "sha256": "EE13E1D275C49795812DA27B858365595909FFABEA4B3D4A6D059CC381B32F2B",
+    "bytes": 9672
+  },
+  {
+    "path": "Main7A2/CollabMinFourResidualTenClosed.lean",
+    "sha256": "12E875364AEE7BA7DD5DDDD63332A374F407406336C85E350E5A4ED03E6FB0B1",
+    "bytes": 7303
+  },
+  {
+    "path": "Main7A2/CollabMinFourDensityClosed.lean",
+    "sha256": "37CDA61FC69B830261F3C22333C00E3FB4C2164785D44B0D86409FD7A6F39161",
+    "bytes": 1343
+  },
+  {
+    "path": "Main7A2/CrossGroupCubicProjection.lean",
+    "sha256": "604E571841FEC57814BF04F858895A1F97D2033D86A65F67F344807ABE60FC9A",
+    "bytes": 2668
+  },
+  {
+    "path": "Main7A2/CrossGroupCubicLinks.lean",
+    "sha256": "060DE985FD63EC09EB025330CFB0241B95FC3FEA6A39F80C3FB17799195DC459",
+    "bytes": 7219
+  },
+  {
+    "path": "Main7A2/CollabR1EqualityCore.lean",
+    "sha256": "752C908BEE2D04A686F4DAE967400B17AE897047123E25C099CBA9E29264604B",
+    "bytes": 5207
+  },
+  {
+    "path": "Main7A2/CollabR1EqualityBudget.lean",
+    "sha256": "B5E7820EBD66D4EC0537AD5A89612B204A0CF6D0B569D6497245DC248DC7EBAF",
+    "bytes": 3802
+  },
+  {
+    "path": "Main7A2/CollabR1PairRigidityCore.lean",
+    "sha256": "870F267F58C0B0C6337ED51D0BB7ECDB4E2B883C9A3FC6B649A54AD898108061",
+    "bytes": 4843
+  },
+  {
+    "path": "Main7A2/Lean2EqualityTwoTwoCore.lean",
+    "sha256": "5F6263D439B9F5DB3854C10C526BED833667E6CAD30722F20536148AEFB8551A",
+    "bytes": 2273
+  },
+  {
+    "path": "Main7A2/Lean2EqualityPhysicalLight.lean",
+    "sha256": "8A51D5C6EEB10C49AB48DBBA2B72AF8FDCBDD047A5B062878D065A5D062415A0",
+    "bytes": 11028
+  },
+  {
+    "path": "Main7A2/Lean2EqualityCubicShaveLight.lean",
+    "sha256": "D021778841071B246577D189F8295A8D77BB527BDFE0CC2C2CB45A6008D5867E",
+    "bytes": 17113
+  },
+  {
+    "path": "Main7A2/Lean2EqualityQuarticOpsLight.lean",
+    "sha256": "F47775A89FC6097931789D4D0DC720F25BC93C89C23765D66D0426D91C8062F6",
+    "bytes": 10507
+  },
+  {
+    "path": "Main7A2/Lean1CubicNormalizeLight.lean",
+    "sha256": "4979AB0647BD58AF525892528944A0C5387B25D601917583E916954EF9B5FD01",
+    "bytes": 6744
+  },
+  {
+    "path": "Main7A2/Lean1CubicConflictLight.lean",
+    "sha256": "6A2F70595D4488AC3396FF511F81EDD965269D7A38C7B1706B2022628C400EE8",
+    "bytes": 9115
+  },
+  {
+    "path": "Main7A2/Lean2EqualityNearOpsLight.lean",
+    "sha256": "6E64576EE546EE0FD87ABE634552B1251D5C1AECF0FF570EBF8A1BC2E3F66A07",
+    "bytes": 7778
+  },
+  {
+    "path": "Main7A2/Lean2EqualityNearCoreLight.lean",
+    "sha256": "9F27D32939DDE7DEB7A25D4750961C5DDCCE56B662C3BD1282DDDD153E181241",
+    "bytes": 31879
+  },
+  {
+    "path": "Main7A2/Lean2EqualityNearPivotLight.lean",
+    "sha256": "E35E240449A00C622E50D246248E6D0EAFD65EA7F589BFBF8A4E0DFBDE885426",
+    "bytes": 18015
+  },
+  {
+    "path": "Main7A2/Lean2EqualityNearClosedLight.lean",
+    "sha256": "CBF9C794DFDD81B558F8851047A2ACB6C3F72126FC21C135B3E40815BA9CFBAB",
+    "bytes": 15266
+  },
+  {
+    "path": "Main7A2/Lean2EqualityQuarticSaturationLight.lean",
+    "sha256": "BA78F10102AAED3AFBE9A509FA361D332A19A1EC3921F29A314CA7625A5C4087",
+    "bytes": 43362
+  },
+  {
+    "path": "Main7A2/Lean1R1PhysicalConservation.lean",
+    "sha256": "3C1CC9B29417DFAA70EA68809EA01C7EC441558F239905E9D7945C1EDA505813",
+    "bytes": 6399
+  },
+  {
+    "path": "Main7A2/Lean2EqualityReceiptLight.lean",
+    "sha256": "A86C16AE72DF11DB70065AA8C738F2B65AEF17632EA58F845A5604BD96CD8E07",
+    "bytes": 4765
+  },
+  {
+    "path": "Main7A2/Lean2EqualityFinalLight.lean",
+    "sha256": "2D6A65514C464D188B1D63CBB8DC7B2AC29353932D8A1786F3CDA131BF29FD2F",
+    "bytes": 12397
+  },
+  {
+    "path": "Main7A2/Lean1R1LocalReceiptLight.lean",
+    "sha256": "9F870F77739C7579E701DF755D7C3A941F5B22FB721E339B0D19C42E0BAF1700",
+    "bytes": 5145
+  },
+  {
+    "path": "Main7A2/Lean1CubicPrivateLight.lean",
+    "sha256": "67A4A5260AAF391146D288E4DE29C45DE1CEB552EAE9C63DC894071F177C6792",
+    "bytes": 3598
+  },
+  {
+    "path": "Main7A2/Lean1SmallEightCertificate.lean",
+    "sha256": "C45FFD36D1FF87DE9E1B08529989D75B694A3E4D21821CCD1F49FB563155BDA8",
+    "bytes": 1804
+  },
+  {
+    "path": "Main7A2/Lean1SmallOneOneReduction.lean",
+    "sha256": "FE114C426511A8716E390CB2B63E37E9EF917C18ECC9A61080E3D519B9FDB155",
+    "bytes": 8578
+  },
+  {
+    "path": "Main7A2/Lean1SmallOneOneClosed.lean",
+    "sha256": "8C1FC3C07DFEE1A6DD0B80A6C0B8145EBB26A92E219E01D8832BEFD362EF69AF",
+    "bytes": 7973
+  },
+  {
+    "path": "Main7A2/Lean1PureTwoCertificate.lean",
+    "sha256": "14D07C9BF09D042C24CC6AC71DACBC43BF31BA2496BB0C32CBF6C5B6FB5375A3",
+    "bytes": 1852
+  },
+  {
+    "path": "Main7A2/Lean1PureTwoCubicLight.lean",
+    "sha256": "31AB55F1389E9135108EAB62F3B5620A6E9E96CD7266919A03356958D2867076",
+    "bytes": 8131
+  },
+  {
+    "path": "Main7A2/Lean1PureTwoClosedLight.lean",
+    "sha256": "4660E498BD27FF9695588CD286BD2F27BB2DE834B7905CC225FA134714C485E1",
+    "bytes": 5766
+  },
+  {
+    "path": "Main7A2/Lean1AllLooseLightGateway.lean",
+    "sha256": "E633911C1572BA6206F105E9126611FEB9B903309283EBEB969B49D3296F902F",
+    "bytes": 8163
+  },
+  {
+    "path": "Main7A2/Lean2EqualityCubicPrivacyLight.lean",
+    "sha256": "0291F0A02D4FA4337138C2353892647EBFBF026DAA1C4D8ADEECD696B9A4A1DB",
+    "bytes": 16537
+  },
+  {
+    "path": "Main7A2/Lean2EqualityReceiptBoundsLight.lean",
+    "sha256": "07B9348B3D7D245CCF89BA06CCDD173C70322B2FD92506E39E844BB8AE935495",
+    "bytes": 7451
+  },
+  {
+    "path": "Main7A2/Lean2SmallTwoOneAuditLight.lean",
+    "sha256": "FF7CC4E4A306F919318A077AED2A98EAD95BC5D97807F7084520F41CFEEC9D44",
+    "bytes": 8048
+  },
+  {
+    "path": "Main7A2/Lean2SmallOneTwoAuditLight.lean",
+    "sha256": "534EE45993A6F359286D691CE49110B49229B4D9C8E52B8D7D6A13ED7AE3E0C8",
+    "bytes": 15203
+  },
+  {
+    "path": "Main7A2/Lean2AllLooseAssemblyAudit.lean",
+    "sha256": "FB05BC3639C824A50B2987C9E43F33967AA84282DFF9B4ECED1D933B7BE41787",
+    "bytes": 1401
+  },
+  {
+    "path": "Main7A2/Lean2CubicPrivacyAdaptersLight.lean",
+    "sha256": "39EDEE79F5649A78BBB988380EDB18A102BF0274CE015DE8FAC9C03C5FA70800",
+    "bytes": 6563
+  },
+  {
+    "path": "Main7A2/Lean2TightCubicDensityLight.lean",
+    "sha256": "D33A2466EA7F823DB0ABA3F1E955097A1283847EFB1146339F48C03076CD39AF",
+    "bytes": 9341
+  },
+  {
+    "path": "Main7A2/Lean2CubicDensityAssemblyAudit.lean",
+    "sha256": "6098303CBDC343092B034AB644BE10DF047ACD45FD673E25A21A7F25B3D88F59",
+    "bytes": 808
+  },
+  {
+    "path": "Main7A2/Lean2CubicDensityContractLightV2.lean",
+    "sha256": "03D553A6CAB5D18AB355A82301CCFBE892C326EA96BFB9A63D48C23FD14C73BA",
+    "bytes": 992
+  },
+  {
+    "path": "Main7A2/Lean2CubicDensityContractBridge.lean",
+    "sha256": "DD750667CCA7E78FE58D43BBAEDE879E360C36CCC4A6EBAC825D4CC95E53B997",
+    "bytes": 1412
+  },
+  {
+    "path": "Main7A2/Lean0R140DensityAudit.lean",
+    "sha256": "9F59000E42CF8F85EC72D81F9E242F9D3A8EA74C5D9F9D91D28FB05048F49476",
+    "bytes": 425
+  },
+  {
+    "path": "Main7A2/Lean2R158AdjacentBudget.lean",
+    "sha256": "B4501B7E8585881404ED577D5EE3371C4603BC0DA6B25A1C4C416878ED387232",
+    "bytes": 8840
+  },
+  {
+    "path": "Main7A2/Lean1R143HighCountEntrance.lean",
+    "sha256": "4A6E419A7792E22225F709BE12F4C88CDBE5E6E261E1FFDBA2F8BEDDF7A5B10C",
+    "bytes": 7463
+  },
+  {
+    "path": "Main7A2/Lean1R143HighCountPrivate.lean",
+    "sha256": "C0A49589DD81D299934C3B24EA49813EAAA2983167D19692D6D5DBAFF4CE0250",
+    "bytes": 8891
+  },
+  {
+    "path": "Main7A2/Lean1R143HighCountCubic.lean",
+    "sha256": "C5EF6AEBE1AD8FB4753C0FF8C7F8C8C9DC492EDA9B31D2F66E28CF1DF7726E4E",
+    "bytes": 2427
+  },
+  {
+    "path": "Main7A2/Lean1R143FourOwnerSaturated.lean",
+    "sha256": "C45A72FEF2F48E043988511B93BD7AFE78B15330193BC36F2F4DDE8FF2F95DF1",
+    "bytes": 10152
+  },
+  {
+    "path": "Main7A2/Lean1R143Q0FiniteBridge.lean",
+    "sha256": "E606925FC0583A48A01925FA425292A7E2244859BC9412C276B01D2BF161F6BE",
+    "bytes": 6794
+  },
+  {
+    "path": "Main7A2/Lean1R143IndependentQ0Terminal.lean",
+    "sha256": "08F142207392615DED88BDBA88846EB23010F111173C4047D6EFA8B7287C2409",
+    "bytes": 7878
+  },
+  {
+    "path": "Main7A2/Lean1R143NoDoubleSixTriple.lean",
+    "sha256": "190FD7C924EF36E3169113C4407A5507D0663B322FF6F15FD06CC895E2C3738B",
+    "bytes": 1926
+  },
+  {
+    "path": "Main7A2/Lean1R143IndependentQ2Degree.lean",
+    "sha256": "8451DB1CE0E667EA84F7F615576B141CCF9840F1724AC4A3D3F940D780F3B482",
+    "bytes": 8087
+  },
+  {
+    "path": "Main7A2/Lean1R143IndependentQ2Terminal.lean",
+    "sha256": "1AE1B815666C9569AAB82DB6F5FDC4F4C3C5FB41BD2FD57651E2790C5293E4B2",
+    "bytes": 9488
+  },
+  {
+    "path": "Main7A2/Lean1R143ThreeOwnerTripleUniform.lean",
+    "sha256": "761258882A35E34EC4700D6DA1BF3E360E1B570858314E600DAB950D9A5A21FE",
+    "bytes": 8887
+  },
+  {
+    "path": "Main7A2/Lean1R143ThreeIndependentGateway.lean",
+    "sha256": "20210088AC0D0EF9A5458477FAA6C427C547E5BE4D2EA64BBB2D790299B93867",
+    "bytes": 2413
+  },
+  {
+    "path": "Main7A2/Lean1R143HighCountGateway.lean",
+    "sha256": "CFADF9FDE1DE082196E915B21E9BADA8F629D201B99837A4CB5EBB85146CAC23",
+    "bytes": 2543
+  },
+  {
+    "path": "Main7A2/Lean2R158AdjacentTerminal.lean",
+    "sha256": "C0CFF798EC99CB0EE03141CD7F0E426A9D49B50C618634BF304BD021CD67E8FF",
+    "bytes": 8448
+  },
+  {
+    "path": "Main7A2/Lean2R158AdjacentTail.lean",
+    "sha256": "31609E5908396E0CC4AC6066A4748168224D85A958203C760914A3286ED921A8",
+    "bytes": 4400
+  },
+  {
+    "path": "Main7A2/Lean2R158PairAlone.lean",
+    "sha256": "0E59D22C88E2A93794278F32CD64E1BFCD098F97C3451D9B8943D39FED801D0A",
+    "bytes": 6981
+  },
+  {
+    "path": "Main7A2/Lean2R158PairIsolate.lean",
+    "sha256": "235517B37D7FF689FE23C37108E41DCA10AB9B265FA0C7191C6996A7ECADDC5A",
+    "bytes": 8518
+  },
+  {
+    "path": "Main7A2/Lean2R159TwoOwnerProfile.lean",
+    "sha256": "C4AAC3C350D158C03B7F4A4C4793DCF5FF9413E6A372B7F8FA3ADB0914688B3F",
+    "bytes": 7957
+  },
+  {
+    "path": "Main7A2/Lean2R159TwoOwnerRows.lean",
+    "sha256": "50B6FC35DD174FFCC7677F55618B77170FB6BFC76BD8E98C030BA30E13B05A08",
+    "bytes": 9678
+  },
+  {
+    "path": "Main7A2/Lean2R159TwoOwnerMarks.lean",
+    "sha256": "1B9AFADEF6355A6D1F6ADD357DE3837CB625DD620255933263A9E99509D41F4A",
+    "bytes": 8747
+  },
+  {
+    "path": "Main7A2/Lean2R159TwoOwnerIncidenceUpper.lean",
+    "sha256": "81B5C32E6A24958CA4993F7F055A6CCAAD478FB86217FCF03AD536E1471726F8",
+    "bytes": 6772
+  },
+  {
+    "path": "Main7A2/Lean2R159TwoOwnerIncidenceLower.lean",
+    "sha256": "4470F820E8E4929D25E5CEF39F03878E4BA6357A592986D6CA057DE75C5F94C4",
+    "bytes": 5640
+  },
+  {
+    "path": "Main7A2/Lean2R159TwoOwnerTerminal.lean",
+    "sha256": "E1283942DEA6340731ADF26E24290772BA800954A559CEBB6E7FAF7D06E1A5C8",
+    "bytes": 7636
+  },
+  {
+    "path": "Main7A2/Lean0R146FullHighIncidence.lean",
+    "sha256": "DF3F7E1203BE31F8D1AD9DEE03389A4255F686B4D1A50F5753C5D5473DCC3A26",
+    "bytes": 7728
+  },
+  {
+    "path": "Main7A2/Lean0R147FullHighProfile.lean",
+    "sha256": "8124D57AFAE572645E1658814117CA78F8B599298D8899326C92DF8EF408D8CD",
+    "bytes": 9168
+  },
+  {
+    "path": "Main7A2/Lean0R143ThreeLowOriginalBounds.lean",
+    "sha256": "6687585CDAEB47A1A178F40B952621F3707A4C32BF208FBCEE603E48AF65E16E",
+    "bytes": 5080
+  },
+  {
+    "path": "Main7A2/Lean0R143FourLowOriginalBounds.lean",
+    "sha256": "2684CD7E84500A6E87E63DA81723043225C681E42BC6D5D0B754D8A82D157BF1",
+    "bytes": 4768
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedMatchingChoice.lean",
+    "sha256": "511536F499C9757343769809D67CC2FC5312590F1A6D8950C822B70C665E2D18",
+    "bytes": 3270
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedHall.lean",
+    "sha256": "F49090021349B4F897B20365C027B3CC888BA6870BA1F934C2E603FC470E4562",
+    "bytes": 2865
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedActualMatching.lean",
+    "sha256": "D1D475640EB2B994FA6B33D08AF5B8AA50F6919BE9A41C5768ABFF75A9235C7F",
+    "bytes": 3202
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedShoreMatching.lean",
+    "sha256": "BA7E998B038824D90EABFC42C46C4320987F5502ED9EB37E3565A061934BE71C",
+    "bytes": 2515
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedThreeEdges.lean",
+    "sha256": "37F38E8179A6C56F20A65E49884043FD5396AEE49C4411BDA3EA72AA0A3B4C90",
+    "bytes": 7932
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedShoreMinDegree.lean",
+    "sha256": "8C05253727AE5E9C6CD0E0E046914355ED2626EE2B785BBBAD01A75568ABC986",
+    "bytes": 986
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedRowExpansion.lean",
+    "sha256": "57C0EE4E35B7E2DE837972A01A144BA6358ED39A74815B9DB652FBF873046722",
+    "bytes": 6712
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedPairGeometry.lean",
+    "sha256": "0D895D73ED434D4275E9ED225C4C449C32091BF606159ED9085EBA2A6F3C165B",
+    "bytes": 3407
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedPairExpansion.lean",
+    "sha256": "4BB213A0C853196EBF0320B1E262E6154D4A6D5CF8FE0E9D4D4294DA8C9B5945",
+    "bytes": 5098
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedActualShore.lean",
+    "sha256": "A5CB7ADB6D9ADDE309F3CE3AECCC49ADFC380D7C4D73F21951D57CA1972CFE45",
+    "bytes": 6740
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedQuarticCover.lean",
+    "sha256": "211E453675FCDBAD4EC9BE5E3D3891B5A08DB6DEA04937E8D912D683700ABFF3",
+    "bytes": 3351
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedShoreClosedGeometry.lean",
+    "sha256": "AE19DA6279E0C6F25838882EFDD084AD09B9F92D6BAFDE337B000523BE6D9E3E",
+    "bytes": 2257
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedSixShore.lean",
+    "sha256": "EC8410C23BFF60F60CEBD0A3696DCA61110AA0243418BED1CC5D8F546EC3E74A",
+    "bytes": 7364
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedPopulationMatching.lean",
+    "sha256": "0BF387F4D48722D1082902F287CFCE9FF697120259ADA30E616F25FF52F741AD",
+    "bytes": 5958
+  },
+  {
+    "path": "Main7A2/CrossGroupRetainedDegreeLight.lean",
+    "sha256": "B1FF2C435720D04F1A03C7258810FF56CF6725E1C03D5D3EB8016FF2CD999960",
+    "bytes": 5928
+  },
+  {
+    "path": "Main7A2/Lean2R143FullHighQConnected.lean",
+    "sha256": "920EB0D92DFC987096783403D34A24C4A56804EEDFDD03192F51BC316B0A3700",
+    "bytes": 10002
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedFullHighStrictLightV3.lean",
+    "sha256": "14F20105CD090E551587652780F70634BE2D1082E71CB14D82B9FF3B3D86146D",
+    "bytes": 6772
+  },
+  {
+    "path": "Main7A2/Lean2R143FullHighRetainedCore.lean",
+    "sha256": "A3EB721D6F1E4FCF8CBA14E7F6FD91B96439490256938BB4E8DF6F390F16348D",
+    "bytes": 8134
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedOwnerCapacity.lean",
+    "sha256": "9A2149EDCFA8BFF842FB3491202FF925C9269B378114070182B5B4D33CF323E9",
+    "bytes": 4497
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedActualCapacityLight.lean",
+    "sha256": "7E9D49DA2BF5D330231D19F9D953F4C98CD5F90FF5466EB5B988885BD0AD7657",
+    "bytes": 5239
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedCapacityFromOriginal.lean",
+    "sha256": "2D17346BC403794084543A91B87F288646C4B8D8B26779A5A7E446B46DBB970F",
+    "bytes": 3654
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedRangeLight.lean",
+    "sha256": "716D16D5B597B2E68D624D5508FB36895B7E487AF5F1FA2DD3FC1E65864E0C1E",
+    "bytes": 3757
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedFiveSixCrossBudget.lean",
+    "sha256": "39BC4951A1E5EE875159CDE95755F46FD201A448F8480B4BD5B5B89AB677DFD5",
+    "bytes": 8572
+  },
+  {
+    "path": "Main7A2/Lean2R143FullHighHost.lean",
+    "sha256": "CDBE7115BA4A7B2E3B3F7C9006C875147BFC272BEF03B9E310EB4852E735B445",
+    "bytes": 8717
+  },
+  {
+    "path": "Main7A2/Lean2R143BoundedKernelLight.lean",
+    "sha256": "BD3CB97B4702F31F19962F74746DA593E3EAAC1AA81A663D91E43C538D07E5C4",
+    "bytes": 15004
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedOddTerminal.lean",
+    "sha256": "98CED94573E5D7D383D2296D2E08AF0D3F9D503FDFC783A0E02AF76A37FC2B40",
+    "bytes": 2740
+  },
+  {
+    "path": "Main7A2/CrossGroupMixedRetainedTerminal.lean",
+    "sha256": "EE6B83FCA7883B0C9643F4E9EDE65ECBA03A1C1614C43D845ECA686D6907692B",
+    "bytes": 3008
+  },
+  {
+    "path": "Main7A2/Lean2R143FullHighTerminal.lean",
+    "sha256": "3E48C68E01B6512826B6B13AC81C12DFE1622A7078C0C7DA32F51FE855129495",
+    "bytes": 4330
+  },
+  {
+    "path": "Main7A2/Lean0R143FullHighRowsAndTerminal.lean",
+    "sha256": "829F8C894954C0457D0D1BD32070D3F68F6A9ECA7F7FEF99DC463864E7C270A2",
+    "bytes": 4176
+  },
+  {
+    "path": "Main7A2/Lean0R143BoundedDensityAdapter.lean",
+    "sha256": "2CCB6B8C3480152E58585BD93C87A4EC525FB8DCAFD6D8FF00460FB94B961410",
+    "bytes": 440
+  },
+  {
+    "path": "Main7A2/Lean0R144FullHighEntrance.lean",
+    "sha256": "142C9D4B9248CAC06C8A1110AD6B501BB1CE87FDE192D59D7B055C6D34C31A50",
+    "bytes": 3111
+  },
+  {
+    "path": "Main7A2/Lean0R147FullHighReduction.lean",
+    "sha256": "2994FB1AB6539851B64B0838E3ECC74726D4E7CB8D124CC637B44B038F8E5F32",
+    "bytes": 2248
+  },
+  {
+    "path": "Main7A2/Lean0R155RootSelection.lean",
+    "sha256": "80443ACA1098A1E9DE14297493C0696598F217612F19ACC2C421EBF974D29EE3",
+    "bytes": 2124
+  },
+  {
+    "path": "Main7A2/Lean0R152ExposedMatchingLight.lean",
+    "sha256": "F896765902CD77218D8473600C20CEE771DA63642943D8CE61AF065DB0A412D2",
+    "bytes": 5075
+  },
+  {
+    "path": "Main7A2/Lean0R149ExposedQuarticCapacity.lean",
+    "sha256": "E066E65A25D72FF6699051D115EE66345C1D48EC75E7CA0E7056E26DEBD63B40",
+    "bytes": 12204
+  },
+  {
+    "path": "Main7A2/Lean0R149NineCoreConnected.lean",
+    "sha256": "B20212F6ABB13CBBAB9DBE6B1E64437DAF96F5FB2463D5BE0C3BC64A5A96A2C6",
+    "bytes": 5135
+  },
+  {
+    "path": "Main7A2/Lean0R150TwoQuarticCritical.lean",
+    "sha256": "75A43B723543DCA5F450331298F49DA3860BD675200E3BB0B465E3D5469B4A39",
+    "bytes": 4297
+  },
+  {
+    "path": "Main7A2/Lean0R151MatchingLight.lean",
+    "sha256": "6B26528387F0150C11AC324FD1C3DFE80AE8A3106E2903B7BD10CD52660299D2",
+    "bytes": 4771
+  },
+  {
+    "path": "Main7A2/Lean0R155PairHost.lean",
+    "sha256": "5543A046D8DA1713D5B5CD0EF8AACD30AE49367DC27B4E7670FB43CD97A08EA4",
+    "bytes": 9587
+  },
+  {
+    "path": "Main7A2/Lean2R152ResidualProfile.lean",
+    "sha256": "CDD9F61D6FCAA7C8E38F7A1F29254669C67ABD527E4880818CFE064FB6CD95B2",
+    "bytes": 4741
+  },
+  {
+    "path": "Main7A2/Lean2R153AllFullRows.lean",
+    "sha256": "3FA4F5F6753BFE7048323BF49535519AF71DCBEEB32636914A94D90652D6D26C",
+    "bytes": 1552
+  },
+  {
+    "path": "Main7A2/Lean0R155ResidualLight.lean",
+    "sha256": "E783FE325B317D7F5B344EA98303A6915D018C6E4C04370AF4E80E38786C46A8",
+    "bytes": 3510
+  },
+  {
+    "path": "Main7A2/Lean2R157SingletonFullHigh.lean",
+    "sha256": "3D018FF1D0C37D691C17D69297D8B8F774C3DD577B344E29863EC24D441D1C1A",
+    "bytes": 2095
+  },
+  {
+    "path": "Main7A2/Lean0R158SingletonPositive.lean",
+    "sha256": "90714400A22D995539A78C2FBD4F6F334F9C4EDE63C39CDC2495EE3523623797",
+    "bytes": 5074
+  },
+  {
+    "path": "Main7A2/Lean0R158SingletonZeroQuartic.lean",
+    "sha256": "217C5463D1B073D2E1FC7652B4DF7CA265D6452EB81292F4195AA9A8BBA41064",
+    "bytes": 3470
+  },
+  {
+    "path": "Main7A2/Lean0R159TwoPrivateReceiver.lean",
+    "sha256": "43A8DA4B683D7D47FBE2D0BD98E30260E6B49DB1E7AAE18FABBA76DF319AFD2C",
+    "bytes": 3941
+  },
+  {
+    "path": "Main7A2/Lean0R160CubicAtMostOne.lean",
+    "sha256": "0B9615A51F981523FAC127E04E6D7CCED67924D33AE8CA5C07E76DC625078B64",
+    "bytes": 4037
+  },
+  {
+    "path": "Main7A2/Lean0R160OneCubicClosed.lean",
+    "sha256": "F12D902E8FA721520B6BE15C5D802844DDD11784242DE88F0E5CEA49AB3A5A81",
+    "bytes": 7087
+  },
+  {
+    "path": "Main7A2/CollabSharedQuarticCapacity.lean",
+    "sha256": "5D625A40AFCFE9675FD152B5F4D9D17D213808750F0720CF2EF55F1ACCA9AAA1",
+    "bytes": 5323
+  },
+  {
+    "path": "Main7A2/CollabSharedQuarticEquality.lean",
+    "sha256": "EB24A2107A33491024C71C22EA80E023942A9A5645257A1A45E03AC489F41CE9",
+    "bytes": 4717
+  },
+  {
+    "path": "Main7A2/Lean0R159TwoQuarticGeometry.lean",
+    "sha256": "66CC11B69908CA746337302DD9A8A9CC61CE5688DF93FE1477D64506E9D5C310",
+    "bytes": 4132
+  },
+  {
+    "path": "Main7A2/Lean0R160SingletonBridge.lean",
+    "sha256": "C7AB5836531A1136BF8A0825662DFE40D23899739872AF27C959F6F8C0C812BC",
+    "bytes": 3094
+  },
+  {
+    "path": "Main7A2/Lean1R143FinalTriangleGateway.lean",
+    "sha256": "927097DD2D0D113D18E580B8C714F89B2F3781ED1AA7438E4BF6F70ADE14311A",
+    "bytes": 3065
+  },
+  {
+    "path": "Main7A2/Lean1R143FinalCertified.lean",
+    "sha256": "CFA6F062971C90A4A51F4DA75131C003E44B7E89BC48E967D7BB876F21BED603",
+    "bytes": 4338
+  },
+  {
+    "path": "lean-toolchain",
+    "sha256": "CDBC6C372A2B37AD94430A6CEC69CEDFA4D36F255BFD968773FD91BF7A1746BF",
+    "bytes": 29
+  },
+  {
+    "path": "lakefile.toml",
+    "sha256": "F5340D92222BFF26E53808CF19FAF53BBF14D7029B336977080062BE845307AF",
+    "bytes": 276
+  },
+  {
+    "path": "lake-manifest.json",
+    "sha256": "58DD185F3BA1A3E3E193C5A89C7752172E179B94B517C9F7EFAF5DA95C318DF8",
+    "bytes": 3677
+  }
+]

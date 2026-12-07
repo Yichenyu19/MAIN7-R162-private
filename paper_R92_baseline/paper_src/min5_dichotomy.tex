@@ -1,0 +1,207 @@
+\subsection{Support expansion and the minimum-five case}
+
+\begin{lemma}[Even-order vacancy bound]\label{lem:even-root-vacancy}
+In a seven-critical graph of excess two and even order, a root
+edge joining two five-vertices and admitting a universally
+missing complementary colour at a nonroot vertex requires
+\(n\ge14\).
+\end{lemma}
+\begin{proof}
+In a true root colouring the two roots miss disjoint triples.
+Each of their six colours occurs in at least two missing sets,
+since a matching on an even vertex set leaves an even number
+of vertices uncovered. The complementary colour, missing
+somewhere, also has at least two vacancies.
+The total number of missing colours, counted at vertices, is
+\(7n-2(m-1)=n\), so \(n\ge14\).
+\end{proof}
+
+\begin{lemma}\label{lem:d5-small-order}
+There is no seven-critical graph with minimum degree five and
+excess two.
+\end{lemma}
+\begin{proof}
+Let \(A=V_5\), \(a=|A|\), \(w=|W|\), and \(e=e(G[A])\).
+The degree sum gives \(|Q|=a+2\).
+We have \(a\ge2\): if \(a=1\), a full neighbour of that owner
+would require three other full neighbours by VAL, although
+\(|Q|=3\). A five-vertex with two five-neighbours has three
+private full neighbours by \cite[Lemma 2.11]{CLMZ}, exhausting
+the budget despite the positive charges of the other owners.
+Thus \(G[A]\) is a matching and isolated vertices.
+
+\emph{Adjacent owners.}
+Each adjacent pair has a union of at least three dedicated good
+full neighbours by \cite[Lemma 2.11]{CLMZ}. Each of these full
+vertices pays its whole unit to the pair. Distinct pairs have
+disjoint dedicated sets. In particular each pair costs at least
+one. By Lemma~\ref{lem:coverage-surplus}, a pair cannot coexist
+with two or more isolated owners, since their support union is
+disjoint from the dedicated set and would require another
+\(3/2\) units of net charge. Two pairs exclude any other owner.
+Only the following three possibilities remain.
+
+If \(a=2\), then \(|Q|=4\), \(J=e(A,W)\le2\), and
+\(G[Q]=K_4\): at least three full vertices touch \(A\), and each
+such vertex has three other full neighbours by VAL.
+Writing \(I=e(W,Q)\), we get \(I=8+J\le10\).
+If \(J=0\), then \(2\le w\le4\) (from \(n\ge8\) and VAL),
+and \(I\ge w(7-w)\ge10\), contradicting \(I=8\).
+Otherwise \(2w+1\le I\), so again \(2\le w\le4\).
+Every six-neighbour of a root has at least three full neighbours,
+hence shares a full neighbour with that root. By
+Lemma~\ref{lem:near-tight-common-isolated}, at most one such
+vertex exists, and all its nonroot neighbours are full.
+It must neighbour both roots (otherwise five full neighbours
+would be required). Thus it has four full neighbours and no
+six-neighbour. If \(w=2\), the other six-vertex needs six full
+neighbours, impossible. For \(3\le w\le4\), the other
+\(w-1\) vertices require at least \(8-w\) full neighbours each,
+so \(I\ge4+(w-1)(8-w)>10\).
+
+If \(a=3\), write \(X\) for the adjacent pair and \(v\)
+for the isolated owner. The pair's dedicated union \(P_X\)
+is disjoint from \(\Gamma(\{v\})\).
+The budget satisfies
+\[
+ 2\ge |P_X|-2+F(\{v\})\ge 3-2+1=2.
+\]
+Thus \(|P_X|=3\) and \(F(\{v\})=1\).
+The singleton equality in Lemma~\ref{lem:coverage-surplus}
+gives exactly two private full neighbours at \(v\).
+The pair's two dedicated triples therefore coincide and
+the five full vertices are exhausted by these supports. Each endpoint of the pair has one
+six-neighbour. Each such mark has at least three full neighbours,
+hence meets the common triple and is locked by
+Lemma~\ref{lem:near-tight-common-isolated}. There is therefore
+one common mark, with four full neighbours and no nonroot
+non-full neighbour. In particular it is not one of the isolated
+owner's three marks. Hence \(I\ge4+3\cdot3=13\).
+On the other hand the common triple has at most two six-legs
+per vertex and the two private supports at most three each,
+so \(I\le12\).
+
+If \(a=4,e=2\), equality of the pair charges forces two disjoint
+dedicated common triples \(P_1,P_2\) partitioning \(Q\).
+Each owner has exactly one six-neighbour. For a mark \(s\),
+say that a pair locks \(s\) if it has one of the three geometric
+criteria in Lemma~\ref{lem:near-tight-common-isolated}.
+A mark touching both pairs cannot be locked by either pair
+(its other non-full neighbour would violate isolation).
+It would then have no neighbour in either common triple,
+contrary to VAL. A mark touching just one pair is locked by
+some pair: otherwise it avoids the triple of its own pair and
+meets at most one vertex of the other triple, contrary to its
+three full neighbours. Each pair locks at most one mark, so
+there are exactly two marks, each shared by its own pair.
+They have four full neighbours each and no six-neighbour.
+The full rows have at most two six-legs each, so \(I\le12\).
+Since \(I\ge2w+2\), \(2\le w\le5\).
+For \(3\le w\le5\), the other \(w-2\) vertices each need
+\(9-w\) full neighbours, giving \(I\ge8+(w-2)(9-w)>12\).
+Thus \(w=2\), \(n=12\), contradicting
+Lemma~\ref{lem:even-root-vacancy} at either pair.
+
+\emph{Independent owners.}
+All support weights in Lemma~\ref{lem:coverage-surplus} are now
+one. It gives \(|\Gamma(B)|\ge |B|+2\) whenever \(|B|\ge2\).
+Taking \(B=A\) proves that every full vertex meets an owner.
+For any \(T\subset A\) with \(|A\setminus T|\ge2\), at most
+\(|T|\) full vertices have all their five-neighbours in \(T\),
+by applying the same bound to \(A\setminus T\).
+In particular, if \(a\ge3\), no owner has two private supports;
+a three-six owner is impossible by \cite[Lemma 2.12(1)]{CLMZ}.
+
+Put \(J=e(A,W)\), \(I=e(Q,W)\), \(h=|N(A)\cap W|\)
+and \(K=8-a\).
+The marked-slot inequality, the three-marked bound, and VAL give
+\[
+ a\le8,\qquad J\le2h,\qquad 2w+h\le I\le J+K.
+\]
+For the last upper bound, every full row touches \(A\) and has
+at most \(4-d_A(q)\) six-legs, so their sum is
+\(4(a+2)-(5a-J)=J+K\).
+Since \(h\le w\), the inequalities imply
+\(2w\le h+K\le w+K\), hence \(w\le K\).
+Also \(6w=I+J+2e(G[W])\) and
+\(2e(G[W])\le w(w-1)\); therefore
+\[
+ w(7-w)\le I+J\le 2J+K.
+\]
+If \(w=K>0\), equality forces \(h=w\), \(J=2w\), \(I=3w\),
+and every six-vertex has exactly one six-neighbour; hence \(w\)
+is even. Suppose that \(w>0\).
+
+If a \(Q_4\) exists, its four owners are all-high by
+Section~\ref{sec:saturated}. Then \(J\le(a-4)w\), giving
+\(w(2K-1-w)\le K\). For \(K\ge3\), the minimum of the
+left side on \([1,K]\) is greater than \(K\).
+The case \(K=1\) violates the parity of \(w=K\).
+Thus \(K=2,a=6,w\in\{1,2\}\), and equality gives \(J=2w\);
+the two marked owners each see all of \(W\).
+The total deficit from four owner-slots in full rows is \(2+2w\).
+Each row touching a marked owner has deficit at least \(w\)
+(by saturation when \(w=1\), and
+Proposition~\ref{prop:double-six-q2} when \(w=2\)).
+At least \(5-w\) such rows occur, accounting for all the deficit
+because \(w(5-w)=2+2w\). The other \(3+w\) rows are \(Q_4\)'s
+common to the four all-high owners, contrary to the saturated
+support restriction.
+
+If there is no \(Q_4\) and \(a\ge5\), each owner costs at least
+\(1/3\) and at least \(a-2w\) all-high owners cost at least
+\(2/3\). Hence \(a-w\le3\), giving \(a=5\), \(2\le w\le3\).
+Parity excludes \(w=3=K\). Equality at \(w=2\) makes the sole
+all-high owner have five \(Q_3\) supports, giving ten common
+incidences with the four marked owners, although
+Proposition~\ref{prop:three-high} allows only eight.
+
+If \(a=2\), two owners each with at most two six-neighbours
+have at least two common full supports (since \(|Q|=4\));
+this violates Corollary~\ref{cor:double-six-pair} if one
+has two six-neighbours, and Proposition~\ref{prop:three-high}
+otherwise. Hence both owners have three six-neighbours, since
+the two private supports of either leave only two for the other.
+Their six marks are distinct by
+Corollary~\ref{cor:triple-six-exclusive}, giving
+\(18\le I\le J+K=12\).
+
+For \(a=3,4\) with no \(Q_4\), an owner with one six-neighbour
+and \(j\) triple supports costs at least \(1-j/6\).
+Each triple uses two common incidences, so
+Proposition~\ref{prop:three-high} gives \(j\le a-1\).
+When \(a=3\), a double-six owner cannot have three double
+supports (there are only two other owners, each sharing at most
+one), so it costs at least one. Thus each owner costs at least
+\(2/3\). Equality excludes double-six owners and makes a
+single-six owner have two triples and two doubles; the triples
+already exhaust its common incidences with the two others.
+All are therefore all-high, and \(w(7-w)\le K=5\) is impossible
+for \(1\le w\le5\).
+When \(a=4\), each owner costs at least \(1/2\), hence exactly
+\(1/2\). An all-high owner costs more; a single-six owner
+would need three triples and a double, exceeding its six
+allowed common incidences. All are double-six, with three
+double supports, one shared with each other owner.
+Lemma~\ref{lem:ordinary-shared-six} prohibits a shared six-neighbour
+for such a pair (one common full neighbour and two non-full
+neighbours). Their eight six-neighbour incidences must therefore have
+distinct endpoints in \(W\). Thus \(w\ge8>K=4\), a contradiction.
+
+We conclude \(W=\varnothing\). Each singleton owner has five
+full neighbours, so \(|\Gamma(B)|\ge |B|+2\) for every nonempty
+\(B\subseteq A\). Choose an edge \(uv\) in \(G[Q]\), which
+exists by VAL. After excluding its endpoints, Hall's theorem
+matches \(A\) to \(Q\setminus\{u,v\}\); the sizes are equal.
+Adding \(uv\) gives a perfect matching \(M\).
+Here \(a\le8\), \(|Q|=a+2\), and \(W=\varnothing\), so
+\(n=2a+2\le18\). In \(H=G-M\) the six-vertices
+are precisely \(Q\), of size at most ten.
+Every owner retains four full neighbours, and each
+full row meets at most four owners by VAL. Double counting
+gives at least \(|B|\) full neighbours for each owner subset
+\(B\); these are the only vertices with positive debt.
+The excess of \(H\) is two, so
+Lemma~\ref{lem:six-support-capacity} makes \(H\) six-edge-colourable.
+Restoring \(M\) with colour seven is a contradiction.
+\end{proof}

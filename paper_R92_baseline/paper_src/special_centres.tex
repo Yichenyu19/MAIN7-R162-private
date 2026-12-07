@@ -1,0 +1,122 @@
+\section{Special discharging centres}
+\label{sec:special-centres}
+
+We work after the degree-two case has been excluded. Let \(B\)
+be the set of six-degree vertices adjacent to a cubic vertex
+and \(C\) the set of seven-degree vertices adjacent to a cubic
+vertex and another vertex of degree at most five. Let \(\mu\)
+be the final charge in the discharging of \cite{CLMZ}. Every
+final charge is nonnegative, and a five-degree vertex has
+positive final charge. Call a seven-degree vertex
+\emph{clean} when it has no neighbour of degree at most five.
+
+By Lemma 2.2 of \cite{CLMZ}, at least two neighbours of a cubic are full and have no other neighbour of degree at most five. In particular a cubic belongs to at most one special centre; distinct special centres have distinct cubic ends.
+
+We use two local results proved in Sections~\ref{sec:saturated} and \ref{sec:receivers}.
+A seven-degree support with four low neighbours has four
+five-degree neighbours, and each of the four sees only
+seven-degree neighbours.
+At a real cubic root \(xy\) with \(y\) seven-degree, an edge
+\(yw\) to a full support \(w\notin N(x)\) with at least two
+other low neighbours uses the unique complementary colour
+(Section~\ref{sec:receivers}).
+The receiver theorem used below is proved there.
+
+Suppose that \(s\in B\) is adjacent to a cubic \(x\).
+All five other neighbours of \(s\) have degree seven,
+and at least three do not see \(x\). They are clean by
+the tight-edge path rule. By the clean-vertex discharging
+rule and Proposition 3.2 of \cite{CLMZ}, they each transfer
+a full unit to \(s\). After transferring one to \(x\),
+\(s\) has charge at least two.
+Thus \(S(G)\le2\) implies equality, no other special centre
+and no five-degree vertices. There are precisely three
+clean donors to \(s\). For any donor \(w\), a neighbour
+\(q\ne s\) is seven-degree, by \cite[Lemma 2.4]{CLMZ}.
+If \(q\) is not adjacent to \(x\) and sees a vertex \(v\) of
+degree at most four, the actual path \(x,s,w,q,v\) would
+give \(d(v)\ge5\) by Lemma 2.8. Consequently \(w\)
+can have as neighbours only \(s\), the other two supports
+of \(x\), and the other two clean donors. This contradicts
+degree seven.
+
+Suppose a vertex \(y\in C\) sees \(x\) cubic and \(z\) of
+degree at most four. Its five other neighbours have degree
+seven. At least three of them avoid both \(x,z\) by
+\cite[Lemma 2.6]{CLMZ}; if \(z\) is cubic, applying the
+lemma in both directions gives all five. Such a vertex \(w\)
+is clean: if it had a low neighbour \(v\), then \(v\) is
+distinct from \(x,z,y,w\). The other neighbours of \(x\)
+are full, and \(y\) has only the two low neighbours \(x,z\).
+Thus \(v\) is not adjacent to \(x\) or \(y\), and since
+\(d_G(v)\ge3\), there is a neighbour \(u\) of \(v\) outside
+\(\{x,y,w,v\}\). The actual five-vertex path \(x,y,w,v,u\)
+contradicts Corollary 2.10(2) of \cite{CLMZ}. A different
+special centre \(q\) adjacent to \(w\) has a cubic neighbour
+\(v'\ne x\) by Lemma 2.2. The five distinct vertices
+\(x,y,w,q,v'\) again contradict that corollary. Thus
+each of these clean vertices gives one to \(y\).
+For \(d(z)=4\) its final charge is at least
+\(1-1-1/2+3=5/2\); for \(d(z)=3\) it is at least
+\(1-2+5=4\). Both exceed the available total.
+
+It remains to consider \(k>0\) special vertices adjacent to
+a cubic and a five-degree vertex. Each has five seven-neighbours,
+at least three avoiding both low endpoints by Lemma 2.6.
+Such a neighbour is clean: any other low neighbour would
+extend to a five-vertex path as above, contradicting
+Lemma 2.9 of \cite{CLMZ}.
+Let \(z\) count all clean vertices, so \(z\ge3\).
+The combined final charge on the clean and special
+vertices is \(z-3k/8\): clean donors send only to special
+centres, each of which receives \(1/8\) from its five-owner
+and pays \(1+1/2\) to its low neighbours.
+
+For a five-degree vertex \(v\), let \(c\) count its special
+neighbours and \(n_1\) its ordinary private seven-neighbours.
+We claim
+\begin{equation}
+ \mu(v)\ge c/8+n_1/2+\tfrac1{12}\mathbf1_{c>0}.
+ \label{eq:special-five}
+\end{equation}
+A four-neighbour gives \(c=0\) and the old tight-pair
+bound \(\mu(v)\ge(1+n_1)/2\). Otherwise subtract
+\(c/8+n_1/2\) at the level of edge payments. A special
+neighbour contributes \(1/4\); ordinary full neighbours
+with one, two, three or four low neighbours contribute
+\(1/2,1/2,1/3,1/4\), respectively. With a five-neighbour
+three good full neighbours supply at least \(3/2\);
+with five full neighbours the sum is at least \(5/4\).
+In the remaining cases \(v\) has one, two or three
+six-neighbours. No saturated four-low support is
+incident with \(v\) by Section~\ref{sec:saturated}.
+With three six-neighbours its two full neighbours
+are private and \(c=0\). With two, at most one support
+is special by Proposition~\ref{prop:two-strong};
+at least two supports have at most two low neighbours
+by \cite[Lemma 2.12]{CLMZ}. Hence the adjusted
+payments sum to at least \(1/2+1/3+1/4=13/12\).
+With one six-neighbour, Lemma~\ref{lem:four-strong-arm-budget}
+precludes four special supports, so the four payments
+sum to at least \(1/3+3/4=13/12\).
+Subtracting the initial deficit one proves
+\eqref{eq:special-five}.
+
+Put \(N_{15}=\sum_v n_1(v)\) and let \(h>0\) count
+five-vertices with a special neighbour. Summing charges gives
+\[
+ 12S\ge12z-3k+6N_{15}+h.
+\]
+If \(g\) counts cubics with no special support, there
+are \(2k+3g\) private cubic supports. Each meets a
+clean vertex or a private five-support by
+Theorem~\ref{thm:cubic-receiver-normal}. The clean
+vertices reserve at least \(3k\) slots for the special
+centres. Consequently
+\[
+ 5k+3g\le7z+6N_{15},\qquad
+ 12S\ge5z+2k+3g+h.
+\]
+Twice the first charge inequality plus three times the
+last gives \(60S\ge39z+9g+5h+12N_{15}\ge122\),
+since \(z\ge3,h\ge1\), contradicting \(S\le2\).

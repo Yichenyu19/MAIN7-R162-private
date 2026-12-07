@@ -1,0 +1,144 @@
+\section{The full-high matching case}\label{sec:full-high-matching}
+In the single-five all-high case, \(k=2\) or 3,
+\(|Q|=2k+3\), \(P\le1\), \(k=3\Rightarrow P=0\),
+and all low vertices have only \(Q\)-neighbours.
+The bounds \(2w\le I\le4+2k+P\) and \(I\ge w(7-w)\)
+give \(w\in\{0,1\}\) for \(k=2\) and \(w\in\{1,2,5\}\)
+for \(k=3\) (here \(w>0\) by the three-quartic equality).
+The order is \(n=3k+4+w\).
+We construct a perfect matching at even order and a
+near-perfect matching exposing a six-vertex at odd order.
+For \(k=2\), leave the sole six-vertex exposed if present.
+For \(k=3,w=2\), expose either six-vertex.
+When \(k=3,w=5\), the inequalities give \(I=10\);
+since all six-vertices have only six- and full neighbours,
+\(2e(G[W])=6w-I=20\), so \(W\) is a clique.
+Match four of its vertices internally.
+In every \(k=3\) case exactly one six-vertex remains
+to be covered; match it to a full neighbour \(q_0\) by VAL. Put \(Q'=Q\setminus\{q_0\}\)
+for \(k=3\), and \(Q'=Q\) for \(k=2\).
+
+Let \(L\) be the \(k+1\) low vertices. Their \(4k+5\)
+incidences fill the two slots per full row except for one
+slot. For \(k=2\) the quartics share at least one row
+(at most five double rows meet the five-owner), and at
+most two by Proposition~\ref{prop:quartic}. Hence every
+pair in \(L\) has at least six distinct full neighbours.
+For \(k=3\), the five-owner has no private row, so the
+three double-four rows form a triangle by the same
+proposition. Every pair in \(L\) has at least seven
+full neighbours; every triple has at least eight, since
+only one row has a single low neighbour. In both cases
+\(N(L)=Q\). Consequently
+\[
+ |N(X)\cap Q'|\ge |X|+4\quad( X\subseteq L,\ |X|\ge2),
+ \qquad |N(v)\cap Q'|\ge3\quad(v\in L).
+\]
+Every full row meeting a quartic has at least four full
+neighbours by VAL. For \(k=3\) every row meets a quartic;
+for \(k=2\) a row meeting only the five-owner has at
+least five full neighbours. Thus \(G[Q']\) has minimum
+degree at least three and at least three disjoint edges:
+otherwise a maximum matching has size at most two.
+There are at least two exposed vertices \(u,v\), since
+\(|Q'|\ge7\). Exposed vertices form an independent set.
+For each matched edge \(ab\), at most two of the four
+possible incidences from \(\{u,v\}\) to \(\{a,b\}\) occur:
+three would allow an augmenting path \(u,a,b,v\) or
+\(u,b,a,v\). Thus \(d_{Q'}(u)+d_{Q'}(v)\le4\),
+contrary to the minimum degree three.
+Choose three such edges. Of their three two-edge
+submatchings, at least one leaves a neighbour of every
+low vertex: a low neighbourhood of size at least three
+can be covered by at most one of the three submatchings.
+If all three choices failed, three distinct low vertices
+would have their entire \(Q'\)-neighbourhood in the six
+endpoints, contrary to the displayed inequality.
+Keep the two chosen edges. Hall matches \(L\) to the
+remaining \(k+1\) full vertices by the same inequality.
+Together these edges give the required matching \(M\).
+
+Put \(H=G-M\). The matching cases give these orders
+and six-vertex counts:
+\[
+\begin{array}{c|ccccc}
+(k,w)&(2,0)&(2,1)&(3,1)&(3,2)&(3,5)\\ \hline
+|V(H)|&10&11&14&15&18\\
+|V_6(H)|&7&8&9&10&9
+\end{array}
+\]
+Indeed every original full vertex is matched; an
+additional six-vertex in \(H\) occurs exactly when a
+six-vertex of \(G\) is exposed at odd order.
+Thus every six-critical subgraph of \(H\) is in the
+bounded density range of Section~\ref{sec:six-payment-gate}.
+All vertices of \(Q\) are covered by \(M\)
+and hence are full in \(H\). The original quartics have debt
+two and the original five-owner \(x\) has debt one.
+Lemma~\ref{lem:single-owner-robust} applies with \(h=5\)
+and \(k\le3\), so their retained full neighbourhoods meet
+every joint debt. Vertices of degree five have zero debt;
+an exposed six-vertex, when present, is full.
+Thus the integer support condition of
+Lemma~\ref{lem:six-support-capacity} holds. For a perfect matching, the excess is
+\(2e(H)-5n=S+n-2|M|=2\), and the lemma makes \(H\)
+six-edge-colourable. Restoring \(M\) in colour seven
+contradicts criticality, completing the even case.
+
+Suppose \(n\) is odd. The \(k+1\) low vertices are matched
+to \(Q\), so at most \(k+2\) vertices of \(Q\) remain
+available for matching internally. Thus
+\[
+ m_Q:=|M\cap E(G[Q])|
+ \le\left\lfloor\frac{k+2}{2}\right\rfloor=2.             \tag{1}
+\]
+Every \(q\in Q\) has at least four \(Q\)-neighbours,
+by VAL if it meets a quartic, and otherwise because
+at most the five-vertex and two six-vertices lie outside
+\(Q\). A component of \(H[Q]\) of order \(j\le3\) would
+require at least \(5-j\ge2\) deleted cross-edges at
+each of its vertices; a component of order four would
+require four distinct deleted cross-edges, contradicting
+(1). Since \(|Q|\le9\), \(H[Q]\) is connected. The exposed
+vertex \(e\) has no low neighbour and at most one
+six-neighbour, so it retains at least five \(Q\)-edges.
+The other six-vertex, if present, also has at least five
+original \(Q\)-neighbours and loses at most one such edge.
+Thus \(Q_H=V_6(H)=Q\cup\{e\}\) is connected.
+Every nonfull vertex has strict support:
+\[
+\begin{aligned}
+(d_H,d_{Q_H})&=(3,3) &&\text{on quartics},\\
+&=(4,4) &&\text{on }x,\\
+&=(5,\ge4) &&\text{on the other six-vertex, if present}.
+\end{aligned}
+\]
+The near-perfect matching gives
+\(2e(H)-5n=S+n-2|M|=3\), so the odd-order conclusion
+of Lemma~\ref{lem:six-support-capacity} forces every
+six-critical subgraph of \(H\) to equal \(H\).
+
+It remains to show that \(H\) is not six-critical.
+Let \(s\) count the \(Q\)-rows with exactly one retained
+low leg to \(x\) or a quartic. There are \(4+3k\)
+retained low incidences and at most two per row, giving
+\[
+ 4+3k\le2|Q|-s,\qquad s\le k+2.                           \tag{2}
+\]
+By CLMZ Lemma~2.2, each cubic in \(H\) has two distinct
+six-neighbours whose only neighbour of degree at most four
+is that cubic.
+They give \(2k\) distinct single-low rows, none adjacent
+to \(x\). If \(k=3\), then \(2k>k+2\), contradicting (2).
+If \(k=2\), (2) forces \(s=4\), all four singleton rows
+being used by the two cubics. The four retained full
+neighbours of \(x\) therefore lie among rows with two
+low legs. They are distinct, so there are at least four
+double rows in addition to the four singleton rows.
+But \(|Q|=7\). This is again a contradiction.
+Hence \(H\) is not six-critical.
+If \(H\) were not six-edge-colourable,
+its edge-minimal non-colourable subgraph would be
+six-critical and therefore equal to \(H\), a contradiction.
+Thus \(H\) is six-edge-colourable and \(M\) receives
+colour seven.

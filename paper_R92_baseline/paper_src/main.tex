@@ -1,0 +1,185 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={The average degree of 7-critical graphs},pdfsubject={MAIN7-C-R92-INDEPENDENT-REVIEW-20261205}}
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newcommand{\ed}[1]{e(#1)}
+\newcommand{\defect}[2]{\kappa_{#1}(#2)}
+\newcommand{\N}{N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\miss}{\overline{\varphi}}
+\title[Average degree of \(7\)-critical graphs]{The average degree of \(7\)-critical graphs}
+\date{5 December 2026}
+\subjclass[2020]{05C15, 05C70}
+\keywords{edge colouring, critical graph, Kempe chain, matching}
+\begin{document}
+\begin{abstract}
+We prove the bound \(e(G)\ge 3|V(G)|+2\) for simple
+\(7\)-edge-critical graphs. Starting from the discharging of Cao, Luo,
+Miao and Zhao, we exclude the two possible small values of the degree
+excess. Two types of arguments are used. Complete two-colour exchanges
+restore edges at explicitly specified vertices, and matchings lower
+the maximum degree so that density bounds for critical subgraphs
+can be applied using integer neighbourhood capacity.
+\end{abstract}
+\maketitle
+
+\section{The theorem and notation}
+A graph is \(D\)-critical if it is finite, simple and connected,
+has maximum degree \(D\), is not \(D\)-edge-colourable, and becomes
+\(D\)-edge-colourable after deletion of any single edge.
+We write \(n=|V(G)|\), \(m=|E(G)|\), \(V_i=\{v:d_G(v)=i\}\),
+\(Q=V_7\), \(W=V_6\), and \(S=2m-6n\).
+Write \(n_i=|V_i|\), \(N(X)=\bigcup_{x\in X}N(x)\),
+\(d_X(v)=|N(v)\cap X|\), and \(e(X,Y)\) for the number of
+edges between disjoint vertex sets. For final charges put
+\(\mu(X)=\sum_{x\in X}\mu(x)\).
+VAL denotes Vizing's adjacency lemma, in particular
+\cite[Lemma 2.1]{CLMZ}. A full vertex means a vertex of maximum
+degree in the graph under consideration.
+
+\begin{theorem}\label{thm:main}
+Every \(7\)-critical graph \(G\) satisfies
+\[
+                        |E(G)|\ \ge\ 3|V(G)|+2 .
+\]
+\end{theorem}
+The average-degree conjecture for \(D=7\) asks for \(2m\ge6n+3\).
+The left-hand side and \(6n\) are even, so this is equivalent to
+Theorem~\ref{thm:main}. By \cite[Theorem 3.1]{CLMZ}, \(S\ge0\),
+and it is enough to consider \(S\in\{0,2\}\).
+
+We use the charges of \cite[Section 3]{CLMZ}. Each vertex starts with
+charge \(d_G(v)-6\), the final charges \(\mu(v)\) are nonnegative,
+and they sum to \(S\). A vertex of degree seven with a neighbour of
+degree two is of type \(A\). Once degree two is excluded, the special
+vertices are type \(B\), a vertex of degree six adjacent to a cubic
+vertex, and type \(C\), a vertex of degree seven adjacent to a cubic
+vertex and to another vertex of degree at most five. For an ordinary
+vertex of degree seven, \(Q_i\) denotes the type with exactly \(i\)
+neighbours of degree at most five. We write \(Z=Q_0\). Once the
+special vertices are absent, each cubic vertex has three private
+neighbours of degree seven, meaning that each of those neighbours
+has exactly one low neighbour. An ordinary vertex with \(i>0\) low
+neighbours distributes a unit of charge equally to them.
+The tight \(4\)-\(5\) pair has the additional half-unit transfer of
+rule R5. For a degree-five vertex with no degree-five neighbour
+in the ordinary region (no degree-two vertex, special centre
+or four--five edge), the bounds for \(0,1,2,3\) six-neighbours
+are respectively \(1/4,1/3,1/3,1\).
+For zero six-neighbours the five payments are at least
+\(1/4\) each. For one six-neighbour, the saturated-support
+theorem of Section~\ref{sec:saturated} excludes a \(Q_4\)
+at this owner, so the four payments are at least \(1/3\)
+each. With two six-neighbours, \cite[Lemma 2.12(2)]{CLMZ}
+gives two payments at least \(1/2\), and saturation gives
+the remaining payment at least \(1/3\). With three
+six-neighbours both supports are private by
+\cite[Lemma 2.12(1)]{CLMZ}. These estimates subtract the
+initial unit deficit. The \(1/3\) bounds thus use the
+charge-independent saturation theorem, not just the
+published discharging inequalities.
+A degree-five vertex with a degree-five neighbour has
+charge at least \(1/2\) by the associated adjacency
+restrictions in \cite[Lemma 2.11]{CLMZ}.
+
+Given a proper edge-colouring \(\varphi\), let \(\miss(v)\) be the
+colours absent at \(v\). A two-colour exchange switches the colours
+on an entire connected component of the graph of those two colours. For the terminology and elementarity of multifans, Kierstead paths and brooms we use \cite[Lemmas 5.1, 5.3 and 5.5]{CLMZ}.
+In such a component the only vertices whose absent-colour sets can
+change are the endpoints of a nontrivial path. At an isolated vertex
+missing both colours, either may be selected for an uncoloured
+incident edge, subject to the other endpoint. For a colouring of
+\(G-xy\), the complete path in colours \(a\in\miss(x)\) and
+\(b\in\miss(y)\) joins \(x\) to \(y\), since otherwise an exchange
+would permit colouring \(xy\). In restoring deleted vertices,
+assignments to absent edges will always be distinguished from the
+colours of edges still present.
+
+We use rooted colour deletion. In a \(D\)-colouring \(\varphi\) of
+\(G-xy\), retain the colour set \(K\), with \(k=|K|\ge1\), and the
+edge \(xy\). Let \(H\) be the resulting graph. Properness gives
+\[
+ d_H(v)=k-|K\cap\miss(v)|+\mathbf{1}_{v\in\{x,y\}} .
+\]
+Consequently \(\Delta(H)\le k\) exactly when \(K\) contains a
+missing colour at each root endpoint. In each application below
+we delete colours present at both endpoints in the current table,
+so this condition holds. The restricted table colours \(H-xy\)
+with \(k\) colours. A \(k\)-colouring of \(H\) would extend to \(G\)
+by giving each deleted matching its own colour. Thus an edge-minimal
+non-\(k\)-colourable subgraph of \(H\) contains \(xy\); after isolated
+vertices are discarded it is connected and \(k\)-critical by
+Vizing's theorem. An exchange or root change uses the new table for
+this argument.
+
+A graph of maximum degree \(D\) and order \(n\) is overfull if
+\(e(G)>D\lfloor n/2\rfloor\). Our counterexample would have \(n\ge8\),
+\(m\le3n+1\), and is non-overfull: the inequality follows directly
+for even \(n\), and for odd \(n\) from \(n\ge9\).
+Every proper subgraph is seven-edge-colourable by criticality, so it cannot contain a seven-overfull subgraph.
+
+\input{two_vertices}
+\input{special_centres}
+\input{no_degree_five}
+\input{minimum_degree_five}
+\input{tight_pair}
+
+\input{widecore}
+
+\paragraph{Order of mathematical dependencies.}
+The saturation and restoration arguments are local
+colouring results, independent of the small-excess
+classification. In particular the five-charge estimates
+do not use that classification. The pure cubic receiver
+argument is independent of the mixed region.
+In the mixed region, the charge and quartic reductions
+give the exact budget; the exclusion of half-unit total
+five-charge uses the strong-arm bound before the
+receiver deductions. The marked-slot bounds and the
+two local strong-arm exclusions precede coverage surplus.
+The minimum-five case uses coverage surplus only with
+no mixed supports, where the two mixed-support exclusions
+are vacuous. Thus it needs none of the mixed terminal
+classification, which can subsequently invoke the
+already established minimum-five case. The support gate
+is independent of those classifications.
+
+\section{Conclusion of the proof}
+If a counterexample has degree-two vertices, the exclusion in
+Section~\ref{sec:degree-two} applies. The special-centre argument
+then removes \(B,C\). If there are no five-vertices,
+Section~\ref{sec:no-five} rules the graph out for either excess.
+In the remaining case positivity of the five-charge gives \(S=2\).
+The minimum-degree case is Section~\ref{sec:minimum-five}.
+With minimum degree below five, a \(4\)-\(5\) edge is excluded
+by Section~\ref{sec:tight-pair}, after which the complete charge
+and matching analysis of Section~\ref{sec:widecore} applies.
+This proves Theorem~\ref{thm:main}.
+
+\appendix
+
+\input{balanced_restoration}
+\input{saturated_and_quartic}
+\input{receivers}
+\input{common_neighbours}
+\input{private_six}
+\input{shared_six}
+\input{arm_capacity}
+\input{recovery_free}
+\input{ordinary_capacity}
+\input{cut}
+\input{full_high_matching}
+\input{six_payment_gate}
+
+\input{cubic_tails}
+
+\input{bibliography}
+\end{document}

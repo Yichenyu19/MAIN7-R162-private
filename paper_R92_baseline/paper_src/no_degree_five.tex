@@ -1,0 +1,125 @@
+\section{Graphs without degree-five vertices}\label{sec:no-five}
+
+Assume there are no degree-two or degree-five vertices and no special
+vertices. Let \(g=n_3\), and \(L_x\) be the three private full supports
+of a cubic \(x\); put \(L=\bigcup_x L_x\). Write \(Z\) for the clean
+vertices and \(z=|Z|\). Each cubic support has at most one six-neighbour.
+
+\subsection{Capacity of the cubic triples}\label{subsec:cubic-capacity}
+In a true cubic--full root table the remote cubic ends
+on \(A\)-stems have pairwise disjoint four-colour missing
+sets, by the proof of Theorem~\ref{thm:cubic-receiver-normal}.
+Thus at most one such stem and one complementary
+stem can reach other cubic supports. If a six-neighbour
+uses the complementary stem, only the first is available.
+If it uses an \(A\)-stem, its five occupied links exclude
+any such cubic \(A\)-stem by Lemma~\ref{lem:cubic-link-slots}.
+So a six-neighbour leaves room for at most one remote
+cubic support. A multi-low remote support must use the
+complementary stem by Lemma~\ref{lem:receiver-normal}.
+
+\subsection{A common quartic charge equality}
+\begin{lemma}[Marked quartic budget]\label{lem:marked-quartic-budget}
+In a seven-critical graph with no degree-two vertices,
+special centres or \(4\)--\(5\) edge, let \(p\) be a quartic having \(j>0\) six-neighbours and \(c\)
+private full supports. Then \(z+\mu(p)\ge2\).
+If \(S\le2\), all its full supports are private, \(z=j\),
+\(\mu(p)=2-j\), and every six-neighbour sees all of \(Z\)
+and all the private supports of \(p\).
+\end{lemma}
+\begin{proof}
+By \cite[Lemma 2.11]{CLMZ} a six-neighbour has four good full
+neighbours, each either clean or a private support of \(p\).
+Thus \(z\ge4-c\). The ordinary payments give
+\(\mu(p)\ge c-2\), strictly if a nonprivate full support
+exists. Thus \(z+\mu(p)\ge2\).
+If \(S\le2\), nonnegativity and the unit clean charges
+give \(2\ge S\ge z+\mu(p)\ge2\).
+Equality implies \(c=4-j\), \(z=4-c\), and all the four
+good neighbours must be precisely the indicated set.
+\end{proof}
+
+In the present no-five region, any quartic having only full
+neighbours has charge at least one. Indeed a triple support
+forces three private supports by \cite[Lemma 2.5(2)]{CLMZ},
+giving charge at least \(4/3\). Without a triple support
+there are at least two private supports by
+Section~\ref{sec:quartic-support}, and the others give at
+least half a unit each.
+
+\subsection{Quartics with a six-neighbour}
+If such a quartic exists, Lemma~\ref{lem:marked-quartic-budget}
+exhausts \(S\). All quartics have a six-neighbour, all have
+the same number \(j=z\in\{1,2\}\), and every full support
+of a quartic is private. If \(j=1\), each quartic has charge
+one, so there is only one.
+
+Fix a marked quartic \(p\) and a six-neighbour \(s\).
+For \(U\subseteq N(s)\setminus\{p\}\) consisting of full
+vertices, use a true \(ps\)-root table and delete the
+complementary matching \(\gamma\) and restore \(ps\).
+In the resulting host the root degrees are three and five.
+In every edge-minimal non-six-colourable subgraph both
+root degrees attain these host degrees by VAL, so both
+retained root stars are present. Any retained full
+neighbour of \(s\) is full in this subgraph by tight-root
+adjacency, and retains all its host edges. Consider vertices
+\(y\) outside \(U\cup\{p,s\}\) with at least two neighbours
+in \(U\), either six-vertices presenting \(\gamma\), or
+private cubic supports with retained owner edges.
+Every path \(s,u,y\), \(u\in U\), must lose an edge:
+if both edges survive, the four distinct vertices
+\(p,s,u,y\) form a tight-root path in the kernel.
+Since the two roots are non-full, the tight-path rule
+makes \(y\) full there, impossible for a six-vertex
+presenting \(\gamma\), whose host degree is five.
+For a private cubic support \(y\), its full kernel degree
+keeps its retained owner edge, and extending the path
+to its cubic owner gives kernel degree at least four
+there by \cite[Lemma 2.8]{CLMZ}, also impossible. Thus each such \(y\)
+has exactly two \(U\)-neighbours, the same vertex
+\(u_*\) with \(su_*=\gamma\) and a distinct other
+neighbour joined to \(y\) by \(\gamma\). Their number
+is at most \(|U|-1\).
+
+For \(j=2\), the six-neighbours of distinct quartics
+are disjoint by \cite[Lemma 2.5(3)]{CLMZ}, and all see
+both clean vertices. If two quartics exist, activate
+at least two of the other three six-neighbours by
+Lemma~\ref{lem:vacancy-clearing}. With \(U=Z\) this
+violates the bound. Hence \(p\) is the unique quartic.
+
+Now let \(U\) consist of \(Z\) and the private supports
+of \(p\); \(Q=L\cup U\), \(|U|=4\), and \(s\) sees \(U\).
+Suppose there is a cubic \(x\). Every member of its triple
+has at least two \(U\)-neighbours by
+Corollary~\ref{cor:two-receivers}. By
+Lemma~\ref{lem:quartic-receiver-upgrade}, a member having
+exactly two must have both in \(Z\).
+In any true \(ps\)-root table, at least two members of the
+triple retain their owner edges, since the deleted colour
+is a matching. The preceding path obstruction requires each
+of these two members to have exactly two \(U\)-neighbours,
+the same deleted-root-leg vertex \(u_*\) and a distinct second
+vertex for each member. But each of their two-neighbour sets
+must be \(Z\), which has at most two vertices. This is
+impossible: if \(|Z|=1\) there is no such pair, and if
+\(|Z|=2\) both second vertices coincide.
+Thus there is no cubic. Now \(Q=U\) has only four vertices,
+whereas a private quartic support needs four \emph{other}
+full neighbours by VAL, again impossible.
+
+\subsection{Quartics with only full neighbours}
+If any quartics remain, there are at most two by their
+unit charge lower bound. With just one, all its supports
+are private and its charge is two; with two, their charges
+exhaust two. Hence \(Z=\varnothing\); the general
+receiver theorem excludes cubics. With just one quartic
+there are only four full vertices, insufficient by VAL.
+With two, \(p,p'\), each has exactly two private and two
+shared supports, so there are six full vertices. A shared
+support \(a\) has at least four full neighbours, hence
+at least two of the three other neighbours of \(p'\).
+This contradicts \cite[Lemma 2.6]{CLMZ} on \(p,a,p'\).
+
+\input{no_five_pure_cubic_parity}

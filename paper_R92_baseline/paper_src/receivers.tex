@@ -1,0 +1,432 @@
+\section{Receivers of cubic supports}\label{sec:receivers}
+
+\begin{lemma}[Remote supports and link slots]\label{lem:receiver-normal}\label{lem:cubic-link-slots}
+Let \(D\ge7\) and let \(G\) be a simple \(D\)-critical graph.
+Let \(xy\) be an edge with \(d(x)=3,d(y)=D\). In a true
+colouring of \(G-xy\), write \(A=\miss(x)\),
+\(\miss(y)=\{\beta\}\), and let \(\gamma\) be the remaining
+colour. If a full neighbour \(w\) of \(y\), not adjacent to
+\(x\), has two neighbours of degree at most \(D-2\), then
+\(yw\) has colour \(\gamma\).
+If a full neighbour \(w\notin N(x)\) has stem \(yw=c\in A\)
+and a neighbour \(z\) of degree at most \(D-3\), this is its unique low
+neighbour, \(wz=\gamma\), and every colour in
+\(\miss(z)\setminus\{c\}\) links \(z\) in that colour
+and \(\gamma\) to its missing root.
+A non-full neighbour \(s\ne x\) of \(y\) with stem
+\(c\in A\) has degree \(D-1\), misses \(\gamma\),
+and occupies the links in \(U\setminus\{c\}\), where
+\(U=A\cup\{\beta\}\).
+\end{lemma}
+\begin{proof}
+Suppose \(yw=c\in A\), and put \(U=A\cup\{\beta\}\).
+For every \(m\in A\) the complete \((m,\beta)\) root path
+has endpoints \(x,y\); exchanges from other endpoints avoid
+both roots. Such exchanges preserve \(c\), all root deficits
+and every \(\gamma\)-edge.
+
+Delete the actual \(\gamma\)-matching, retaining \(xy\).
+A critical kernel contains the root and has tight root
+degrees \(2,D-1\). Both root stars are retained, and every
+non-root neighbour of \(y\) is full in the kernel.
+Consequently if a low arm \(wz=g\ne\gamma\) is retained,
+the tight path \(x,y,w,z\) gives
+\[
+ d_G(z)=D-2,\qquad \miss(z)=\{\gamma,\delta\}.
+\]
+For each \(m\in U\setminus\{c,g,\delta\}\) the
+\((m,\gamma)\)-component from \(z\) must reach the root
+missing \(m\). Otherwise a separated exchange preserves
+the stem and arm but makes \(z\) present \(\gamma\),
+contradicting the same projection. These linking sets at
+distinct ends are disjoint.
+
+Normalize \(\delta\) to \(c\): if \(\delta\notin
+\{c,\beta\}\), exchange \((\delta,\beta)\) from \(z\);
+if now \(\delta=\beta\), exchange \((c,\beta)\) from \(z\).
+These protected moves keep the stem fixed and all
+non-\(\gamma\) arms non-\(\gamma\). The normalized arm uses at least \(D-3\) linking colours.
+In particular \(g\ne\beta\): otherwise \(y,w,z\) is the
+entire \((c,\beta)\) path from \(y\), wrongly ending at \(z\).
+
+Suppose a second non-\(\gamma\) low arm \(wv=h\) exists.
+Write \(\miss(v)=\{\gamma,\eta\}\). The two arms require at least \(2D-7>D-2=|U\setminus\{c\}|\)
+distinct links, impossible.
+Thus in all degrees considered there cannot be two
+non-\(\gamma\) low arms. The second low arm must have
+colour \(\gamma\), say \(wv=\gamma\).
+In the normalized table, every missing colour of \(v\)
+outside \(\{c,g\}\) would allow a separated exchange
+creating a second non-\(\gamma\) low arm. Hence
+\(\miss(v)=\{c,g\}\).
+
+As \(g\ne\beta\), exchange \((g,\beta)\) from \(v\),
+avoiding the roots. The missing set at \(z\) is unchanged and \(v\)
+now misses \(c,\beta\). Unless the non-\(\gamma\) arm
+changes to \(\beta\), this contradicts the same missing-set
+restriction. If it does change, the two-edge root-path
+contradiction applies. This proves the first assertion.
+For any of the indicated \(A\)-stems, the same tight projection
+forces a retained low arm to have end degree at least
+\(D-2\), and a retained nonroot stem to have full end.
+Thus \(wz=\gamma\) in the indicated low-arm case, and
+\(s\) misses \(\gamma\) at degree \(D-1\).
+A separated \((m,\gamma)\)-exchange, \(m\ne c\), preserves
+the stem but violates these necessities. The links for
+different endpoints use distinct slots.
+\end{proof}
+
+\begin{lemma}[Fixed complementary stem]\label{lem:fixed-complement}
+Let \(G\) be a simple \(D\)-critical graph, \(D\ge7\), with
+\(d(x)=3,d(y)=D\) and \(xy\in E(G)\). Suppose \(s\ne x\)
+is a non-full neighbour of \(y\). If \(d(s)\le D-2\), or
+\(d(s)=D-1\) and \(s\) has a non-full neighbour outside
+\(\{x,y\}\), then in every \(G-xy\) colouring \(ys\) uses
+the unique complementary colour \(\gamma\).
+\end{lemma}
+\begin{proof}
+Write \(A=\miss(x),\ \miss(y)=\{\beta\}\). If \(ys\)
+uses a colour in \(A\), the fan \((y;x,s)\) is elementary,
+so \(s\) misses only \(\gamma\). This excludes \(d(s)\le D-2\).
+For the second case let \(u\notin\{x,y\}\) be the specified
+non-full neighbour of \(s\). The edge \(su\) uses a colour
+in \(A\cup\{\beta\}\), so \(x,y,s,u\) is an elementary
+Kierstead path by \cite[Lemma 5.3]{CLMZ}. The first three
+vertices already miss all \(D\) colours, impossible at \(u\).
+\end{proof}
+
+\begin{lemma}[Locked complementary capacity]\label{lem:locked-complement-plus}\label{thm:locked-complement-budget}
+Let \(G\) be \(D\)-critical, \(D\ge7\), and let \(xy\)
+be a root with \(d(x)=3,d(y)=D\).
+Write \(\gamma\) for the sole colour present at both
+roots in a colouring of \(G-xy\).
+Suppose a fixed edge \(ys\), \(s\ne x\), has colour
+\(\gamma\) in every root colouring. Put \(k=d(s)\le D\).
+Let \(T\) be the set of distinct vertices \(z\notin\{x,y,s\}\)
+of degree at most \(D-2\) admitting a path \(x,y,p,z\)
+with \(d(p)=D\) and \(p\ne s\). Then
+\[
+                 \sum_{z\in T}(D-d(z))\le k-1.
+\]
+\end{lemma}
+\begin{proof}
+Use the cubic root notation \(A,\beta,U,\gamma\).
+For each \(m\in U\) the root missing \(m\) has at most
+one other endpoint on its \((m,\gamma)\)-path.
+Call a link to that endpoint an \(m\)-link.
+An exchange at an external endpoint separated from
+the root missing \(m\) preserves the root deficits.
+It must avoid \(y\), since otherwise it changes the
+universally locked edge \(ys\).
+Thus all \(D-k\) missing colours of \(s\) are links.
+
+For each \(z\in T\), fix a witnessing \(p\).
+Deleting the actual \(\gamma\)-matching and retaining
+\(xy\) yields a true critical kernel containing \(xy\).
+The root degrees are tight, \(2,D-1\), so the root
+stars are retained and \(p\) is full in the kernel.
+If \(pz\) is not coloured \(\gamma\), Lemma~2.4 of
+\cite{CLMZ} forces \(d(z)=D-2\) and \(z\) to miss
+\(\gamma\).
+Consequently at any \(z\) of degree at most \(D-3\),
+the edge \(pz\) has colour \(\gamma\), and every missing
+colour is a link: a separated exchange changes \(pz\)
+but preserves the stem \(yp\), violating the projection.
+
+If no vertex of \(T\) misses \(\gamma\) in any table,
+all its missing colours are links, since otherwise a
+separated exchange creates such a vertex. Counting
+with the links at \(s\) proves the bound.
+Otherwise take a table with \(z_0\in T\) missing
+\(\{\gamma,\delta\}\) at degree \(D-2\).
+Write \(g\) for the colour of its arm \(pz_0\).
+Every colour of \(U\setminus\{\delta,g\}\) is a link
+at \(z_0\): otherwise a separated exchange makes it
+present \(\gamma\) while preserving the arm and stem.
+These \(D-3\) links exclude any second vertex missing
+\(\gamma\), since \(2(D-3)>D-1\).
+At most \(k-D+2\le2\) links remain.
+Any other vertex of \(T\) must therefore have degree
+\(D-2\) and present \(\gamma\).
+A missing colour \(m\) there can fail to be a link
+only if the exchange simultaneously makes \(z_0\)
+present \(\gamma\); it must end at \(z_0\).
+The only possible \(m\) is \(g\), as \(z_0\) already
+has all other links and misses \(\delta\).
+At most one other endpoint can use this exception.
+Hence \(2|T\setminus\{z_0\}|-1\le2\), so
+\(|T|\le2\). Its total deficit is at most four,
+which is at most \(k-1\) because \(k\ge D-2\).
+\end{proof}
+
+\begin{lemma}[Complementary vacancies]\label{lem:vacancy-clearing}
+Fix pairwise disjoint root missing sets in a proper
+\(D\)-colouring, with union \(C\) and complement \(R\).
+For nonroot targets \(T\), complete exchanges preserving
+the root missing sets give a table with
+\[
+ b_c\le b_m+1\quad(c\in R,\ m\in C),
+\]
+where \(b_i\) counts targets missing \(i\). Any specified
+targets initially presenting at least one colour of \(R\)
+may retain that property.
+
+If \(R=\{\gamma\}\) at a true root, any set of at most
+\(D\) nonroot \((D-1)\)-targets admits simultaneous
+\(\gamma\)-presence except for at most one target.
+A universally \(\gamma\)-missing nonroot \((D-1)\)-vertex
+\(t\) links in \((m,\gamma)\) to the root missing \(m\)
+for every \(m\in C\); it is unique, and any at most
+\(D-1\) other such targets can simultaneously present \(\gamma\).
+\end{lemma}
+\begin{proof}
+Minimize \(\sum_{c\in R}b_c\) subject to the preservations.
+A target missing \(c\) and presenting \(m\) must be linked
+in \((c,m)\) to the root missing \(m\) or a target missing
+\(m\) and presenting \(c\); otherwise switching strictly
+lowers the sum without losing protected \(R\)-presence.
+Count opposite endpoints and add targets missing both.
+For singleton \(R\), \(b_\gamma\ge2\) requires \(D+1\)
+target vacancies. A separated exchange from \(t\) would
+violate its universal vacancy. Including \(t\) among the
+targets proves uniqueness and the last assertion.
+\end{proof}
+
+\begin{lemma}[Near-tight vacancy and isolation]
+\label{lem:near-tight-triangle}\label{lem:near-tight-common-isolated}
+Let \(xy\) be an edge of a simple \(D\)-critical graph with
+\(d(x),d(y)<D\) and \(d(x)+d(y)=D+3\).
+Consider nonroot non-full vertices \(s\) for which no matching
+meets all paths of length one or two from \(\{x,y\}\) to \(s\)
+with no internal root. There is at most one such \(s\);
+it has degree \(D-1\) and universally misses the complementary
+colour \(\gamma\) in true \(xy\)-root tables.
+This applies to a common neighbour, a triangle with an adjacent
+root, or a vertex adjacent to two common neighbours of the roots.
+If such an \(s\) is adjacent to a root, all its nonroot
+neighbours are full.
+\end{lemma}
+\begin{proof}
+Delete the common present matching and retain \(xy\) in a
+true \((D-1)\)-critical kernel. Its roots attain the tight
+degrees \(d(x)-1,d(y)-1\), so both retained stars survive.
+A surviving short path forces \(s\) full by VAL and
+\cite[Lemma 2.4]{CLMZ} (a retained intermediate vertex
+is full and retains its entire host star). Hence \(s\) has
+degree \(D-1\) and misses \(\gamma\). The three stated criteria guarantee such
+a path: in the third, each intermediate common neighbour
+retains a root leg, and at most one last leg is deleted.
+If \(s\) is root-adjacent, its entire star survives and
+the same tight path rule forces every nonroot neighbour
+full in the kernel. Any non-full such neighbour in \(G\)
+would also universally miss \(\gamma\).
+Lemma~\ref{lem:vacancy-clearing} gives both uniqueness
+and the asserted isolation.
+\end{proof}
+
+\begin{theorem}[Receivers in degree seven]\label{thm:cubic-receiver-normal}
+In a seven-critical graph let \(y\) be a full neighbour
+of a cubic \(x\). Let \(R_\tau\), for \(\tau=3,4\), be
+the clean vertices and the full supports with exactly
+one neighbour of degree at most five, of degree greater
+than \(\tau\). Then
+\[
+ |N(y)\cap R_3|\ge2,\qquad |N(y)\cap R_4|\ge1.
+\]
+If \(y\) has another non-full neighbour, both bounds
+are at least two.
+\end{theorem}
+\begin{proof}
+In a true root table at most two neighbours of \(y\)
+are other supports of \(x\), and at most one other
+non-full neighbour \(s\) exists.
+A remote nonreceiver on an \(A\)-stem has a unique
+low end presenting \(\gamma\), by
+Lemma~\ref{lem:cubic-link-slots}; distinct stems give
+distinct ends. Their \emph{whole} missing sets are
+pairwise disjoint: each missing \(\beta\) is a link to
+\(y\). If two ends miss the same \(m\in A\), exchange
+their root-disjoint \((m,\beta)\)-components wherever
+they present \(\beta\), a common component just once.
+Both now miss \(\beta\), while the stems and arms are
+unchanged. They cannot both be linked to \(y\).
+
+If \(s\) is absent, the six covered colours therefore
+allow at most \(\lfloor6/(7-\tau)\rfloor\) such bad
+\(A\)-stems, and at most one further bad \(\gamma\)-stem.
+Together with the two same-group supports this gives
+the stated bounds.
+
+If \(s\) exists and some table has its stem in \(A\),
+it occupies five slots, so no remote \(A\)-stem can
+be bad for either threshold. There are at least
+\(5-2-1=2\) receivers. Otherwise \(ys\) is universally
+complementary. It suffices to prove the stronger bound for \(\tau=4\),
+since \(R_4\subseteq R_3\). Every remote nonreceiver then has
+an \(A\)-stem and a unique low end \(z\) of degree at most four.
+By remoteness \(z\ne x\). Also \(z\ne s\): otherwise the
+remote support \(w\) gives the triangle \(yws\), whereas
+\cite[Lemma 2.6]{CLMZ} on \(x,y,s\) forbids a common
+neighbour of \(y,s\) when \(d(s)\le4\).
+The distinct ends therefore satisfy all the hypotheses on
+\(T\) in Theorem~\ref{thm:locked-complement-budget}; their
+total deficit is at most \(d(s)-1\le5\).
+Each deficit is at least three. There is at most one
+such stem, so there are at least two receivers in \(R_4\)
+and hence in \(R_3\).
+\end{proof}
+
+\begin{corollary}\label{cor:two-receivers}
+In a seven-critical graph every full neighbour of a cubic
+has at least two clean, private quartic or private
+five-support neighbours. If it has another non-full
+neighbour, at least two are clean or private five-supports.
+\end{corollary}
+
+\begin{corollary}[Three receivers at a rigid cubic support]
+\label{cor:three-rigid-receivers}
+In degree seven let \(y\) be a private support of a cubic \(x\),
+adjacent to a six-vertex \(s\) with another non-full neighbour
+outside \(\{x,y\}\).
+If there is at most one clean vertex, then \(y\)
+has at least three neighbours among the clean, private
+quartic and private five-supports.
+\end{corollary}
+\begin{proof}
+Since \(y\) has another non-full neighbour,
+Corollary~\ref{cor:two-receivers} gives two clean or private
+five-support neighbours, so at least one is private-five.
+Let \(u\) be its five-owner. Lemma~\ref{lem:fixed-complement}
+locks \(ys\), so Theorem~\ref{thm:locked-complement-budget}
+with \(k=6\) forbids any further low end of degree at most
+three (its weight together with \(u\)'s is at least six).
+Every remote full neighbour of \(y\), that is, one not
+adjacent to \(x\), is therefore clean or a private quartic
+or five-support: a remote multi-low support would force
+its stem to be \(\gamma\) by Lemma~\ref{lem:receiver-normal}.
+VAL leaves five full neighbours besides \(x,s\); at most
+two are adjacent to \(x\). This proves the result.
+\end{proof}
+
+In particular, when there are at most one clean vertex
+and at most two receivers in total, no private cubic
+support meets a rigid six-vertex.
+
+For the following ordinary-region counts let \(D\ge7\),
+\(x\) be cubic and \(y\) its full neighbour. Use a true root
+table with \(A=\miss(x)\), \(\miss(y)=\{\beta\}\), common
+present colour \(\gamma\), and \(U=A\cup\{\beta\}\).
+
+Suppose that \(y\) has a \((D-1)\)-neighbour \(s\) and a
+remote full multi-low neighbour \(w\). Lemma~\ref{lem:receiver-normal}
+locks \(yw\) to \(\gamma\), so \(ys\) is an \(A\)-stem and
+the tight projection forces \(s\) to miss \(\gamma\) in
+every table. Lemma~\ref{lem:vacancy-clearing} occupies
+every linking slot at \(s\).
+A different remote full neighbour \(w'\), not adjacent
+to \(x\), has its stem in \(A\). If it has a low arm
+\(w'z\) not coloured \(\gamma\), the linking argument
+in the proof of Lemma~\ref{lem:receiver-normal}
+requires a nonempty set of \((m,\gamma)\)-links from
+\(z\) to the roots, impossible since all such paths
+already have the distinct endpoint \(s\).
+If \(w'z\) has colour \(\gamma\), the low vertex \(z\)
+has at least two missing colours. Choose one \(m\)
+different from the stem colour of \(yw'\).
+The complete \((m,\gamma)\)-component from \(z\)
+is separate from the locked path from \(s\) to the
+root missing \(m\). Its exchange preserves the root
+deficits and the stem, but makes the low arm
+non-\(\gamma\), giving the preceding contradiction.
+Consequently all remaining remote high neighbours are
+clean. In degree seven there are at least two of them,
+since at most two neighbours of \(y\) can be in its
+own cubic triple.
+
+Theorem~\ref{thm:cubic-receiver-normal} implies that
+every full neighbour of a cubic in degree seven has
+a clean neighbour or a private five-support. No restriction
+on the number of quartic owners is needed.
+
+\begin{lemma}[A private quartic raises the receiver demand]
+\label{lem:quartic-receiver-upgrade}
+Consider either the ordinary region of Section~\ref{sec:widecore},
+after the quartic support reductions, or the no-five region
+in which all quartic supports are private.
+If a private cubic support \(y\) meets a private quartic
+support \(v\), it has at least three neighbours among the clean,
+private-quartic and private-five supports.
+\end{lemma}
+\begin{proof}
+If \(y\) has a six-neighbour, the threshold-four bound of
+Theorem~\ref{thm:cubic-receiver-normal} gives two clean or
+private-five supports in addition to \(v\).
+Otherwise \(y\) has six full neighbours besides its cubic
+owner \(x\). In a true \(xy\)-root table, a remote nonreceiver
+on an \(A\)-stem must be a private support of another cubic:
+a multi-low support would require the complementary stem
+by Lemma~\ref{lem:receiver-normal}.
+The whole missing sets of distinct remote low ends of
+degree at most four on \(A\)-stems are disjoint, by the proof
+of Theorem~\ref{thm:cubic-receiver-normal}.
+If \(yv\) uses \(\gamma\), there is at most one remote
+nonreceiver, since two cubic ends would need eight covered
+colours. If \(yv\) uses \(A\), its quartic end occupies
+three covered colours, and a cubic end would need four more,
+so no remote cubic \(A\)-stem is possible. In either case
+there is at most one remote nonreceiver. At most two further
+neighbours belong to the original cubic's own triple,
+leaving at least three receivers.
+\end{proof}
+
+In the region of Section~\ref{sec:widecore}, let \(R_c\)
+consist of the clean, private-quartic and private-five
+supports. There is at most one clean vertex because the
+five-charge is positive. A private cubic support \(y\)
+has either a six-neighbour or a remote multi-low support,
+never both: the preceding full-lock result would require
+at least two clean neighbours. It has at most one of each,
+by adjacency and the unique \(\gamma\)-stem. Corollary~\ref{cor:two-receivers} gives
+\[
+ d_{R_c}(y)\ge2,\qquad e(L,R_c)\ge6g,\qquad
+ e(L,Z\cup P_5)\ge3g+q_L,\quad q_L=e(L,W).
+\]
+Here \(P_5\) denotes the private five-supports. Each cubic
+support needs a clean or private five-support neighbour;
+one with a six-neighbour needs two. Let \(W_r\) consist of six-vertices with a non-full neighbour.
+The rigid-support corollary also gives
+\(e(L,R_c)\ge6g+e(L,W_r)\), since each cubic support has
+at most one six-neighbour.
+Lemma~\ref{lem:quartic-receiver-upgrade} raises the receiver
+demand to three whenever a private quartic support is met.
+In particular, when \(N\le1\), every cubic
+support has at least two neighbours in \(Z\cup P_5\).
+Consequently \(P+z\le1\) and \(N\le1\) exclude cubics.
+If \(P=0\), either \(z=0\), leaving no such receiver,
+or \(\sigma\ge1\) gives \(z=1,N=0\); both exclude cubics.
+
+\begin{lemma}[Two-receiver structure]\label{lem:two-receiver-structure}
+In the ordinary region above, or the pure cubic region
+of Section~\ref{sec:no-five} (without quartics), suppose
+\(g>0\) and there are at most two receivers. Then \(g=2\), every receiver meets
+all six cubic supports, and each cubic triple is a triangle.
+\end{lemma}
+\begin{proof}
+Every cubic support meets two receivers, so
+\(6g\le14\). In the pure cubic region the only receivers
+are clean full vertices, and each cubic support has at
+most one six-neighbour and no multi-low neighbour.
+These facts and Section~\ref{subsec:cubic-capacity}
+suffice for the following argument independently of
+the mixed-region reductions. If \(g=1\), each support has only its owner,
+two same-group supports, two receivers and at most one
+six-vertex or multi-low support, too few neighbours.
+Thus \(g=2\). Each support meets both receivers.
+By Section~\ref{subsec:cubic-capacity} it has at most
+two other-group cubic neighbours, reduced to one if it
+has a six-neighbour or a multi-low neighbour (the latter
+uses the complementary stem). Hence among the six
+neighbours besides its owner, at most two lie outside
+the receivers and its own triple. Both other members
+of its triple must be neighbours.
+\end{proof}

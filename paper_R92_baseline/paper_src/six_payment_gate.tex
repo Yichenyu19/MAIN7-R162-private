@@ -1,0 +1,104 @@
+\section{The six-critical support gate}
+\label{sec:six-payment-gate}
+
+We use the established six-critical density theorem of
+Luo, Miao and Zhao \cite[Theorem 4.1]{LMZ}: every simple
+six-critical graph \(F\) satisfies \(2e(F)-5v(F)\ge3\).
+
+\begin{lemma}[Integer support capacity]\label{lem:six-support-capacity}
+Let \(H\) be finite and simple of maximum degree at most six,
+\(Q=V_6(H)\), and \(b(v)=5-d_H(v)\) for \(v\notin Q\).
+Suppose every set \(X\subseteq V(H)\setminus Q\) satisfies
+\[
+ |N_H(X)\cap Q|\ge \sum_{v\in X} b(v).
+\]
+If \(2e(H)-5v(H)<3\), then \(H\) is six-edge-colourable.
+If its excess is three, \(H[Q]\) is connected, and
+\(d_Q(v)>b(v)\) for every \(v\notin Q\), then every
+six-critical subgraph equals \(H\).
+\end{lemma}
+\begin{proof}
+For a six-critical subgraph \(F\), write \(U=V(F)\) and
+\(X=V(H)\setminus(U\cup Q)\). Subtracting degree sums gives
+\[
+ \kappa_6(H)-\kappa_6(F)=|Q\setminus U|-\sum_{v\in X}b(v)
+   +\sum_{v\in U}(d_H(v)-d_F(v)).
+\]
+Each full neighbour of \(X\) is absent from \(F\) or loses
+at least one incident edge. Thus the two nonnegative
+terms on the right total at least \(|N_H(X)\cap Q|\).
+Hence \(\kappa_6(F)\le\kappa_6(H)\), proving the first claim
+by the density theorem and edge-minimality.
+Only the density inequality for six-critical subgraphs of
+\(H\) is used, here and in the equality argument below.
+In particular, if \(|V(H)|\le18\) and \(|Q|\le10\), it
+suffices to know the inequality for six-critical graphs
+of order at most eighteen with at most ten six-vertices:
+each such subgraph \(F\subseteq H\) has
+\[
+ |V(F)|\le |V(H)|,\qquad V_6(F)\subseteq V_6(H).
+\]
+Both applications in this paper have these host bounds.
+
+At excess three equality is necessary. If some full--full
+edge crosses \(U\), its endpoint in \(U\) loses an edge
+in addition to the losses just counted. Since \(F\) has a
+full vertex and \(H[Q]\) is connected, equality forces
+\(Q\subseteq U\). Now all \(d_Q(v)\) edges at each
+\(v\in X\) contribute to the degree losses at \(Q\).
+The strict support inequality forces \(X=\varnothing\).
+Equality of excess then gives \(F=H\).
+\end{proof}
+
+\begin{lemma}[Support loss at a matching]\label{lem:robust-support}
+Let \(Q\) be a set of support vertices disjoint from a set \(X\)
+of owners in a finite graph \(G\). Write \(p(X)\) for the number
+of owners having a support whose only neighbour in \(X\) is
+that owner. For any matching \(M\),
+\[
+ |N_{G-M}(X)\cap Q|\ge |N_G(X)\cap Q|-p(X).
+\]
+For each fixed \(X\) the bound is attained by some matching.
+\end{lemma}
+\begin{proof}
+A row with two or more neighbours in \(X\) cannot lose them all
+to a matching. Each lost row therefore uses the sole leg of
+an exclusive support, and at most one such row is lost per
+owner. Conversely choose one exclusive row for every owner
+having one. Their legs are disjoint, proving sharpness.
+\end{proof}
+
+\begin{lemma}[Robust support for a single five-owner]
+\label{lem:single-owner-robust}
+Let \(B\) consist of \(k\) quartics with four neighbours each in
+\(Q\), and let \(x\notin B\cup Q\) be a five-owner with \(h\ge k+2\)
+neighbours in \(Q\). Suppose that each row meeting a quartic
+has at most two neighbours in \(B\cup\{x\}\), and each quartic
+has at most two supports shared with another quartic.
+Then for every matching \(M\) and \(X\subseteq B\cup\{x\}\),
+\[
+ |N_{G-M}(X)\cap Q|\ge 2|X\cap B|+\mathbf1_{x\in X}.
+\]
+\end{lemma}
+\begin{proof}
+Put \(Y=X\cap B\), \(r=|Y|\), and let \(t\) be the number
+of rows meeting two members of \(Y\). The shared-row
+multigraph has maximum degree two, so \(t\le r\).
+When \(x\notin X\), the \(4r-t\) supports lose at most \(r\),
+and the assertion follows.
+
+Suppose \(x\in X\). Let \(m\) count rows shared by \(x\)
+and \(Y\); let \(z_0\) be the number of members of \(Y\)
+with no exclusive row in \(X\). There are \(4r+h-t-m\)
+rows, and exactly \(r-z_0+\mathbf1_{h>m}\) owners with
+an exclusive row. Thus Lemma~\ref{lem:robust-support} gives
+the following lower bound on surplus after paying \(2r+1\):
+\[
+ r-t+z_0+h-m-\mathbf1_{h>m}-1.
+\]
+A negative surplus requires \(t=r\), \(z_0=0\), and
+\(h-m\le1\). Each member of \(Y\) then uses two internal
+shared rows and at least one exclusive row. It has at most
+one remaining row shared with \(x\); hence \(m\le r\le k\).
+But \(h\ge k+2\), contradicting \(h-m\le1\).
+\end{proof}

@@ -1,0 +1,133 @@
+\section{Rigid cubic supports and independent five-owners}\label{sec:single-five}\label{sec:double-three-six}
+
+A support of a cubic is called rigid if it meets a six-vertex
+with another non-full neighbour.
+
+\begin{lemma}[One locked stem per cubic]\label{lem:one-locked-stem}
+Let \(x\) be a cubic in a simple \(D\)-critical graph,
+\(D\ge7\), with three full neighbours. At most one support
+\(y\) has a fixed edge to a non-full vertex outside
+\(\{x\}\cup N(x)\) that is complementary in every \(G-xy\) colouring.
+In particular at most one support is rigid.
+\end{lemma}
+\begin{proof}
+Suppose two supports have such fixed edges. In any
+colouring of \(G-x\), three different support vacancies
+would restore \(x\). In a two-plus-one pattern \(\lambda,\lambda,\mu\),
+take a repeated support \(y\) having a locked edge.
+Restore the legs from \(x\) to the other repeated support
+and the singleton in colours \(\lambda,\mu\), respectively.
+In this true \(xy\)-root table the unique common present
+colour is \(\mu\), since \(y\) still misses \(\lambda\).
+Thus the locked edge has colour \(\mu\).
+If all miss \(\lambda\), exchange from a support in
+\((\lambda,\mu)\), choosing \(\mu\) outside \(\lambda\)
+and the two locked edge colours. At most two of the three supports change vacancies, as
+they are endpoints of the two-colour components.
+Thus the new pattern has a locked repeated support.
+Its locked edge has not changed, and neither possible
+singleton colour is its colour, contradicting the rule.
+
+Thus the pattern is \(\lambda,\lambda,\mu\).
+Exchanging from the singleton in \((\lambda,\mu)\)
+must reach a repeated support, to avoid all-equal
+vacancies. If the singleton is not locked, this produces
+a locked singleton (both repeated supports were locked).
+Its locked edge must have colour \(\lambda\): switching
+from the singleton in \((\lambda,\mu)\) makes it a
+repeated support with vacancy \(\lambda\), so the rule
+requires its locked edge to have colour \(\mu\) afterwards.
+It did not present \(\mu\) before the exchange. Here we rename the vacancies
+of the resulting table if necessary.
+For every \(\delta\notin\{\lambda,\mu\}\), the repeated
+supports are linked in \((\lambda,\delta)\), or three
+distinct vacancies result. Swapping this complete
+component makes the singleton's locked edge use
+\(\delta\). Its far end, outside the support triple,
+originally presents \(\delta\), since it is internal to
+that component. Since this far end is non-full, it misses \(\mu\),
+and the singleton's \(\lambda\)-edge is
+a complete \((\lambda,\mu)\)-component. Switching it
+gives all-equal vacancies, a contradiction.
+The rigid case follows from Lemma~\ref{lem:fixed-complement}.
+\end{proof}
+
+For the next two cases there are no quartics and the
+minimum degree is below five, so the cubic triples are
+nonempty. Let \(R=Q\setminus L\), where \(L\) is the union
+of the \(g>0\) private cubic triples. Let
+\(q=e(L,W)\), \(I=e(W,Q)\), and let \(h\) count the
+six-vertices adjacent to five-vertices.
+Write \(W_0\) for six-vertices with only full neighbours.
+All other six-vertices are rigid neighbours for cubic
+supports. Since there is at most one clean vertex, the
+receiver corollaries give
+\[
+ e(L,R)\ge6g+e(L,W\setminus W_0).
+\]
+Write \(W_r=W\setminus W_0\), \(I_r=e(W_r,Q)\),
+and \(f=|W_0|\). Cancelling the rigid legs gives
+\[
+ e(L,R)+I-q\ge6g+I_r+e(W_0,R)\ge6g+I_r.       \tag{*}
+\]
+
+In both independent-owner configurations, let
+\(B_R=7|R|-P\), where \(P\) is the number of private
+five-supports. All low incidences at \(R\) are these
+\(P\) five-legs, so
+\[
+ B_R=e(L,R)+I-q+2e(G[R])\ge6g+I_r.
+\]
+For a single five-owner with \(s=2\) or \(3\) six-neighbours,
+\(R\) has \(5-s\) private supports and \(s-2\) clean vertices.
+Hence \(B_R=16+s\).
+We have \(I_r\ge6+s\): for \(s=3\) this is VAL;
+for \(s=2\), either \(|W_r|\ge3\) and \(I_r\ge2|W_r|+2\),
+or the two marks alone give \(I_r=10-2e(G[W_r])\ge8\).
+
+For two independent three-six owners,
+\(R\) consists of their four private supports, so
+\(B_R=24\), and Corollary~\ref{cor:triple-six-exclusive}
+gives six distinct marks and \(I_r\ge18\).
+In either configuration \(B_R\ge6g+I_r\) forces \(g=1\).
+Every member of \(L\) now has at most two same-group
+neighbours, and hence at least four neighbours in \(R\cup W\)
+besides its owner. Consequently
+\[
+ e(L,R)+q\ge12,\qquad
+ q\le3,\qquad q\le1+3f.
+\]
+The last inequality follows from Lemma~\ref{lem:one-locked-stem}:
+there is at most one rigid stem and each free six-vertex
+can meet at most three cubic supports. As \(I=I_r+6f\),
+the common budget becomes
+\begin{equation}\label{eq:cubic-receiver-budget}
+ B_R\ge12+I_r+6f-2q\ge10+I_r.
+\end{equation}
+For two owners this is \(24\ge28\), a contradiction.
+For a single owner, \(|R|=3\) gives \(e(L,R)\le9\), so
+\(q=3\) and \(f\ge1\). The first inequality of
+\eqref{eq:cubic-receiver-budget} then yields
+\(16+s\ge12+I_r\ge18+s\), also impossible.
+
+\section{The adjacent five-vertex tails}\label{sec:adjacent-five-tail}
+In either remaining adjacent-owner configuration of
+Section~\ref{sec:widecore}, let \(x,y\) be the adjacent
+five-vertices, \(P\) their common full supports, and \(R\)
+the two private five-supports. There are no quartics or
+clean vertices; all other full vertices are the private
+cubic supports \(L\). If there are no cubics, return to
+the minimum-degree-five case. Otherwise Lemma~\ref{lem:two-receiver-structure}
+gives \(e(R,W)=0\), since both receivers meet all six
+cubic supports.
+
+By Corollary~\ref{cor:three-rigid-receivers}, no marked
+six-vertex meets \(L\): there are only two receivers and
+no clean vertices. Each six-neighbour of \(x\) or \(y\)
+therefore has at least three neighbours in \(P\) by VAL.
+This excludes \(|P|=2\). For \(|P|=3\), a common
+six-neighbour would require four full neighbours by
+Lemma~\ref{lem:near-tight-common-isolated}, though
+only the three in \(P\) are available. Two distinct
+marks both lie in triangles with a root and a support
+in \(P\), again contradicting the same vacancy lemma.

@@ -1,0 +1,286 @@
+\section{Protected palettes and the capacity for strong arms}
+\label{sec:arm-capacity}
+
+\subsection{Single and double colour deletion}
+Let \(D\ge6\), \(x\) have degree five and \(s\) degree \(D-1\).
+In a proper colouring of the graph with the root edge \(xs\) deleted, set
+\(M=\miss(x)\) of size \(D-4\), \(N=\miss(s)\) of size two,
+and \(R=\{r,t\}\). From the corresponding critical subgraphs
+after one or two colour deletions we obtain exactly these rules.
+\begin{enumerate}
+\item After deleting a colour \(c\in R\), at least two of the
+three retained stems end at good neighbours. A good neighbour
+has full degree \(D-1\) in the kernel and no neighbour of
+degree at most \(D-3\) apart from the roots. A retained
+\(h\) of degree \(D-1\) can be good only if it originally
+misses \(c\), a support with a specified arm to degree at most
+\(D-3\) only if that arm uses \(c\), and a support with a
+specified arm to degree \(D-2\) only if the arm uses \(c\)
+or its end misses \(c\).
+\item On an \(N\)-stem an arm to degree at most \(D-3\) uses
+a colour in \(R\). A non-\(R\) arm to degree \(D-2\) has its
+end missing both \(R\)-colours.
+\end{enumerate}
+For the first rule the host root degrees are \(4,D-2\) and
+can lose at most one in sum, so \cite[Lemmas 2.4 and 2.11]{CLMZ}
+apply in the kernel. For the second they are exactly \(3,D-3\)
+in the smaller critical subgraph. Its tight four-vertex paths
+starting at \(s,x\) must end at degree \(D-2\).
+We refer to arms to degree at most \(D-3\) as strong.
+To replace \(r\in R\) by \(l\notin R\) exchange the whole
+component of these two colours from \(x\) if \(l\in M\),
+and from \(s\) if \(l\in N\).
+
+\begin{lemma}[Saturated strong-arm budget]\label{lem:four-strong-arm-budget}
+Let \(D\ge6\) and let a five-vertex \(x\) of a simple
+\(D\)-critical graph have only full and degree-\((D-1)\)
+neighbours, including a degree-\((D-1)\) neighbour \(s\).
+If every full neighbour has a specified strong arm to a vertex
+other than \(x\), then \(s\) is the sole non-full neighbour.
+In every true \(xs\)-root table the four arms use the two
+complementary colours twice each. Each same-colour pair has
+endpoints of degree sum at least \(D+1\).
+For \(D=7\) the four ends are distinct quartics.
+In particular at most two arms end at cubics.
+\end{lemma}
+\begin{proof}
+The two projections require four good occurrences, while
+each of the four stems can contribute at most one. Hence
+all specified arms use \(R\), and every other non-full
+neighbour \(h\) misses a colour \(c\in R\) in every table.
+For \(m\in M\), its \((m,c)\)-path must end at \(x\), since
+a separated exchange would give \(h\) an \(M\)-vacancy.
+No second non-full end can miss \(c\). The \(c\)-projection
+needs a second good stem, therefore a specified \(c\)-arm.
+Its low end can be made to miss \(m\in M\) by a protected
+\(M,N\)-exchange: presenting all of \(M\) and \(c\) already
+uses \(D-3\) colours. The separate \((m,c)\)-exchange
+at that end changes the arm outside \(R\), a contradiction.
+Thus there is no such \(h\).
+
+With four full stems, each complementary colour occurs
+on two arms. Write \(C=M\cup N\). If two \(r\)-ends miss
+the same \(m\in C\), replacing \(r\) by \(m\) from its
+missing root must recolour both arms, requiring two
+further endpoints. If both miss \(t\), replace \(t\) by
+any \(m\in C\). The unchanged \(r\)-ends cannot now both
+miss the covered colour \(t\), so the root path ends at
+one of them. Both \(t\)-arms change to \(m\), hence neither
+of their ends misses \(m\). This forces both \(t\)-ends
+to present \(C\cup\{t\}\), impossible.
+Thus same-colour ends have disjoint missing sets, excluding
+their arm colour, and degree sum at least \(D+1\).
+
+For \(D=7\) each end is quartic. Each same-colour pair
+partitions the missing colours outside its arm colour.
+If an end \(v\) is repeated, it presents \(r,t\), and the
+other \(t\)-end misses \(r\). Replace \(r\) by a missing
+covered colour at \(v\) from the corresponding root.
+The path ends at \(v\), and both unchanged \(t\)-ends
+now miss the old \(r\), contrary to disjointness.
+\end{proof}
+
+\begin{proposition}\label{prop:distinct-quartics}
+In a \(7\)-critical graph, if \(x\) has one six-neighbour
+and each of its four high neighbours has a specified strong
+arm, those four arms have different endpoints.
+If \(x\) has two six-neighbours and three high neighbours,
+all three high neighbours cannot have strong arms.
+\end{proposition}
+\begin{proof}
+Both assertions follow from Lemma~\ref{lem:four-strong-arm-budget}.
+\end{proof}
+
+\begin{proposition}\label{prop:two-strong}
+With two \(D-1\) neighbours \(s,h\) and three high neighbours
+at \(x\), suppose two high supports have strong arms.
+In each true \(xs\)-rooted colouring, naming \(N=\{a,b\}\),
+\(R=\{r,t\}\) appropriately, \(xh=a\), \(h\) misses \(r\),
+the strong stems are \(b,r\), and both arms use \(t\).
+Their endpoints have disjoint missing sets.
+For \(D=7\) they are distinct four-vertices \(u,v\).
+In this case put \(T=\{x,s,h,u,v\}\). Every exterior endpoint of
+a simple path of length one or two from \(x\) is full,
+and every exterior endpoint of a simple three-edge path
+from \(x\) has degree at least six. In particular the third
+support is private to \(x\) among low neighbours.
+\end{proposition}
+
+\begin{proof}
+Let \(q\) be the full support without a specified strong arm.
+First suppose its stem uses \(R\). The four stems have at most
+one good occurrence each across the two projections, so \(h\)
+misses \(c\in R\) and both arms use \(R\), universally under
+this stem condition. As in the saturated budget proof, all
+\((m,c)\)-paths at \(h\), \(m\in M\), end at \(x\). A \(c\)-arm
+is impossible by a protected preparation of an \(M\)-vacancy
+at its end and a separated exchange. Therefore the \(c\)-projection
+uses \(h,q\); the stem of \(q\) is the other colour \(t\), and both
+arms use \(t\). Since \(h\) misses \(c\), its stem is in \(N\).
+This is exactly the required fan form (with \(r=c\)).
+
+Suppose instead that the stem of \(q\) is in \(N\).
+If \(xh=a\in N=\{a,b\}\), the fan makes \(h\) miss \(c\in R\).
+Move the colour \(a\) to \(xs\) and root at \(xh\).
+The new \(N\) is \(\{a,c\}\), so \(q\)'s stem \(b\) is complementary.
+The preceding case requires \(s\) to miss the complementary colour
+different from \(b\), whereas \(s\) misses \(b\). Thus \(xh=r\in R\).
+Write \(q\)'s stem as \(b\), and the strong stems as \(a,t\).
+
+If the \(a\)-arm uses \(t\), deletion of \(r\) forces
+the \(t\)-arm to use \(r\). A missing \(M\)-colour at \(h\)
+would allow recolouring \(xh\) to that colour, after whose
+deletion both arms are bad. A missing \(N\)-colour can
+first be transferred into \(M\). Hence \(h\) misses \(t\).
+Every \((m,t)\)-path at \(h\) ends at \(x\): a separated
+exchange either changes the \(a\)-arm outside \(R\) or
+gives \(h\) a forbidden \(M\)-vacancy with both arms fixed.
+Prepare an \(M\)-vacancy at the \(a\)-arm end and use its
+separate \((m,t)\)-exchange, contradicting the \(N\)-arm rule.
+
+Thus the \(a\)-arm uses \(r\). Deletion of \(t\) forces \(h\)
+to miss \(t\), and its \((m,t)\)-paths reach \(x\), or a
+separated exchange violates this necessity with the \(a\)-arm
+fixed. If the \(t\)-arm has a covered colour, move it to
+\(g\in M\) by protected token moves at its end. If that end
+presents \(t\), prepare another \(M\)-vacancy \(m\ne g\)
+there (if necessary exchange a missing \(N\)-colour with
+an \(M\)-colour different from \(g\)). The separated
+\((m,t)\)-exchange gives a \(t\)-vacancy, keeping \(g\).
+But now the two-edge \((g,t)\)-path from \(x\) ends there,
+against the lock to \(h\). Thus the \(t\)-arm also uses \(r\).
+
+Make the \(a\)-arm end miss \(a\) by a protected exchange
+if necessary: presenting \(a,r\) forces an \(M\)-vacancy.
+Erase the strong \(a\)-stem and fill \(xs=a\), change its
+arm \(r\) to \(a\), erase \(xh=r\) and refill that stem with
+\(r\). The new true root \(xh\) has \(N'=\{r,t\}\).
+The stem of \(q\) is still \(b\), now complementary.
+The first case requires \(xs\) to use \(N'\), but \(xs=a\).
+This excludes the last non-fan form.
+
+The fan form holds in every table without assuming
+distinct arm ends. Both arms now have colour \(t\), so their
+ends are distinct by properness. They cannot both
+miss \(m\in M\), since changing such a third endpoint
+separately in \((m,t)\) breaks the universal fan form.
+For \(n\in N\) and \(m\in M\), the complete
+\((m,n)\)-path joins \(x,s\). For \(n=r\), the complete
+\((m,r)\)-path from \(h\) must reach \(x\): otherwise its
+exchange preserves the root deficits and the \(N\)-stem
+\(xh\), but makes \(h\) miss \(m\), contrary to the
+universal fan form. Thus in either case the component
+at a strong-arm end missing \(n\) is separate from this
+locked path. If both ends miss the same \(n\), choose
+\(m\in M\). At each end that presents \(m\), exchange
+its complete \((m,n)\)-component. If both ends belong
+to the same component one exchange suffices; otherwise
+use the two separated components. An end already missing
+both colours is isolated. The root deficits, the fan
+form and the \(t\)-arms are preserved, and the two ends
+now both miss \(m\), which was excluded.
+For \(D=7\) these two missing sets partition the six
+non-\(t\) colours, and both ends have degree four.
+For every \(m\in M\), the \((m,t)\)-path from the end
+missing \(m\) must reach \(x\), since otherwise its exchange
+changes the strong arm out of \(t\) while preserving the
+root deficits and the stem roles. Together with the
+\((m,n)\)-links to \(s\), \(n\in N\), and the \((m,r)\)-link
+to \(h\) proved above, this means every cross-palette path
+from \(x\) for \(M,[7]\setminus M\) ends in the fixed set
+\(T\setminus\{x\}\), in every actual root table.
+Lemma~\ref{lem:palette-lock} now gives all three
+path obstructions in \(G-xs\). To cover a path starting with
+\(xs\), apply the same argument at the root \(xh\);
+a simple path starting at \(x\) cannot use both root edges.
+The third high stem cannot have an arm to either
+\(u,v\), by the exclusion of three strong supports,
+nor to another exterior low vertex, by the two-edge lock.
+\end{proof}
+
+
+
+\begin{proposition}[All supports of a double-six owner]
+\label{prop:double-six-q2}
+Let \(D\ge6\). In a simple \(D\)-critical graph, if a five-vertex
+\(x\) has two degree-\((D-1)\) neighbours and three full neighbours,
+each full neighbour of \(x\) has at most one further neighbour
+of degree at most \(D-2\). In particular, for \(D=7\) all three
+full neighbours of a double-six owner are \(Q_1\) or \(Q_2\).
+\end{proposition}
+\begin{proof}
+First root at either degree-\((D-1)\) neighbour \(s\), with other such neighbour
+\(h\), and use \(M,N,R\) as above. Here low means degree at most \(D-2\). A full \(N\)-stem \(xp\)
+cannot have two further low arms. Indeed, if one arm has
+colour in \(M\cup N\), the four-vertex broom is elementary
+by \cite[Lemma 5.5]{CLMZ}. Its missing union is already the
+whole palette, since the roots miss \(D-2\) colours and the
+low end misses at least two. Appending the other arm would
+violate elementarity of the resulting broom. Thus the two
+arms must use the two colours of \(R\).
+
+If \(xh\) uses \(N\), the fan at \(x\) forces \(h\) to miss
+\(r\in R\), and its \((m,r)\)-path ends at \(x\) for every
+\(m\in M\). Otherwise write \(xh=r\in R\), \(R=\{r,t\}\).
+A missing colour at \(h\) in \(N\) can be transferred into
+\(M\) by a protected root-disjoint exchange. If \(h\) misses
+\(m\in M\), recolour \(xh\) with \(m\): the \(N\)-stem stays
+fixed, but its two arms no longer use the new complementary
+pair, impossible. Hence \(h\) misses \(t\). Every
+\((m,t)\)-path at \(h\) must end at \(x\), since otherwise
+exchanging it would give \(h\) a missing \(M\)-colour without
+changing the root deficits or the \(r\)-stem.
+
+In either case a complementary colour \(c\) is missing at
+\(h\), with all \((m,c)\)-paths at \(h\) ending at \(x\).
+The end of the \(c\)-arm at \(p\) can be made to miss some
+\(m\in M\) by a protected \(M,N\) exchange: if it presents
+all \(D-4\) \(M\)-colours and \(c\), it must miss an \(N\)-colour.
+Its separate \((m,c)\)-exchange changes that arm out of \(R\),
+a contradiction. This establishes the fixed \(N\)-stem
+restriction in every true degree-\((D-1)\) root table.
+
+Now suppose a full neighbour \(p\) has two other low neighbours
+\(u,v\). Root at \(xp\), let \(\miss(p)=\{\beta\}\) and
+\(M=\miss(x)\). Neither degree-\((D-1)\) stem at \(x\) uses \(\beta\),
+since moving such a stem to \(xp\) would put \(p\) on an
+\(N\)-stem at a degree-\((D-1)\) root, just excluded.
+Neither \(pu\) nor \(pv\) uses \(M\): otherwise move
+its colour to \(xp\) and root at that low end. In this root
+the three-vertex fan through \(p,x\) misses at least \(D-1\)
+colours and the two degree-\((D-1)\) neighbours of \(x\) supply two
+non-full broom arms. A maximal broom with \(j\) of these
+arms has missing union at least \(D-1+j\), while its
+\(2-j\) remaining arm colours lie outside that union.
+This is impossible. Here both arms are distinct from the
+new roots and the intermediate vertex \(x\) is non-full.
+
+Name the two arm colours \(a,d\), and the remaining colour
+outside \(M,\beta,a,d\) by \(\gamma\). Some degree-\((D-1)\) stem
+uses \(a\), after interchanging \(u,v\) if necessary.
+Every \((\beta,a)\)-path at \(p\) contains \(x\), or its
+exchange makes \(p\) miss the colour of that degree-\((D-1)\) stem.
+Every \((m,c)\)-path at \(x\), \(m\in M,c\in\{a,d\}\),
+contains \(p\), or its exchange makes \(p\)'s \(c\)-arm
+use a colour missing at \(x\).
+
+Thus \(u\) cannot miss \(\beta\) (the path at \(p\) would
+be the single edge \(pu\)), nor any \(m\in M\) (transfer
+to \(\beta\) on a component disjoint from the root path).
+It follows that \(u\) presents \(M,\beta,a\) and misses
+exactly \(\{d,\gamma\}\). If \(v\) misses \(m\in M\),
+the \((m,d)\)-path from \(x\) contains \(p\) and ends at
+\(v\). The separate exchange at \(u\) makes it miss \(m\),
+impossible. A missing \(\beta\) at \(v\) transfers to \(M\)
+by a root-disjoint exchange. Hence \(v\) presents \(M,\beta,d\)
+and misses exactly \(\{a,\gamma\}\).
+
+For \(m\in M\), the \((m,\gamma)\)-path from \(x\) misses
+at least one of the two ends \(u,v\). If it avoids \(p\),
+its exchange puts \(\gamma\) into the new \(M\), with that
+end still missing \(\gamma\), contrary to the established
+missing-set restriction. If it contains \(p\), exchange
+the separate path at that end to make it miss \(m\).
+Both operations preserve \(\beta,a,d\) and the degree-\((D-1)\) stem
+of colour \(a\). This final contradiction proves the claim.
+\end{proof}

@@ -1,0 +1,85 @@
+import Main7A2.AuditFourSixPrivate
+open Finset Main7 Main7.ProperEdgeColouring
+noncomputable section
+attribute [local instance] Classical.propDecidable
+set_option maxHeartbeats 1800000
+namespace Main7A2.AuditSpecial
+variable {V : Type*} [Fintype V] [DecidableEq V]
+variable {G : SimpleGraph V} [DecidableRel G.Adj]
+namespace FourSixRoot
+variable {x y : V} (R : FourSixRoot G x y)
+include R
+
+/-- Two distinct retained low-arm endpoints cannot share a
+five-side vacancy in the unique common-colour component. -/
+theorem retained_pair_no_shared_y (hc : SevenCritical G)
+    {w u z t : V} (hxw : x ≠ w) (hxu : x ≠ u)
+    (hxz : x ≠ z) (hxt : x ≠ t) (hyz : y ≠ z) (hyt : y ≠ t) (hzt : z ≠ t)
+    (hz : G.degree z ≤ 5) (ht : G.degree t ≤ 5)
+    (φ : ProperEdgeColouring (FanRoot G x y) 7) {c p : Fin 7}
+    (hcR : c ∈ commonPresent φ) (hp : φ.Missing y p)
+    (f : (FanRoot G x y).Adj y w) (g : (FanRoot G x y).Adj w z)
+    (j : (FanRoot G x y).Adj y u) (d : (FanRoot G x y).Adj u t)
+    (hf : φ.colour f ≠ c) (hj : φ.colour j ≠ c)
+    (hpz : φ.Missing z p) (hpt : φ.Missing t p) : False := by
+  classical
+  have hg := R.retained_leg hc hxw hxz hyz hz φ hcR f g hf
+  have hd := R.retained_leg hc hxu hxt hyt ht φ hcR j d hj
+  have hzL := R.retained_leg_link hc hxw hxz hyz hz φ hcR hp f g hf
+  have htL := R.retained_leg_link hc hxu hxt hyt ht φ hcR hp j d hj
+  exact φ.three_kempe_ends_separate hyz hyt hzt
+    (NearOrbit.endpoint_of_missing_present φ hp (mem_filter.mp hcR).2.2)
+    (NearOrbit.endpoint_of_missing_present φ hpz (fun h => h g.symm ((φ.symmetric g.symm).trans hg)))
+    (NearOrbit.endpoint_of_missing_present φ hpt (fun h => h d.symm ((φ.symmetric d.symm).trans hd)))
+    hzL.symm htL.symm
+
+/-- Both physical remote endpoints of two retained low arms
+have disjoint missing sets in the original seven-colour table. -/
+theorem retained_pair_no_shared_missing (hc : SevenCritical G)
+    {w u z t : V} (hxw : x ≠ w) (hxu : x ≠ u)
+    (hxz : x ≠ z) (hxt : x ≠ t) (hyz : y ≠ z) (hyt : y ≠ t) (hzt : z ≠ t)
+    (hz : G.degree z ≤ 5) (ht : G.degree t ≤ 5)
+    (φ : ProperEdgeColouring (FanRoot G x y) 7) {c m : Fin 7}
+    (hcR : c ∈ commonPresent φ)
+    (f : (FanRoot G x y).Adj y w) (g : (FanRoot G x y).Adj w z)
+    (j : (FanRoot G x y).Adj y u) (d : (FanRoot G x y).Adj u t)
+    (hf : φ.colour f ≠ c) (hj : φ.colour j ≠ c)
+    (hmz : φ.Missing z m) (hmt : φ.Missing t m) : False := by
+  classical
+  have hg := R.retained_leg hc hxw hxz hyz hz φ hcR f g hf
+  have hmc : m ≠ c := fun h => hmz g.symm ((φ.symmetric g.symm).trans (hg.trans h.symm))
+  rcases R.coverage hc φ hcR hmc with hmx | hmy
+  · have hycount := φ.degree_add_fanMissing R.edge y
+    simp only [R.dy,or_true,ite_true] at hycount
+    obtain ⟨p,hp⟩ := card_pos.mp (show 0 < (φ.retainedMissing univ y).card by omega)
+    have hpy := (mem_filter.mp hp).2
+    have hroot := φ.reachable_missing_of_uncolourable hc.no_seven_colour m p hmx hpy
+    obtain ⟨hsz,_⟩ := five_six_exterior_outside_swap hc R.edge φ hxz.symm hyz.symm hmx hpy (.inl hmz)
+    obtain ⟨hst,_⟩ := five_six_exterior_outside_swap hc R.edge φ hxt.symm hyt.symm hmx hpy (.inl hmt)
+    let ψ := φ.kempeSwap m p x
+    have hmout : m ∉ commonPresent φ := fun h => (mem_filter.mp h).2.1 hmx
+    have hpout : p ∉ commonPresent φ := fun h => (mem_filter.mp h).2.2 hpy
+    obtain ⟨a,ha⟩ := R.common_singleton hc φ
+    have he : a = c := (show c = a by simpa [ha] using hcR).symm
+    have hpal : commonPresent φ = {c} := by rw [ha,he]
+    have hfout : φ.colour f ∉ commonPresent φ := by simpa [hpal] using hf
+    have hjout : φ.colour j ∉ commonPresent φ := by simpa [hpal] using hj
+    have hR := common_palette_swap_outside hc R.edge φ x hmout hpout
+    have hf' : ψ.colour f ≠ c := fun h =>
+      (outside_swap_keeps_outside hc R.edge φ x hmout hpout f hfout) (h.symm ▸ (hR.symm ▸ hcR))
+    have hj' : ψ.colour j ≠ c := fun h =>
+      (outside_swap_keeps_outside hc R.edge φ x hmout hpout j hjout) (h.symm ▸ (hR.symm ▸ hcR))
+    have hmy' : ψ.Missing y m :=
+      (φ.missing_kempeSwap m p m x y hroot).2 (by rw [Equiv.swap_apply_left]; exact hpy)
+    have hmz' : ψ.Missing z m :=
+      (φ.missing_kempeSwap_of_not_reachable m p m x z (fun h => hsz h.symm)).2 hmz
+    have hmt' : ψ.Missing t m :=
+      (φ.missing_kempeSwap_of_not_reachable m p m x t (fun h => hst h.symm)).2 hmt
+    exact R.retained_pair_no_shared_y hc hxw hxu hxz hxt hyz hyt hzt hz ht ψ (hR.symm ▸ hcR)
+      hmy' f g j d hf' hj' hmz' hmt'
+  · exact R.retained_pair_no_shared_y hc hxw hxu hxz hxt hyz hyt hzt hz ht φ hcR hmy f g j d hf hj hmz hmt
+
+end FourSixRoot
+end Main7A2.AuditSpecial
+#print axioms Main7A2.AuditSpecial.FourSixRoot.retained_pair_no_shared_y
+#print axioms Main7A2.AuditSpecial.FourSixRoot.retained_pair_no_shared_missing

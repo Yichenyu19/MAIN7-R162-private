@@ -1,0 +1,58 @@
+name: MAIN7 R162 independent replay
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: main7-r162-replay
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify frozen source bytes
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,pathlib
+          m=json.loads(pathlib.Path("SOURCE_SHA256.json").read_text(encoding="utf-8-sig"))
+          assert len(m)==1170
+          assert len({x["path"] for x in m})==1170
+          for x in m:
+              p=pathlib.Path(x["path"])
+              b=p.read_bytes()
+              assert len(b)==x["bytes"] and hashlib.sha256(b).hexdigest().lower()==x["sha256"].lower(), p
+          print("Frozen source hashes PASS: 1170")
+          PY
+      - name: Install Lean and upstream mathlib cache only
+        uses: leanprover/lean-action@fe408643ea7367d8c0404a8be3975bb145f5fb64
+        with:
+          auto-config: false
+          use-github-cache: false
+          use-mathlib-cache: true
+      - name: Rebuild certified entry from empty project cache
+        shell: bash
+        run: |
+          set -euo pipefail
+          lean --version
+          test ! -d .lake/build/lib/lean || test -z "$(find .lake/build/lib/lean -name '*.olean' -print -quit)"
+          git diff --exit-code -- lean-toolchain lakefile.toml lake-manifest.json
+          lake --no-ansi build +Main7A2.Lean1R143FinalCertified:olean 2>&1 | tee build.log
+          git diff --exit-code
+      - name: Strict endpoint and axiom check
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake env lean --trust=0 Verify.lean 2>&1 | tee verify.log
+          python3 - <<'PY'
+          import re,pathlib
+          t=pathlib.Path("verify.log").read_text()
+          m=re.search(r"'main7_release_check' depends on axioms: \[([^\]]*)\]",t)
+          assert m, "Missing axiom result"
+          assert {x.strip() for x in m.group(1).split(",")}=={"propext","Classical.choice","Quot.sound"}, m.group(1)
+          print("MAIN7 R162 endpoint PASS")
+          PY
+          git diff --exit-code

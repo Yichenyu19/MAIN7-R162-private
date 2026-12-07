@@ -1,0 +1,315 @@
+\section{Palette boundaries and ordinary marked capacity}
+\begin{lemma}[Three-owner palette boundary]\label{lem:three-owner-palette-boundary}
+Let \(G\) be a seven-critical graph with no degree-two vertices,
+special centres, or four--five edges, and with the ordinary
+nonnegative final charges of Section~1. Let \(xs\) be an edge
+with degrees five and six, and let \(y\ne x,s\) have degree five.
+If \(T=\{x,s,y\}\) is elementary and has all colours missing
+in its union in every proper colouring of \(G-xs\), then \(S\ge4\).
+\end{lemma}
+\begin{proof}
+The missing-set sizes in \(G-xs\) are three, two and two.
+Put \(B=N_G(T)\setminus T\).
+The one- and two-edge assertions of Lemma~\ref{lem:palette-lock}
+show that \(B\) consists of full vertices and that every neighbour
+of \(B\) outside \(T\) is full. Since \(d_G(s)=6\), \(|B|\ge4\).
+Each member of \(B\) pays its unit entirely to \(x,y\) or keeps it
+as a clean vertex, and every full neighbour of \(x,y\) lies in \(B\).
+Thus
+\[
+ \mu(x)+\mu(y)+|B\cap Z|=|B|-2.
+\]
+For \(|B|\ge5\), nonnegative charges give \(S\ge3\).
+For \(|B|=4\), take a neighbour \(p\in B\) of \(x\).
+There is a neighbour \(q\notin T\cup B\) of \(p\), since \(p\)
+has degree seven and \(T\cup B\) has only seven vertices.
+The vertex \(q\) is full. A neighbour \(z\) of \(q\) of degree at
+most five would lie outside \(T\) and give the simple path
+\(x,p,q,z\) in \(H=G-xs\). Lemma~\ref{lem:palette-lock}
+excludes it, since \(x\) misses three colours and \(z\)
+misses at least two.
+Thus \(q\in Z\setminus B\) and contributes an additional unit.
+In either case \(S\ge3\); evenness gives \(S\ge4\).
+\end{proof}
+
+
+\begin{lemma}[Joint cross-owner loss]\label{lem:cross-owner-loss}
+In the setting of Lemma~\ref{lem:two-projection-capacity},
+let \(D\ge6\) and \(\lambda=h_0-h_2-h_--(D-6)\).
+Let \(K\) be a set of degree-\((D-1)\) neighbours of \(s\)
+other than \(x\), each with a specified neighbour \(y_t\)
+of degree \(D-2\) outside \(\{x,s\}\).
+Then \(\lambda\ge |K|\).
+For an additional specified \(y\notin\{x,s\}\) of degree
+\(D-2\),
+let \(m\) count the full neighbours of \(s\) also adjacent
+to \(y\) with no neighbour of degree at most \(D-3\) outside
+the root, and put \(\epsilon=\mathbf1_{sy\in E(G)}\).
+Either
+\[
+ \lambda\ge |K|+\max(0,m-1+\epsilon),
+\]
+or \(\{x,s,y\}\) is elementary with full missing union in
+every true root colouring.
+\end{lemma}
+\begin{proof}
+Put \(C=\miss(x)\cup\miss(s)\) and \(R=[D]\setminus C\).
+The two projections have at most \(\lambda\) lost individual
+good slots. A member \(t\) of \(K\) can be good only on a
+colour \(c\in R\) missed by both \(t,y_t\); call it live
+in this case. By VAL, \(|K|\le2\).
+
+Include \(K\) and the specified \(y\), if any, as
+targets in Lemma~\ref{lem:vacancy-clearing}, protecting
+\(y\)'s \(R\)-presence if possible. Their total deficit
+is at most four, so each complementary colour is missed
+by at most one member of \(K\).
+For a live \(t,y_t\) missing \(c\), choose \(m\in C\)
+presented at all of \(K\) and at \(y_t\), avoiding also
+the covered vacancy of protected \(y\) if it presents
+only \(c\) in \(R\). There are at most \(|K|+1\le3\)
+exclusions. Exchange a complete \((c,m)\)-component
+from one of \(t,y_t\) avoiding the root missing \(m\).
+No member of \(K\) loses a complementary colour,
+the protection persists, and the unique live pair
+for \(c\) dies without creating another. Repeat.
+
+This loses \(|K|\) slots. If \(y\) presents \(r\in R\),
+deletion of \(r\) makes \(y\) have host degree \(D-3\);
+all but at most one of the \(m\) common pure supports
+retain their edge to \(y\), losing a further slot.
+If \(sy\) exists, its colour must lie in \(R\): otherwise
+the fan \((s;x,y)\) is elementary with full missing union,
+so \(y\) misses all of \(R\). Choose \(r=\varphi(sy)\).
+Now all \(m\) supports retain their edge to \(y\), so none
+is an exception. The claimed combined loss follows in
+one actual table. If no table makes \(y\) present \(R\),
+its missing set is always \(R\), giving the stated triple.
+\end{proof}
+
+\begin{lemma}[Ordinary shared-six capacity]\label{lem:ordinary-shared-six}
+Let \(G\) be seven-critical of excess two, with a five-vertex,
+no degree-two vertices or special centres, and no four--five edge.
+If distinct five-vertices \(x,y\) have a common six-neighbour \(s\),
+then
+\[
+ |N(s)\cap N(x)\cap Q|,\ |N(s)\cap N(y)\cap Q|\le1 .
+\]
+If \(x,y\) are independent, then
+\[
+ |N(x)\cap N(y)\cap Q|+|N(x)\setminus Q|\le2,
+\]
+and symmetrically for \(y\).
+\end{lemma}
+\begin{proof}
+Take true colourings rooted at \(xs\), with missing sets \(M,N\)
+and two common present colours \(R\).
+If \(sy\) never uses \(R\), the fan \((s;x,y)\) is elementary
+in every root table and its missing sets cover the palette.
+Lemma~\ref{lem:three-owner-palette-boundary} contradicts
+\(S=2\). Thus some genuine root table has \(sy\) coloured
+in \(R\).
+ 
+Delete that colour and retain the root. The actual six-critical
+kernel has root degrees bounded by four and five. The tight
+or near-tight rule requires three good non-root neighbours
+at \(s\). Any common full neighbour of \(s,y\) retains both
+its legs at \(s,y\), since neither can have the colour of
+\(sy\). It cannot be good because the host degree of \(y\)
+is four. Among four retained non-root candidates at most two
+could be good if there were two such common neighbours.
+This proves the first bound; interchange the two owners
+for the other.
+
+For independent owners use the same true table and delete
+their stars. In Lemma~\ref{lem:joint}, \(U=N\cup R\),
+\(L=N\cup\{\varphi(sy)\}\) and \(|U\setminus L|=1\).
+Every other non-full neighbour of \(x\) gives a common
+or private flexible row, and every common full neighbour
+gives another common row. Let \(c\) count all nonroot
+common rows and \(f\) count all private \(x\)-rows with
+at least two actual vacancies after deleting the two stars.
+Lemma~\ref{lem:joint} implies \(c+f\le1\), hence the
+asserted bound. Interchange the owners
+for its symmetric form.
+\end{proof}
+
+\begin{corollary}\label{cor:triple-six-exclusive}
+In the same ordinary region a five-vertex with three
+six-neighbours shares none with an independent five-vertex.
+\end{corollary}
+\begin{proof}
+The non-full-neighbour term in Lemma~\ref{lem:ordinary-shared-six}
+would be three, exceeding two.
+\end{proof}
+
+\begin{lemma}[Three-marked capacity in the ordinary region]
+\label{lem:ordinary-three-marked}
+Let \(G\) be seven-critical of excess two, without degree-two
+vertices, special centres or four--five edges. Then each six-vertex
+has at most two five-neighbours.
+\end{lemma}
+\begin{proof}
+Suppose \(s\) has at least three five-neighbours.
+VAL forces exactly three, forming a set \(X\), and its
+other three neighbours \(P\) are full. At each root \(xs\),
+\(x\in X\), Lemma~\ref{lem:two-projection-capacity}
+gives \(h_0=3,h_2=0,\lambda=0\), so all \(P\) are pure
+(full vertices with no neighbour of degree at most four).
+Lemma~\ref{lem:cross-owner-loss} with \(K=\varnothing\)
+and the exclusion in Lemma~\ref{lem:three-owner-palette-boundary}
+give, for \(y\in V_5\setminus\{x\}\),
+\[
+ |N(y)\cap P|+\mathbf1_{sy\in E(G)}\le1.
+\]
+Varying the root \(x\) shows that \(P\) avoids \(X\), and
+every exterior five-owner has at most one neighbour in \(P\).
+
+Every five-owner adjacent to \(s\) has charge at least \(1/3\):
+this is the stated marked-owner bound if it has no
+five-neighbour, and the half-unit bound otherwise.
+Thus \(\mu(X)\ge1\). Let \(O=V_5\setminus X\) and \(z=|Z|\).
+Nonnegative charges give \(\mu(O)+z\le1\), so \(|O|\le4\).
+If \(z\ge1\), positivity of five-charges forces \(O\) empty.
+All three pure vertices of \(P\) would then be clean,
+contradicting \(z\le1\).
+Hence \(z=0\), and each member of \(P\) has a five-neighbour
+in \(O\). By the preceding incidence bound,
+\[
+ 3\le e(P,O)\le |O|\le4.
+\]
+If \(c\) of the three supports are private, then
+\(e(P,O)\ge c+2(3-c)=6-c\), hence \(c\ge2\).
+Their owners are distinct. A five-owner having a private
+support costs at least \(1/2\): if it has a five-neighbour,
+this is the given half-unit bound; otherwise two full
+neighbours are both private by \cite[Lemma 2.12(1)]{CLMZ},
+and with at least three full neighbours the private unit
+and two further quarter-units suffice.
+Since \(|O|\ge3\), we obtain
+\(\mu(O)\ge 1/2+1/2+1/4>1\), a contradiction.
+\end{proof}
+
+\begin{lemma}[Global marked-slot inequality]\label{lem:marked-slot}
+In the ordinary regime (no degree-two vertex, special centre,
+or four--five edge), put \(A=V_5\), \(W_m=N(A)\cap V_6\),
+\(a=|A|\), \(e=e(G[A])\), \(J=e(A,V_6)\), and
+\(\sigma=\sum_{x\in A}\mu(x)\). Put \(z=|Z|\). For each full vertex \(v\)
+put \(j_v=|N(v)\cap A|\), \(\ell_v=|N(v)\cap V_{\le4}|\).
+Let \(Q^*=\{v\in Q:\ell_v=0\}\) and
+\(Q^{**}=\{v\in Q:\ell_v\ge2\}\). Then
+\[
+ a+\sum_{\substack{v\in Q\\j_v\ell_v>0}}
+ j_v\left(\frac4{j_v+\ell_v}-1\right)
+ +e(W_m,V_{\le4})+e(W_m,Q^{**})
+ \le4\sigma+2e+5z.
+\]
+In particular, after the quartic--\(Q_3\) exclusion in
+Section~\ref{sec:widecore}, the sum is the number \(b\)
+of mixed four--five supports.
+\end{lemma}
+\begin{proof}
+At each marked six-vertex \(s\), the sharp two-projection
+bound of Lemma~\ref{lem:two-projection-capacity} gives at least as many pure full neighbours
+as its neighbours of degree at most five and its full
+neighbours with two or more neighbours of degree at most four,
+counted together. Summing over actual \(s\) gives
+\[
+\begin{aligned}
+ J+e(W_m,V_{\le4})+e(W_m,Q^{**})&\le e(W_m,Q^*)\le C,\\
+ C&=5z+\sum_{\ell_v=0,\ j_v>0}(4-j_v).
+\end{aligned}
+\]
+The last bound is VAL: a clean full vertex has at least
+two full neighbours, and a full vertex touching a five-owner
+has at least three. Let \(n_p\) count the nonclean pure
+vertices and \(L_p,L_m\) their and the other full vertices'
+incidences with \(A\), respectively. Ordinary payment gives
+\[
+ \sigma+a=n_p+\sum_{\ell_v>0,\ j_v>0}\frac{j_v}{j_v+\ell_v},
+ \qquad J=5a-2e-L_p-L_m.
+\]
+Subtract the second equality from \(C=5z+4n_p-L_p\)
+to obtain the stated inequality.
+\end{proof}
+
+
+\begin{lemma}[Three-owner rigidity]\label{lem:three-owner-rigidity}
+In the ordinary excess-two region with three independent
+five-owners, if all quartics meet only private or double
+supports, a triple support forces all five-supports to
+be triples and all five-owners to be all-high.
+\end{lemma}
+\begin{proof}
+Every triple meets all three owners. If any owner is
+marked, their number \(q\) is at most two, and every
+owner has at most one six-neighbour by the double- and
+triple-six rules. Each charge is at least
+\((3-1)/2-q/6\ge2/3\). Equality throughout forces one
+six-neighbour, two triples and two doubles at each
+owner. All six doubles are mixed by the three-common-high
+bound, contrary to Lemma~\ref{lem:marked-slot} (\(9>8\)).
+With no mark, charge at least \(2/3\) forces all supports
+to be triples.
+\end{proof}
+
+\begin{lemma}[Coverage surplus]\label{lem:coverage-surplus}
+Suppose that \(G\) is an ordinary seven-critical graph of excess two
+with no four--five edge, and that every support meeting a quartic
+has at most two low neighbours, all quartics having only full
+neighbours. For an isolated vertex of \(G[V_5]\), a support means
+a full neighbour. Assign weight \(1\) to supports whose low
+neighbours are all five-vertices and weight \(1/2\) to mixed
+four--five supports. For a set \(B\) of isolated five-vertices,
+write \(\Gamma(B)=N(B)\cap Q\) and
+\[
+ F(B)=\sum_{q\in\Gamma(B)} w(q)-|B|.
+\]
+Assume also the local exclusions of Lemmas~\ref{lem:ordinary-no-double-strong}
+and~\ref{lem:ordinary-no-four-strong} whenever mixed supports occur.
+If there are no mixed supports, these two hypotheses are
+vacuous; in particular the lemma applies in the minimum-five
+case independently of the mixed-region classification.
+Then \(F(B)\ge1\) for nonempty \(B\), and \(F(B)\ge3/2\)
+when \(|B|\ge2\). For a singleton, equality at one requires
+three six-neighbours and two private full supports.
+\end{lemma}
+\begin{proof}
+Redistribute the unit of every pure five-support meeting \(B\)
+equally among its neighbours in \(B\). A mixed support still pays
+one half to its unique five-neighbour. Subtract one at each member
+of \(B\). Each resulting charge \(\nu\) is at least the original
+charge and hence at least \(1/4\); their sum is \(F(B)\), a
+half-integer.
+
+For \(|B|\ge5\), this already gives \(F(B)>1\).
+For \(|B|=4\), equality at one would force every owner to have
+original and redistributed charge \(1/4\), thus five \(Q_4\)
+supports. Equality of the redistribution forces all four low
+neighbours of each such support to lie in \(B\).
+The five common saturated supports contradict
+Section~\ref{sec:saturated}.
+
+For \(|B|=3\), every redistributed share is at least \(1/3\).
+An all-high owner costs at least \(2/3\), a double-six owner
+at least \(1/2\) by Proposition~\ref{prop:double-six-q2},
+and a three-six owner one by \cite[Lemma 2.12(1)]{CLMZ}.
+The remaining owner has four full neighbours and costs at least
+\(1/3\). If the total were at most one, all three owners would
+have four common pure supports and one six-neighbour, contrary
+to Proposition~\ref{prop:three-high}.
+For \(|B|=2\), each share is at least \(1/2\); the only way to
+have total at most one is that both owners have two six-neighbours
+and three supports of share \(1/2\). At most one support of
+each can be mixed, so they have at least two common pure supports,
+contrary to Corollary~\ref{cor:double-six-pair}.
+
+For a singleton let \(s\) be its six-neighbour count and \(p\)
+its pure support count. Its redistributed charge is
+\((3-s+p)/2\). For \(s=0\) this exceeds one; for \(s=1\) equality
+would require four mixed supports; for \(s=2\) there are at
+least two pure supports. The last two restrictions are the
+assumed local exclusions. For \(s=3\) both supports are private
+by \cite[Lemma 2.12(1)]{CLMZ}. This proves the claim.
+\end{proof}
+

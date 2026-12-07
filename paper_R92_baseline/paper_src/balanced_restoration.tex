@@ -1,0 +1,42 @@
+\section{Restoring two stars by orientation}
+\label{sec:balanced-restoration}
+\begin{lemma}[Two-star orientation]\label{lem:two-star-orientation}
+Let \(x,y\) be independent vertices of equal degree in a finite
+simple graph. Suppose each has at most one neighbour not shared
+with the other. In a proper \(D\)-colouring of \(G-\{x,y\}\),
+select two distinct missing colours at each common neighbour
+and one missing colour at each private neighbour.
+All selected vacancies are in the actual colouring with
+both stars deleted, not in a colouring of the original graph.
+If every colour is selected at most twice, the two stars can
+be restored. The same holds if exactly one colour is selected
+three times, all others at most twice, and some colour is
+not selected.
+\end{lemma}
+\begin{proof}
+For the second assertion let \(b\) be selected three times and
+let \(m\) be unselected. At a row selecting \(b\), reselect \(m\)
+if it is missing there. Otherwise switch the complete
+\((b,m)\)-component from that row. The row now misses \(m\)
+instead of \(b\). At the other endpoint, if tracked, replace
+a selected \(b\) by \(m\) only if that selected missing colour
+changes. If the other endpoint instead loses a missing \(m\),
+no selected colour is lost, since \(m\) was unselected.
+All interior vertices preserve their missing sets.
+The frequency of \(b\) is now at most two and that of \(m\)
+at most two; other frequencies are unchanged.
+
+Make a colour multigraph with one edge for each common row,
+joining its two selected colours. If there are private rows,
+there is one at each owner; combine their two selected colours
+into a single edge, possibly a loop, whose direction is prescribed
+from the private colour for \(x\) to that for \(y\).
+The degree of a colour (counting a loop twice) is its selection
+frequency, hence at most two. Orient every path and cycle
+consistently, respecting the one prescribed direction if present.
+For every common row assign the tail colour to its \(x\)-edge
+and the head colour to its \(y\)-edge; use the prescribed private
+assignments. Each owner uses any colour at most once and each
+physical row uses distinct colours that were actually missing.
+This is a proper restoration.
+\end{proof}

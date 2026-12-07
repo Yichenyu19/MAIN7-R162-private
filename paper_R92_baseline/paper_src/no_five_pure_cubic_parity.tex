@@ -1,0 +1,30 @@
+\paragraph{No quartics and no five-vertices.}
+Here \(Q=L\cup Z\), with \(z=S\le2\).
+VAL excludes \(g=0\), and
+Lemma~\ref{lem:two-receiver-structure} gives \(g=z=2\).
+Writing \(f=e(L,W)\le6\) and \(I=e(W,Q)\),
+the degree identity gives
+\[
+ 14=e(L,Z)+I-f+2e(G[Z]),\qquad
+ \max\{2w,w(7-w)\}\le I\le8,
+\]
+so \(w\le1\).
+
+In a true root colouring let \(U\) be the union of the
+two root missing sets. For any nonroot \(v\), put
+\(m_v=|\miss(v)\cap U|\), and let \(R_v\) be the sum of the
+missing-set sizes of all other nonroots. Every colour in
+\(U\) is absent at exactly one root. Since each colour has
+the same vacancy parity as the order,
+\[
+ R_v\ge
+ \begin{cases}
+ m_v,&n\text{ odd},\\
+ |U|-m_v,&n\text{ even}.
+ \end{cases}
+\]
+Root at a cubic and one of its full supports, and take
+\(v\) to be the other cubic. Then \(|U|=6\) and
+\(m_v\in\{3,4\}\), while \(R_v=w\): all remaining
+nonroots are full or six-vertices. Either parity requires
+\(w\ge2\), a contradiction.

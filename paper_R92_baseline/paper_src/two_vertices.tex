@@ -1,0 +1,233 @@
+\section{Excluding vertices of degree two}\label{sec:degree-two}
+\label{sec:two-vertices}
+
+\begin{lemma}[Palette-position routing]\label{lem:palette-routing}
+On a connected finite graph, token--vacancy slides realize
+any vacancy set of the same size. With at least one vacancy,
+if deleting any position leaves the graph connected, a specified
+token can be moved to any position and then a vacancy to any
+other position. On a star, two vacancies suffice to move a
+specified token to any position.
+\end{lemma}
+\begin{proof}
+On a spanning tree fix each leaf by sliding the nearest
+required occupancy to it, then delete the leaf. For the second
+claim, follow a path to the token's target, routing a vacancy
+to each next position without moving the token. For a star,
+first bring the token to the centre (freeing it if needed).
+If the target leaf \(p\) is occupied and \(r,s\) are vacant
+leaves, slide in succession centre to \(r\), \(p\) to centre,
+centre to \(s\), \(r\) to centre, centre to \(p\).
+\end{proof}
+
+\begin{lemma}[Locked-palette path obstruction]\label{lem:locked-palette}
+In a proper colouring let \([D]=A\sqcup B\), with \(u\) missing
+exactly \(A\) and \(z\ne u\). Suppose every table reached by
+complete cross-palette exchanges from the endpoint \(z\)
+preserves \(\miss(u)=A\) and has no complete cross-palette
+path with endpoints \(u,z\). Then a simple \(u,z\)-path of the indicated length
+is impossible under the corresponding conditions:
+\[
+\begin{array}{c|c|c}
+\text{length}&\text{palette sizes}&|\miss(z)|\\ \hline
+1&|A|,|B|\ge1&\ge1\\
+2&|A|\ge2,\ |B|\ge1&\ge1\\
+3&|A|,|B|\ge2&\ge2\ (\ge3\text{ if }|A|=2).
+\end{array}
+\]
+\end{lemma}
+\begin{proof}
+All permitted exchanges avoid \(u\); at \(z\) they realize
+token--vacancy slides on \(K_{A,B}\). The first path colour
+\(p\in B\) is fixed. For length one, move any vacancy to \(A\):
+the single edge would be the forbidden cross-palette path.
+
+For length two, put its last colour \(e\) in \(A\) by moving
+it to an \(A\)-vacancy if necessary (first creating one).
+If \(z\) presents \(p\), free an \(A\)-position other than
+\(e\) if needed, and move \(p\) there. The \(p,e\)-path is
+now complete, impossible.
+
+For length three write \(p,e,f\) for the path colours.
+The middle colour \(e\) can never be missing at \(z\).
+If \(e\in A\) is missing, keep it vacant and use
+Lemma~\ref{lem:palette-routing} on \(K_{A\setminus\{e\},B}\)
+to move the last-edge token to \(p\); there is a remaining
+vacancy, or two in the star case. The \(p,e,p\)-path is complete.
+If \(e\in B\) is missing, move \(f\) into \(A\) if needed,
+using another vacancy to free an \(A\)-position. Exchange
+\(f,e\) at \(z\): the middle edge changes to a now missing
+\(A\)-colour, reducing to the preceding case.
+Now make \(z\) miss \(p\). If the middle colour is in \(B\),
+exchange it with an \(A\)-vacancy, creating one using a
+vacancy other than \(p\) if needed. The middle edge must
+change to that \(A\)-colour, or it would have a missing
+colour at \(z\). Thus \(e\in A\) and \(z\) misses \(p\).
+Exchange \(e,p\) from \(z\). The middle edge lies on the
+path from \(u\) and is unchanged, but its colour is now
+missing at \(z\), a contradiction.
+\end{proof}
+
+\begin{lemma}[Elementary palette boundary]\label{lem:palette-lock}
+Let \(T\) be elementary with full missing union in every
+proper colouring of a fixed edge-deleted graph. For \(u\in T\)
+and \(z\notin T\), the three path obstructions of
+Lemma~\ref{lem:locked-palette} hold with \(A=\miss(u)\).
+The same holds if, instead, every complete cross-palette path from
+\(u\) ends in \(T\setminus\{u\}\) in all tables reached by
+exterior endpoint exchanges.
+\end{lemma}
+\begin{proof}
+In the elementary case the complete \((a,b)\)-path from
+\(u\), \(a\in A,b\in B\), ends at the unique other member
+missing \(b\), or its exchange breaks elementarity.
+In either case an exchange from \(z\notin T\) avoids \(u\),
+since otherwise both would be endpoints. Inductively the
+root palette stays fixed and Lemma~\ref{lem:locked-palette}
+applies.
+\end{proof}
+
+Work under \(S\le2\), and let \(T\ne\varnothing\) be the set of
+degree-two vertices. The two neighbours of \(x\in T\) have degree
+seven and are called its parents. The parent pairs are disjoint, by
+the adjacency lemma. There are no edges between different pairs, by
+the tight-edge path rule \cite[Lemma 2.4]{CLMZ}. Call any vertex outside
+\(T\) and the parent pairs with a parent neighbour a donor. The same path rule makes
+every donor a seven-vertex with no neighbour of degree at most five.
+Each donor transfers its unit of charge to parents only
+\cite[Proposition 3.2 and R1]{CLMZ}. A parent starts with one unit and
+sends two to its vertex of degree two.
+
+\subsection{Adjacent parents}
+Suppose \(x\) has adjacent parents \(a,b\). In a colouring of \(G-x\),
+the parents have the same missing colour, since two different
+colours would restore the legs at \(x\). Remove \(ab\) to obtain a
+colouring of \(G-x-ab\) with a common two-colour missing set \(A\)
+at \(a,b\). The missing sets stay equal after every complete
+exchange. At a first failure one set has changed by a single colour
+and the other is unchanged, so their intersection colours \(ab\)
+and the two different remaining colours restore the legs at \(x\).
+Write \(B\) for the complement of the current \(A\). Every
+two-colour path from \(a\) across \(A,B\) ends at \(b\), since its
+exchange would otherwise break equality. Thus an exchange across
+\(A,B\) from a third endpoint leaves all edges at \(a,b\) fixed.
+
+Lemma~\ref{lem:locked-palette}, with \(|A|=2,|B|=5\),
+excludes every path \(avwz\) with \(z\in T\setminus\{x\}\):
+such a vertex misses five colours in the actual graph
+\(G-x-ab\).
+
+The donors of the adjacent pair therefore have no other parent
+neighbours. Each parent receives at least \(5/2\) units from its
+five donors, and the two parents together retain at least three
+units. This contradicts \(S\le2\).
+
+\subsection{Donor incidence in a rooted colouring}
+All pairs are now independent. Put \(t=|T|\) and let \(n_D\) be the
+number of donors. Every parent has six donor neighbours. The sum
+of the final charges on the donors and parents is \(n_D-2t\), so
+\(n_D\le2t+2\).
+
+In a true colouring of \(G-xa\) with \(x\in T\) and parent \(a\),
+the root endpoints miss complementary sets of colours. For
+\(i\in T\setminus\{x\}\), let \(L_i\) be the two colours on its
+legs. A donor \(d\) adjacent to \(a\) chooses one leg at each
+nonroot vertex that it meets, by choosing a parent adjacent to \(d\).
+Write \(p_i\) for the colour on the chosen leg at \(i\).
+The following rules hold for two distinct such vertices \(i,j\):
+\[
+ \begin{split}
+ p_i\ne p_j &\ \Longrightarrow\ p_i\in L_j\text{ or }p_j\in L_i,\\
+ p_i=p_j,\ d\text{ sees both root parents}
+            &\ \Longrightarrow\ L_i\ne L_j .
+ \end{split}                                                     \tag{*}
+\]
+These are Fact 1(b) and (a) in the proof of
+\cite[Lemma 2.7]{CLMZ}: the physical fork and kite have
+distinct vertices, and the root missing sets cover the palette.
+That lemma gives at most five parent neighbours per donor.
+We also need the distribution at equality.
+
+Any three nonroot selections are distinct by Claim A
+in that proof: its argument uses only the first rule of
+\((*)\), complete exchanges and a common missing colour
+(exists since \(7>3\cdot2\)), not the six-parent assumption.
+
+For \(r\ge3\) nonroot terminals, the pair condition thus needs
+\(\binom r2\) cross-occurrences on \(r\) unselected legs.
+Hence \(r=3\), with their unselected colours a permutation
+of the three selected colours. No terminal can then be
+doubly incident, since changing its selection would repeat
+a colour. Re-rooting at a different terminal shows that a
+donor meeting at least four terminals has exactly four
+single incidences. Consequently a five-parent donor has
+distribution \(2,2,1\).
+
+Let \(q\) be the number of five-parent donors. We have
+\[
+ 12t\le5n_D\le5(2t+2),
+ \qquad q\ge12t-4n_D\ge4t-8.
+\]
+Since \(n_D\ge6\), this gives \(2\le t\le5\).
+
+\subsection{Equal leg sets and separation}
+A five-parent donor single at \(x\) and double at \(i,j\)
+forces \(L_i=L_j\) by the first rule of \((*)\), using choices
+from the two set differences. This holds in all \(x\)-rooted
+tables, since the root can be moved to the other parent by
+moving the sole leg colour, preserving all nonroot leg sets.
+Equivalence under universal leg-set equality has classes of
+size at most two: an exchange of a present and a missing colour
+at one member can change the set at only one other member.
+For an equivalent pair \(i,j\), every such exchange at \(i\)
+therefore ends at \(j\).
+
+No donor meeting \(x,i\) can also meet a terminal
+\(k\notin\{x,i,j\}\). Otherwise root at its parent of \(x\)
+and replace both colours of \(L_i\) by different colours
+outside \(L_i\cup L_k\), on complete components ending at \(j\).
+The set \(L_k\) stays fixed, even if \(k\) is an internal
+vertex of a swapped path. The disjoint leg sets violate \((*)\). A five-parent donor double at \(x\) cannot
+meet both \(i,j\) either: one is double and permits equal
+selections, violating the second rule. Its two other terminals
+must therefore avoid every equivalent pair.
+
+All five-parent donors single at \(x\) and double at the same
+\(i,j\) select the same parent of \(x\). Otherwise root at \(i\);
+the two opposite selections available at \(x\), against both
+choices at \(j\), force \(L_x=L_j\) by the first rule of \((*)\)
+and then violate its second rule.
+
+\subsection{Donor class deficit}
+We find two parents of distinct terminals with identical
+donor neighbourhoods. If \(t=2\), all four parents see the
+same six donors. For \(t\ge3\) we have \(q>0\); choose a terminal
+\(x\) with a five-parent donor single at \(x\), and let \(r\) be the
+number of its distinct double pairs. These are disjoint, so
+\(1\le r\le\lfloor(t-1)/2\rfloor\). A five-parent donor
+double at \(x\) needs two terminals outside the pairs.
+If \(3\le t\le4\), there is only one pair and at most one
+remaining terminal. No five-parent donor is double at \(x\).
+The opposite parent has six smaller-load donors, although
+\(n_D-q\le10-2t\le4\), impossible.
+For \(t=5\), every donor has load five. The two parents have
+equal positive single counts, hence use distinct pairs.
+Thus \(r=2\), there is no double at \(x\), and each class
+has six donors, exhausting the donor neighbourhoods of
+its five parents.
+
+In either surviving case choose parents \(a,p\) of distinct
+terminals \(x,z\) with identical donor neighbourhoods,
+and let \(b,w\) be their other parents.
+In a colouring of \(G-x\), \(a,b\) miss the same \(\beta\)
+and each complete \((\beta,c)\)-path from \(a\) ends at \(b\);
+otherwise an exchange restores \(x\).
+If \(z\) presents \(\beta\), exchange it with a missing colour
+at \(z\) on its separate component. Write \(\alpha,\delta\)
+for the resulting colours on \(pz,wz\), neither equal to
+\(\beta\). Delete \(z\) and interchange the two donor columns
+\(a,p\). Their domains coincide, so all donor colour sets
+and the rest of the colouring are preserved. The holes
+at \(a,b,p,w\) are now \(\alpha,\beta,\beta,\delta\).
+Restore \(xa,xb,zp,zw\) with these colours, contradicting
+criticality. This excludes the degree-two case.

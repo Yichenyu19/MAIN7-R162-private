@@ -1,0 +1,148 @@
+\section{Directed restoration at a shared six-neighbour}
+\label{sec:common-two-six}
+
+Delete the stars of independent vertices \(x,y\) with common
+neighbour \(s\), and properly colour the remaining graph with \(D\) colours.
+A row is a physical neighbour with its missing set. Assign
+all deleted edges except \(xs\) distinct missing colours at
+each row and distinct colours at each owner. Let \(U,V\)
+be the assigned palettes at \(x,y\). At \(s\) let \(ys\)
+use \(\rho\) and let \(L\subseteq U\) be a set of missing
+colours containing \(\rho\). Write \(N=L\setminus\{\rho\}\),
+\(Z=U\setminus L\), \(M=[D]\setminus U\).
+All row vacancies refer to the actual colouring after
+deleting both stars; the assignments to absent edges
+are tracked separately. Whenever \(ys\) is reselected,
+\(\rho\) changes and \(N=L\setminus\{\rho\}\) is
+recomputed before the next transfer.
+
+A palette transfer slides an occupied \(y\)-colour to a
+vacant one across \(N,M\), fixing \(L,\rho\) and all
+\(x\)-assignments, or restores the graph. For \(n\in N,m\in M\)
+let \(P\) be the \(y\)-row of the occupied colour and \(Q\)
+the \(x\)-row of \(n\). If \(P=Q\), it misses both colours
+and is isolated in \((n,m)\); exchange from \(s\) if needed
+and fill \(xs=m\). Otherwise reselect at \(P\) if possible,
+or exchange its complete \((n,m)\)-component. Update its
+\(y\)-assignment. If \(s\) gains \(m\), fill \(xs=m\); if
+\(Q\) loses \(n\) and gains \(m\), reassign \(Q\) and fill
+\(xs=n\). Otherwise all required assignments remain legal.
+All transfers preserve the missing status of \(Z\)-colours.
+
+\begin{lemma}[One-slot joint restoration]\label{lem:joint}
+Suppose \(|M|\ge1,\ |N|\ge2,\ Z=\{z\}\) and
+\(|V|\le|M|+|N|\). If the number of nonroot common rows
+plus the number of private \(x\)-rows missing at least two
+colours exceeds one, restoration is possible.
+\end{lemma}
+\begin{proof}
+Assume noncolourability. On \(K_{N,M}\) there is a vacancy,
+and two if \(y\) uses \(z\). Route vacancies by
+Lemma~\ref{lem:palette-routing}; with two vacancies one
+may reserve an unused \(N\)-position, since deleting it
+leaves the graph connected. Freeing a member of \(N\)
+allows \(ys\) to be reselected there.
+
+Write \(Q_l\) for the \(x\)-row labelled \(l\).
+A restoration path starts at \(a\in L\), optionally with
+a prefix to \(z\): its row is common with head \(z\), or
+private missing \(z\notin V\). If \(\rho\ne a\), and \(a\)
+is unused at \(y\) when the path starts with a common row,
+a terminal common row with \(M\)-head, or a private one
+missing an \(M\)-colour, restores: use the \(M\)-colour
+at \(x\), interchange terminal assignments if common,
+shift the prefix (to \(z\) at \(x\), and \(a\) at \(y\)
+if common), and fill \(xs=a\). A common terminal after
+a private prefix adds the unused \(z\) at \(y\).
+
+A common terminal with head other than \(z\) restores.
+Select \(\rho\ne a\), tracking its head token, and move
+the token to \(m\in M\): if in \(N\), use a vacant
+\(M\)-position or first free one by a slide into \(N\).
+If \(a\) is occupied, slide its token to a vacant
+\(M\)-position; if none exists, take a vacant \(v\in N\),
+write \(r=\rho\), and perform
+\[
+ m\to v,\ a\to m,\ ys:a,\ m\to r,\ v\to m,\ ys:v .
+\]
+Here each arrow moves a token to the current vacant
+position by the palette-transfer rule. The first two
+transfers free \(a\); selecting \(ys=a\) releases \(r\)
+and makes \(r\) a member of the updated \(N\).
+The next two transfers free \(v\); selecting \(ys=v\)
+is legal since \(v\in L\) remains missing at the row.
+If any intermediate transfer restores the graph we
+stop immediately. Otherwise all assignments remain
+legal throughout, the head ends in \(M\), \(a\) is
+unused, and \(\rho\ne a\). This works also for
+\(|M|=1\).
+
+A private terminal with an extra non-\(z\) vacancy restores.
+Prepare \(\rho\ne a\) and \(m\in M\setminus V\), reserving
+\(a\) unused at \(y\) for a common prefix (then \(z\in V\)
+ensures two vacancies). The extra vacancy persists in
+number outside \(z\); choose one, \(e\). If \(e\in M\),
+restore. If \(e=\rho\), choose \(b\in L\setminus\{a,e\}\);
+slide its \(y\)-token, if any, to \(m\), then reselect
+\(ys=b\). Now \(e\in N\setminus V\) is still missing at the
+terminal, although \(m\) may be used at \(y\).
+In all cases \(e\in N\) and at least one of \(e,m\) is
+unused at \(y\). Switch the terminal's complete \((e,m)\)
+component unless \(m\) is already missing there.
+If \(s\) gains \(m\), fill \(xs=m\); if \(Q_e\) gains
+\(m\) instead of \(e\), reassign it and fill \(xs=e\).
+Otherwise the terminal gains \(m\); update an affected
+\(y\)-assignment by exchanging \(e,m\), at least one
+being unused at \(y\). A row missing both is isolated.
+The prefix survives: \(z\) is untouched, and if \(e=a\)
+is reserved then both \(e,m\) were unused at \(y\).
+Restore along the path.
+
+Thus a counted \(L\)-row is common with head \(z\), or
+private missing exactly its label and \(z\).
+For such a private row \(P\) labelled \(a\), prepare
+\(\rho\ne a\) and \(m\in M\setminus V\). Its complete
+\((z,m)\)-component must join \(Q_z\): otherwise switch
+at \(P\) (or use \(m\) directly), updating a \(y\)-assignment
+\(z\to m\) if affected, and restore at \(s\) or at \(P\).
+Two such private rows are impossible by preparing
+\(\rho\) away from both labels and freeing \(m\).
+
+If \(y\) uses \(z\) at \(Y_z\), this third missing-\(z\)
+endpoint is outside the locked path. Switch there or
+reselect \(m\), restoring at \(s\) or freeing \(z\) at \(y\).
+A common \(L\)-row would now have an \(M\)-head, impossible.
+Two common \(L\)-rows cannot both have head \(z\).
+Hence at most one \(L\)-row counts, and if it does, it
+supplies an available prefix to \(Q_z\). The terminal
+rules forbid \(Q_z\) from counting then. Missing-set
+sizes are invariant, so at most one row counts.
+\end{proof}
+
+\begin{corollary}[Common full neighbours of a double-six owner]
+\label{cor:double-six-pair}
+Two independent five-vertices in a seven-critical graph
+cannot have two common full neighbours if one has at least
+two six-neighbours.
+\end{corollary}
+\begin{proof}
+Let \(x\) be the owner with two six-neighbours. If none
+of its six-neighbours is adjacent to \(y\), use a private
+six-root and another private six-neighbour in
+Proposition~\ref{prop:private-two-common}.
+Otherwise take a shared six-root \(xs\). If \(sy\) uses
+\(M\) in every true root table, the fan \((s;x,y)\)
+is elementary with full missing union in every table.
+This contradicts Lemma~\ref{lem:palette-lock} at another
+six-neighbour of \(x\). Hence in some table \(sy\) uses
+\(R\), and after deleting both stars the one-slot
+restoration of Lemma~\ref{lem:joint} applies to the two
+common full rows. This proves the claim.
+\end{proof}
+
+For two double-six owners sharing a six-neighbour, the
+same argument gives the stronger bound of no common full
+neighbour: the extra six-neighbour of \(x\) contributes
+a common or flexible private row besides the common full
+row. The ordinary case without a second six-neighbour
+is covered by Lemma~\ref{lem:ordinary-shared-six}.
