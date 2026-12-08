@@ -2,6 +2,9 @@
 
 A Lean 4 formalization of an edge-density theorem for finite simple 7-critical graphs.
 
+**Zhen Wang (王震)** · School of Mathematics, China University of Mining and Technology  
+Contact: w1957474816@gmail.com
+
 [![Independent verification](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/actions/workflows/main7-replay.yml/badge.svg)](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/actions/runs/47845982944)
 
 ## Main theorem
@@ -69,6 +72,6 @@ Use the specified build target rather than a bare `lake build`: the snapshot con
 
 The formal theorem has passed independent machine verification. The [R92 manuscript](paper_R92_baseline/) is a historical draft, not the final paper corresponding to the certified proof. Manuscript synchronization, external peer review and literature-based priority assessment remain pending.
 
-AI tools contributed to the research and formalization. A detailed contribution statement, author list and licensing terms are to be finalized before the formal manuscript release.
+AI tools contributed to the research and formalization. A detailed contribution statement and final manuscript authorship are to be confirmed before manuscript release. No new license is granted by this README; licensing terms for original contributions remain pending. Existing third-party licenses remain applicable.
 
-For reproducibility, refer to the frozen revision and verification run linked above. Formal verification does not by itself establish originality or replace mathematical peer review.
+For citation metadata, see [CITATION.cff](CITATION.cff). For reproducibility, refer to the frozen revision and verification run linked above. Formal verification does not by itself establish originality or replace mathematical peer review.
