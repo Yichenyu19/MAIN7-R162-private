@@ -17,7 +17,7 @@ Consequently, its average degree satisfies
 
 $$\overline d(G)\geq 6+\frac{4}{|V(G)|}.$$
 
-This establishes the maximum-degree-7 case of the Vizing average degree conjecture with a stronger bound. No claim is made for arbitrary maximum degree.
+This establishes the maximum-degree-7 case of the Vizing average degree conjecture. The conjectured inequality $2|E(G)|\geq 6|V(G)|+3$ is equivalent to the displayed edge bound by parity. No claim is made for arbitrary maximum degree.
 
 ## Formal proof
 
