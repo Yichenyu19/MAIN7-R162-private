@@ -1,39 +1,74 @@
-# MAIN7 — R162 private verification snapshot
+# The Vizing Average Degree Conjecture for Maximum Degree 7
 
-**Status:** verified in the original Lean workspace; independent empty project-cache rebuild pending. Not a public release or peer-reviewed manuscript.
+A Lean 4 formalization of an edge-density theorem for finite simple 7-critical graphs.
 
-For every finite connected simple 7-edge-critical graph G, the theorem proves |E(G)| >= 3|V(G)| + 2.
+[![Independent verification](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/actions/workflows/main7-replay.yml/badge.svg)](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/actions/runs/47845982944)
 
-## Certified entry
+## Main theorem
 
-`Main7A2.Lean1R143.main7_verified` in `Main7A2/Lean1R143FinalCertified.lean`.
+Let $G$ be a finite simple connected graph of maximum degree 7 that is not 7-edge-colourable, but becomes 7-edge-colourable upon deletion of any edge. Then
+
+$$|E(G)|\geq 3|V(G)|+2.$$
+
+Consequently, its average degree satisfies
+
+$$\overline d(G)\geq 6+\frac{4}{|V(G)|}.$$
+
+This establishes the maximum-degree-7 case of the Vizing average degree conjecture with a stronger bound. No claim is made for arbitrary maximum degree.
+
+## Formal proof
+
+The certified theorem is [`Main7A2.Lean1R143.main7_verified`](Main7A2/Lean1R143FinalCertified.lean). The public verification entry point is [`Verify.lean`](Verify.lean).
 
 ```lean
 import Main7A2.Lean1R143FinalCertified
+
 #check Main7A2.Lean1R143.main7_verified
 #print axioms Main7A2.Lean1R143.main7_verified
 ```
 
-Only mathematical premise: `Main7.SevenCritical G`. Expected transitive axioms: propext, Classical.choice, Quot.sound. No sorryAx.
+The mathematical hypothesis is `Main7.SevenCritical G`, defined in [Main7/Critical.lean](Main7/Critical.lean).
+
+## Verification
+
+The frozen R162 development was independently rebuilt on a GitHub-hosted Ubuntu runner on 7 December 2026 (UTC).
+
+| Check | Result |
+| --- | --- |
+| Frozen source integrity | 1,170 files verified |
+| Rebuild from empty project cache | Passed |
+| Lake build tasks (including dependencies) | 4,218 completed |
+| Endpoint check with `--trust=0` | Passed |
+| Transitive axioms | `propext`, `Classical.choice`, `Quot.sound` |
+| `sorryAx` or additional axioms in endpoint | None |
+
+[Verification run and logs](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/actions/runs/47845982944) · [Frozen source revision](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/tree/8660a31d52ecf92c244337e878777f5004c37004)
+
+The rebuild reused upstream Mathlib caches, not project build artifacts. The axiom result applies to the certified endpoint and its transitive dependencies.
 
 ## Reproduction
 
-Pinned Lean: leanprover/lean4:v4.34.0-rc1.
-Pinned mathlib: 3a2e014f23f1bd4a36997bfc2362fea92afd1571.
-Other package revisions are in lake-manifest.json.
-
-From a new copy of this directory with Elan, Git and the pinned dependencies available:
+Install Git and [Elan](https://github.com/leanprover/elan), then run:
 
 ```sh
+git clone https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7.git
+cd Vizing-Average-Degree-Delta7
+git checkout 8660a31d52ecf92c244337e878777f5004c37004
 lake exe cache get
 lake build +Main7A2.Lean1R143FinalCertified:olean
-lake env lean Verify.lean
+lake env lean --trust=0 Verify.lean
 ```
 
-For an independent replay, start with no project .lake/build directory. Upstream mathlib caches may be reused if identified separately. Do not run a bare lake build: this snapshot intentionally contains only the transitive project import closure of the certified endpoint.
+- Lean: `leanprover/lean4:v4.34.0-rc1`
+- Mathlib: `3a2e014f23f1bd4a36997bfc2362fea92afd1571`
+- Other dependency revisions: [lake-manifest.json](lake-manifest.json)
 
-SOURCE_SHA256.json records hashes of 1,170 frozen files (1,167 project Lean modules and three dependency files). BUILD_ORDER.txt records the postorder of the import traversal. These are source closure checks, not evidence that a fresh build has finished. Verify.lean is a separate release-facing check.
+Use the specified build target rather than a bare `lake build`: the snapshot contains the project import closure of the certified endpoint. [SOURCE_SHA256.json](SOURCE_SHA256.json) records 1,167 project Lean modules and three dependency files; [BUILD_ORDER.txt](BUILD_ORDER.txt) records the import traversal order.
 
-## Scope and provenance
+## Manuscript and research status
 
-The original R92 manuscript is a historical baseline; the final formalization has alternative branches and requires manuscript synchronization. Authorship, citations, licensing and priority must be confirmed before public distribution. Preserve original proof source hashes while auditing. Do not add unrelated research, environment credentials, private chat logs or compiled caches to any remote repository.
+The formal theorem has passed independent machine verification. The [R92 manuscript](paper_R92_baseline/) is a historical draft, not the final paper corresponding to the certified proof. Manuscript synchronization, external peer review and literature-based priority assessment remain pending.
+
+AI tools contributed to the research and formalization. A detailed contribution statement, author list and licensing terms are to be finalized before the formal manuscript release.
+
+For reproducibility, refer to the frozen revision and verification run linked above. Formal verification does not by itself establish originality or replace mathematical peer review.
