@@ -1,0 +1,10 @@
+The Vizing Average Degree Conjecture for Maximum Degree 7
+Copyright (c) 2026 Zhen Wang (王震), for original contributions to the extent of rights held.
+
+Original Lean proof source and associated build tooling are licensed under the Apache License, Version 2.0. See LICENSE.
+
+Scope: original contributions in Main7/, Main7A2/, Verify.lean and associated build configuration and verification tooling. Manuscripts, including paper_R92_baseline/, are not included in this grant. Other materials are not newly licensed by this notice.
+
+Third-party material remains subject to its applicable original licenses and notices. Lean and Mathlib are upstream dependencies; their respective licenses apply to their code. No claim of ownership over upstream or third-party material is made.
+
+AI tools contributed to the research and formalization. See README.md for research status and CITATION.cff for citation metadata.
