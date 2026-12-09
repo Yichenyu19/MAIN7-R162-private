@@ -49,6 +49,22 @@ The frozen R162 development was independently rebuilt on a GitHub-hosted Ubuntu 
 
 The rebuild reused upstream Mathlib caches, not project build artifacts. The axiom result applies to the certified endpoint and its transitive dependencies.
 
+## Manuscript (preprint)
+
+The current manuscript corresponding to the certified theorem is available here:
+
+- [Full manuscript (PDF)](paper/MAIN7_R208_preprint.pdf)
+- [Standalone LaTeX source](paper/MAIN7_R208_preprint.tex)
+- [SHA-256 checksums](paper/SHA256SUMS.txt)
+
+The manuscript has 149 pages: 54 pages of main text and 95 pages of technical appendices and references. The earlier [R92 manuscript](paper_R92_baseline/) is retained as a historical draft and is superseded by this R208 manuscript.
+
+**Preprint status:** This manuscript has not been externally refereed. Literature-based priority assessment remains pending. Formal verification checks the stated theorem in the Lean development; it does not by itself establish originality or replace mathematical peer review.
+
+### AI Use Disclosure
+
+ChatGPT (OpenAI) was used in the research and preparation of this manuscript, contributing to mathematical exploration, proof development, computational experiments, Lean formalization, and manuscript drafting and revision. The author takes responsibility for the accuracy and integrity of the final work.
+
 ## Reproduction
 
 Install Git and [Elan](https://github.com/leanprover/elan), then run:
@@ -68,10 +84,8 @@ lake env lean --trust=0 Verify.lean
 
 Use the specified build target rather than a bare `lake build`: the snapshot contains the project import closure of the certified endpoint. [SOURCE_SHA256.json](SOURCE_SHA256.json) records 1,167 project Lean modules and three dependency files; [BUILD_ORDER.txt](BUILD_ORDER.txt) records the import traversal order.
 
-## Manuscript and research status
+## Software and manuscript licensing
 
-The formal theorem has passed independent machine verification. The [R92 manuscript](paper_R92_baseline/) is a historical draft, not the final paper corresponding to the certified proof. Manuscript synchronization, external peer review and literature-based priority assessment remain pending.
+Original Lean proof source and associated build tooling, to the extent of rights held by the author, are licensed under Apache-2.0. Manuscripts are excluded from this grant. The manuscript files are not covered by the Apache-2.0 license grant; see [NOTICE](NOTICE). Existing third-party licenses remain applicable.
 
-AI tools contributed to the research and formalization. A detailed contribution statement and final manuscript authorship are to be confirmed before manuscript release. Original Lean source and associated build tooling, to the extent of rights held by the author, are licensed under Apache-2.0. Manuscripts are excluded from this grant. Existing third-party licenses remain applicable. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
-
-For citation metadata, see [CITATION.cff](CITATION.cff). For reproducibility, refer to the frozen revision and verification run linked above. Formal verification does not by itself establish originality or replace mathematical peer review.
+For software citation metadata, see [CITATION.cff](CITATION.cff). For reproducibility, refer to the frozen revision and verification run linked above. Formal verification does not by itself establish originality or replace mathematical peer review.
