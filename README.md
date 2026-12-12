@@ -7,6 +7,16 @@ Contact: w1957474816@gmail.com
 
 [![Independent verification](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/actions/workflows/main7-replay.yml/badge.svg)](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/actions/runs/47845982944)
 
+## Start here
+
+| Resource | Description |
+| --- | --- |
+| **[Read the paper (PDF)](paper/MAIN7_R208_preprint.pdf)** | Current R208 preprint |
+| [Formal theorem](Main7A2/Lean1R143FinalCertified.lean) | Certified Lean endpoint |
+| [Verification record](VERIFICATION.md) | Rebuild results and limitations |
+| [Independent replay on GitHub Actions](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/actions/runs/47845982944) | Frozen R162 verification run |
+| [Historical drafts](paper/archive/) | Superseded manuscripts, kept for provenance |
+
 ## Main theorem
 
 Let $G$ be a finite simple connected graph of maximum degree 7 that is not 7-edge-colourable, but becomes 7-edge-colourable upon deletion of any edge. Then
@@ -57,7 +67,7 @@ The current manuscript corresponding to the certified theorem is available here:
 - [Standalone LaTeX source](paper/MAIN7_R208_preprint.tex)
 - [SHA-256 checksums](paper/SHA256SUMS.txt)
 
-The manuscript has 149 pages: 54 pages of main text and 95 pages of technical appendices and references. The earlier [R92 manuscript](paper_R92_baseline/) is retained as a historical draft and is superseded by this R208 manuscript.
+The manuscript has 149 pages: 54 pages of main text and 95 pages of technical appendices and references. The earlier [R92 manuscript](paper/archive/R92/) is retained as a historical draft and is superseded by this R208 manuscript.
 
 **Preprint status:** This manuscript has not been externally refereed. Literature-based priority assessment remains pending. Formal verification checks the stated theorem in the Lean development; it does not by itself establish originality or replace mathematical peer review.
 
@@ -83,6 +93,21 @@ lake env lean --trust=0 Verify.lean
 - Other dependency revisions: [lake-manifest.json](lake-manifest.json)
 
 Use the specified build target rather than a bare `lake build`: the snapshot contains the project import closure of the certified endpoint. [SOURCE_SHA256.json](SOURCE_SHA256.json) records 1,167 project Lean modules and three dependency files; [BUILD_ORDER.txt](BUILD_ORDER.txt) records the import traversal order.
+
+## Repository guide
+
+| Path | Purpose |
+| --- | --- |
+| [paper/](paper/) | Current manuscript, source and checksums |
+| [paper/archive/](paper/archive/) | Historical manuscript versions |
+| [Main7/](Main7/) | Core Lean definitions and lemmas |
+| [Main7A2/](Main7A2/) | Formal proof development and certified endpoint |
+| [audit/](audit/) | Historical internal audit and replay records |
+| [Verify.lean](Verify.lean) | Public verification entry point |
+| [SOURCE_SHA256.json](SOURCE_SHA256.json), [BUILD_ORDER.txt](BUILD_ORDER.txt) | Frozen source integrity and build order |
+| [CITATION.cff](CITATION.cff) | Citation metadata for the frozen formal proof |
+
+The Lean module layout, dependency configuration, source manifest and workflow are intentionally retained at their original paths for reproducibility. The R92 manuscript directory was moved to the archive without changing its contents. The original layout remains available at [the pre-reorganization commit](https://github.com/Yichenyu19/Vizing-Average-Degree-Delta7/tree/251b3ee26bea2dcf18df6d408b4b0d0764265029).
 
 ## Software and manuscript licensing
 

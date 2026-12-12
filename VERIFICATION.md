@@ -34,6 +34,6 @@ The source manifest covers 1,167 project Lean modules and three configuration fi
 
 The runner reported low disk space (99 MB remaining) near the end of the build; all verification steps nevertheless completed successfully.
 
-This record documents machine verification, not external peer review or a priority determination. The historical R92 manuscript is not yet synchronized with the certified endpoint.
+This record documents machine verification, not external peer review or a priority determination. The historical [R92 manuscript](paper/archive/R92/) is not synchronized with the certified endpoint and has been superseded by the [R208 preprint](paper/MAIN7_R208_preprint.pdf).
 
 Documentation changes after the frozen commit are not part of the original verification run. Reproduce the frozen commit using the commands in [README.md](README.md).
